@@ -1,0 +1,389 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=fbe484e1-7c8a-4737-a63e-6c4ef4ace6f5
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. --><meta name="viewport" content="width=device-width,initial-scale=1"><title>Fatigue Damage in Steel Bridges: Crack Detection and Remaining Life | Forensitech</title><meta name="description" content="Committee Briefing Steel bridges carry millions of vehicles every day, but each crossing leaves an invisible mark. When a truck rolls across a bridge, the..."><link rel="canonical" href="https://forensitech.co.uk/post/206"><meta property="og:type" content="article"><meta property="og:site_name" content="Forensitech"><meta property="og:title" content="Fatigue Damage in Steel Bridges: Crack Detection and Remaining Life | Forensitech"><meta property="og:description" content="Committee Briefing Steel bridges carry millions of vehicles every day, but each crossing leaves an invisible mark. When a truck rolls across a bridge, the..."><meta property="og:url" content="https://forensitech.co.uk/post/206"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Fatigue Damage in Steel Bridges: Crack Detection and Remaining Life", "inLanguage": "en", "mainEntityOfPage": "https://forensitech.co.uk/post/206", "publisher": {"@type": "Organization", "name": "FORENSITECH LTD", "url": "https://forensitech.co.uk"}, "image": "https://forensitech.co.uk/post-img/post-206.jpg"}</script><meta property="og:image" content="https://forensitech.co.uk/post-img/post-206.jpg"><link rel="alternate" hreflang="en" href="https://forensitech.co.uk/post/206"><link rel="alternate" hreflang="ar" href="https://forensitech.co.uk/ar/post/206"><link rel="alternate" hreflang="x-default" href="https://forensitech.co.uk/post/206"></head><body><div id="root"><nav><a href="/">Home</a> | <a href="/library">Library</a> | <a href="/services">Services</a> | <a href="/case-studies">Case studies</a> | <a href="/about">About</a> | <a href="/contact">Contact</a></nav><article><h1>Fatigue Damage in Steel Bridges: Crack Detection and Remaining Life</h1><img src="/post-img/post-206.jpg" alt="Fatigue Damage in Steel Bridges: Crack Detection and Remaining Life" width="800"><p>Committee Briefing</p><p>Steel bridges carry millions of vehicles every day, but each crossing leaves an invisible mark. When a truck rolls across a bridge, the steel flexes slightly — stretching and compressing by microscopic amounts. Repeat this millions of times, and tiny cracks can begin to form at welded joints and bolt holes. This is <strong>fatigue</strong>: the progressive weakening of a material under repeated, fluctuating loads, even when those loads are far below what would cause immediate failure. Unlike a sudden earthquake or a catastrophic collision, fatigue works silently over years and decades — which is precisely what makes it so dangerous. Three landmark American bridge collapses — the Silver Bridge (1967), the Mianus River Bridge (1983), and the I-35W Mississippi River Bridge (2007) — all involved fatigue or connection-detail vulnerabilities that inspection teams failed to catch in time. Today's post, prepared by the Forensic Structural Engineering Expert Committee, explains how engineers classify fatigue-prone details, measure stress cycles, detect hidden cracks, predict remaining life using fracture mechanics, and decide when to repair or retire a steel bridge component. The standards governing this work include AASHTO LRFD (the primary US bridge design code), AISC 360-22 Appendix 3, ASTM E1049, FHWA NHI-16-016, and API 579-1/ASME FFS-1 fitness-for-service guidelines.</p><h2>1. Understanding Fatigue: Detail Categories and S-N Curves</h2><p>In steel bridges, fatigue life is not determined by the strength of the steel itself — it is determined by the <strong>detail</strong>: the precise geometry at a weld toe, the edge of a bolt hole, or the termination of an attachment plate. A tiny notch at a weld toe acts like a stress concentrator, multiplying the local stress by several times the average value. The more severe the notch, the shorter the fatigue life.</p><p><strong>AASHTO LRFD</strong> (the American Association of State Highway and Transportation Officials bridge design specification) classifies welded and bolted details into eight fatigue categories — <strong>A through E′</strong> — in decreasing order of fatigue resistance. Category A (plain rolled members, no welds) has the highest resistance; Category E′ (short attachment welds on tension flanges, certain stiffener toes) has the lowest. Each category is defined by an <strong>S-N curve</strong> — a graph plotting allowable stress range (S, in MPa or ksi) against number of cycles to failure (N). The relationship follows a log-log line: doubling the stress range roughly reduces the cycle life by a factor of 8 to 10.</p><table><thead><tr><th>AASHTO Category</th><th>Typical Detail</th><th>Constant-Amplitude Threshold (ksi)</th><th>Relative Life (vs. Category A)</th></tr></thead><tbody><tr><td>A</td><td>Plain rolled base metal, no welds</td><td>24 ksi (165 MPa)</td><td>Highest</td></tr><tr><td>B</td><td>Butt welds ground flush; bolted joints (slip-critical)</td><td>16 ksi (110 MPa)</td><td>~3× less than A</td></tr><tr><td>C</td><td>Transverse stiffener welds; cross-frame connections</td><td>10 ksi (69 MPa)</td><td>~10× less than A</td></tr><tr><td>D</td><td>Longitudinal fillet-welded attachments &lt; 2 in.</td><td>7 ksi (48 MPa)</td><td>~25× less than A</td></tr><tr><td>E</td><td>Longitudinal attachments &gt; 4 in.; cover plate ends</td><td>4.5 ksi (31 MPa)</td><td>~50× less than A</td></tr><tr><td>E′</td><td>Cover plate ends on flanges &gt; 0.8 in. thick</td><td>2.6 ksi (18 MPa)</td><td>Lowest — most dangerous</td></tr></tbody></table><p>Source: AASHTO LRFD Bridge Design Specifications, 9th Edition (2020), Table 6.6.1.2.5-3; FHWA NHI-16-016 Reference Manual.</p><p><strong>AISC 360-22 Appendix 3</strong> uses a similar category-based approach for building structures. The threshold concept is important: below the constant-amplitude threshold stress range, a detail is expected to last indefinitely under constant-amplitude loading. However, real bridge traffic is variable-amplitude — occasional heavy trucks produce large stress ranges that keep cracks growing even when most traffic is below the threshold. This is why forensic assessors use cumulative damage analysis (Miner's rule) and real traffic data rather than relying solely on code thresholds.</p><h2>2. Measuring Fatigue Demand: Cycle Counting and Traffic Spectra</h2><p>Bridge traffic produces a constantly changing, irregular stress history — not a simple repeating wave. Before we can assess fatigue damage, we must convert that irregular history into a count of stress cycles. The standard method is <strong>rainflow cycle counting</strong>, codified in <strong>ASTM E1049</strong> ("Standard Practice for Cycle Counting in Fatigue Analysis"). The name comes from an analogy: imagine rain dripping down the pagoda-like "roofs" of a stress-time history turned sideways — each drip path defines one cycle.</p><p>In practice, engineers place <strong>strain gauges</strong> on the critical detail and record data for one to two weeks, capturing normal traffic including heavy trucks. The rainflow algorithm then produces a <strong>stress-range histogram</strong>: a bar chart showing how many cycles occurred at each stress range level. Most cycles are small (cars, light trucks), but the occasional 80-tonne heavy truck may produce a stress range 5–8 times larger — and those few cycles contribute disproportionately to damage, because fatigue damage scales with stress range raised to the power 3 to 4.</p><p>Once the histogram is established, <strong>Miner's rule</strong> gives a cumulative damage index D = Σ(nᵢ/Nᵢ), where nᵢ is the observed cycle count in bin i and Nᵢ is the cycles-to-failure at that stress range from the S-N curve. D ≥ 1.0 signals that fatigue initiation should have occurred. Critically, D ≫ 1.0 on an existing cracked detail means the S-N phase is over — the forensic engineer must now switch to <strong>fracture mechanics</strong> to estimate remaining life.</p><p>Miner's Rule — Quick Reference</p><p><strong>D = Σ (nᵢ / Nᵢ)</strong></p><p>• D &lt; 0.5 → Unlikely crack initiation; continue routine inspection</p><p>• D ~ 1.0 → Crack initiation expected; intensify NDE inspection</p><p>• D &gt; 1.0 → Transition to fracture mechanics remaining-life assessment</p><h2>3. Finding the Invisible: Non-Destructive Examination (NDE) Techniques</h2><p>Fatigue cracks are often hairline-thin and may hide beneath paint or at inaccessible weld roots. Four main non-destructive examination (NDE) techniques are used in bridge fatigue forensics, each with its own strengths:</p><table><thead><tr><th>Method</th><th>How It Works</th><th>Best For</th><th>Limitation</th></tr></thead><tbody><tr><td>Magnetic Particle (MT/MPI)<br/>ASTM E1444</td><td>Magnetizes the steel; iron particles cluster at surface-breaking crack</td><td>Weld toes, attachment edges — surface &amp; near-surface cracks</td><td>Requires paint removal; only ferromagnetic steel</td></tr><tr><td>Dye Penetrant (PT)<br/>ASTM E165</td><td>Colored dye seeps into crack; developer draws it out for visibility</td><td>Surface-breaking cracks on any metal</td><td>Cannot detect subsurface cracks; needs clean bare surface</td></tr><tr><td>Ultrasonic (UT / PAUT)<br/>ASTM E317</td><td>High-frequency sound waves travel through steel; echoes from cracks reveal depth and location</td><td>Subsurface cracks; sizing crack depth through plate thickness</td><td>Complex geometry is difficult; requires skilled technician and calibration</td></tr><tr><td>Eddy Current (ET)<br/>ASTM E376</td><td>Electromagnetic coil induces currents; disruptions reveal surface/near-surface cracks</td><td>Fastener holes; weld toe cracks (minimal surface prep)</td><td>Limited depth penetration; edge effects near welds</td></tr></tbody></table><p><strong>FHWA's National Bridge Inspection Standards (NBIS)</strong> require that fracture-critical members (FCMs) — those non-redundant steel members whose failure could directly cause collapse, like the sole tension chord of a two-girder bridge — be inspected with hands-on access at intervals not exceeding <strong>24 months</strong> (FHWA NBIS Q&amp;A, 23 CFR Part 650). This is more stringent than the 48-month cycle allowed for non-FCM bridges. The 2007 FHWA fatigue/fracture reference manual (NHI-16-016) states that for FCM elements, enhanced NDE should be employed whenever visual inspection suggests distortion, corrosion, or anomalous behavior.</p><p>Forensic best practice pairs a <strong>detection method</strong> (MT or PT to find where the crack is) with a <strong>sizing method</strong> (UT or phased-array UT to measure how deep and long it is). Detection alone is insufficient — remaining-life calculations require crack dimensions as input.</p><h2>4. How Long Does a Cracked Bridge Have Left? Fracture Mechanics and Paris Law</h2><p>Once a fatigue crack is found, the S-N approach can no longer answer the critical question: <em>how fast is this crack growing, and when will it become unstable?</em> The answer requires <strong>Linear Elastic Fracture Mechanics (LEFM)</strong>.</p><p>The key concept is the <strong>stress intensity factor K</strong> (measured in MPa√m or ksi√in). K captures the severity of the stress field around a crack tip — it depends on the applied stress, the crack length, and the geometry. The formula is: <strong>K = Y × σ × √(πa)</strong>, where σ is the applied stress, a is the crack half-length, and Y is a dimensionless factor (typically 1.0–1.2 for a surface crack in a plate). When K reaches the material's fracture toughness K<sub>IC</sub>, unstable fracture occurs.</p><p><strong>Paris Law</strong> governs the crack growth rate in the stable propagation zone: <strong>da/dN = C × (ΔK)^m</strong>, where da/dN is the crack extension per cycle, ΔK is the stress intensity range (K_max − K_min), and C and m are material constants. For structural steel, typical values are m ≈ 3.0 and C ≈ 6 × 10⁻¹² (in SI units with crack length in metres and stress in MPa). A doubling of ΔK therefore increases crack growth rate by roughly 2³ = 8 times — this is why small cracks near high-stress ranges are so dangerous.</p><table><thead><tr><th>ΔK Zone</th><th>Crack Behavior</th><th>Engineering Action</th></tr></thead><tbody><tr><td>ΔK &lt; ΔK<sub>th</sub> (threshold ~3–5 MPa√m for steel)</td><td>Long cracks do not grow under constant amplitude</td><td>Monitor; check variable-amplitude behavior</td></tr><tr><td>ΔK<sub>th</sub> &lt; ΔK &lt; 0.7 K<sub>IC</sub></td><td>Stable crack growth governed by Paris Law</td><td>Integrate Paris Law to predict remaining cycles; set inspection interval</td></tr><tr><td>K<sub>max</sub> → K<sub>IC</sub> (typically 50–200 MPa√m for bridge steel)</td><td>Unstable fracture (rapid, catastrophic)</td><td>Emergency action: load restriction, repair, or closure</td></tr></tbody></table><p><strong>Temperature and toughness</strong> are critically linked. Steel becomes more brittle at low temperatures, and its fracture toughness K<sub>IC</sub> drops significantly. This is measured via the <strong>Charpy V-notch (CVN) impact test</strong>: a notched specimen is struck with a pendulum at the intended service temperature. A minimum CVN energy of 20–27 J (15–20 ft-lbs) at the lowest service temperature is typically required for fracture-critical applications. The Silver Bridge collapse (1967) is a stark lesson: a small defect in a nonredundant eyebar, combined with cold temperatures and corrosion pitting, drove the crack to the fracture toughness limit instantaneously, triggering a progressive chain collapse that killed 46 people in seconds.</p><p><strong>Fitness-for-service (FFS)</strong> assessment per <strong>API 579-1/ASME FFS-1</strong> provides a three-level structured framework — Level 1 (quick screening), Level 2 (detailed engineering), Level 3 (full FE and probabilistic analysis) — for deciding whether a cracked component can remain in service, needs repair, or must be replaced. While originally developed for pressure vessels and pipelines, this framework has been widely adopted in bridge forensic practice for its disciplined documentation and traceability, particularly in litigation-sensitive investigations.</p><p><strong>Setting inspection intervals:</strong> Once the Paris Law remaining life T(a₀ → a_c) is computed, inspectors are deployed at intervals of 25–50% of that time, ensuring at least two to four opportunities to detect the crack before fracture. This is the scientific basis behind the FHWA's 24-month FCM inspection requirement.</p><h2>5. Lessons from Collapse: Three Landmark Case Studies</h2><p>Silver Bridge, Point Pleasant, WV — December 15, 1967</p><p>A stress-corrosion crack in a single eyebar of the nonredundant chain suspension system fractured under a peak traffic load during rush hour. The bridge had no redundancy — failure of one eyebar was failure of the entire bridge. 46 people died. The collapse directly led to the creation of the <strong>National Bridge Inspection Standards (NBIS)</strong> in 1968 and mandated regular inspection of all US highway bridges. Key lesson: <em>nonredundant systems demand inspection intervals short enough to catch cracks before they reach critical size.</em></p><p>Mianus River Bridge, Cos Cob, CT — June 28, 1983</p><p>The pin-and-hanger assembly supporting a 100-foot span had experienced severe corrosion and fatigue-induced displacement. The hanger disengaged from its pin, dropping the span and killing three motorists. Post-collapse investigation (NTSB HAR-84/03) cited failure of inspection to detect the deterioration at the concealed interface. Key lesson: <em>assemblies with hidden interfaces — pins, hangers, pack rust zones — require purpose-designed access and NDE plans, not just visual inspection from the roadway.</em></p><p>I-35W Mississippi River Bridge, Minneapolis, MN — August 1, 2007</p><p>Although the primary cause was an undersized gusset plate at node U10 (a design error dating to 1967), the collapse demonstrates how <strong>connection details</strong> — not just main members — can be the critical weak link. Construction equipment weighing approximately 323 tonnes had been placed directly over the gusset plate, pushing it past its yield capacity. NTSB Report HAR-08-03 noted that 16 previous inspection reports failed to identify the inadequate gusset plates. Key lesson: <em>routine bridge inspections must include a plan-and-calculation review of all connection details, not only visual checks of surface condition.</em></p><h2>6. Repair and Retrofit Strategies</h2><p>When fatigue cracks are found, three principal repair approaches are used, as detailed in FHWA's repair manual (FHWA-IF-13-020):</p><p><strong>1. Stop-Hole Drilling:</strong> A hole of typically 13–25 mm (½–1 inch) diameter is drilled through the crack tip to blunt it, eliminating the sharp stress concentration. This reduces the stress intensity factor Y and buys time for a more permanent repair. Critically, the technician must use UT to confirm the hole fully encompasses the crack tip — otherwise the crack continues to propagate from beyond the hole edge. Holes must be reamed to a smooth finish.</p><p><strong>2. Doubler Plates and Bolted Splice Covers:</strong> Steel plates bolted or welded over the cracked region redistribute stress and provide an alternate load path. The plate ends must be carefully detailed (tapered, with rounded corners) to avoid creating new Category E or E′ fatigue details at the plate terminations.</p><p><strong>3. Weld Repair with Toe Grinding:</strong> The crack is gouged out, rewelded with a qualified procedure, and the weld toe is ground smooth (or TIG-dressed) to improve the fatigue category from E to C or B. This is the most durable fix when executed correctly, but requires rigorous NDE acceptance and qualified welders — poor weld repairs can re-crack faster than the original detail.</p><p>Key Takeaway</p><p>Fatigue is the most widespread structural threat to aging steel bridges — not earthquakes or floods. Every crack tells a story about stress history, detail quality, and missed inspections. The forensic engineer's toolkit — AASHTO detail categories, ASTM E1049 cycle counting, FHWA-mandated hands-on FCM inspections, Paris Law crack growth prediction, and API 579 fitness-for-service assessment — provides a scientifically rigorous, defensible path from "crack found" to "safe to keep open or close." The three great American bridge collapses of the 20th and early 21st centuries share one common lesson: <em>a crack that was detectable before it became critical was never found in time.</em> Systematic, NDE-backed inspection at fracture-mechanics-justified intervals is not a regulatory formality — it is the last line of defense between aging infrastructure and catastrophe.</p><h2>References &amp; Standards Cited</h2><table><thead><tr><th>Standard / Document</th><th>Description</th></tr></thead><tbody><tr><td>AASHTO LRFD Bridge Design Specifications, 9th Ed. (2020)</td><td>Section 6.6 — Fatigue and Fracture; detail categories A through E′; S-N curves; fracture critical requirements</td></tr><tr><td>AISC 360-22, Appendix 3</td><td>Fatigue provisions for structural steel; category-based allowable stress range; threshold concepts</td></tr><tr><td>ASTM E1049-85 (2023)</td><td>Standard Practice for Cycle Counting in Fatigue Analysis (Rainflow Method)</td></tr><tr><td>ASTM E1444/E1444M-22a</td><td>Standard Practice for Magnetic Particle Testing (MPT/MPI)</td></tr><tr><td>ASTM E165/E165M-12</td><td>Standard Practice for Liquid Penetrant Examination (Dye Penetrant Testing)</td></tr><tr><td>ASTM E317-21</td><td>Standard Practice for Evaluating Performance of Ultrasonic Pulse-Echo Testing Systems</td></tr><tr><td>ASTM E376-19</td><td>Standard Practice for Measuring Coating Thickness by Magnetic-Field Eddy-Current Method</td></tr><tr><td>FHWA NHI-16-016 (2016)</td><td>Design and Evaluation of Steel Bridges for Fatigue and Fracture — Reference Manual (comprehensive bridge fatigue/fracture guide)</td></tr><tr><td>FHWA-IF-13-020 (2013)</td><td>Manual for Repair and Retrofit of Fatigue Cracks in Steel Bridges</td></tr><tr><td>FHWA NBIS (23 CFR Part 650)</td><td>National Bridge Inspection Standards — FCM hands-on inspection; 24-month maximum interval</td></tr><tr><td>API 579-1/ASME FFS-1 (2021)</td><td>Fitness-for-Service standard; three-level crack assessment framework; fracture mechanics methodology</td></tr><tr><td>NTSB HAR-08-03 (2008)</td><td>NTSB Report: I-35W Mississippi River Bridge Collapse Investigation, Minneapolis, MN (2007)</td></tr><tr><td>NTSB HAR-84/03 (1984)</td><td>NTSB Report: Mianus River Bridge Pin-and-Hanger Assembly Failure, Cos Cob, CT (1983)</td></tr><tr><td>ASCE J. of Performance of Constructed Facilities, Vol. 7(4) (1993)</td><td>Peer-reviewed forensic analysis of Silver Bridge eyebar failure mechanism</td></tr><tr><td>Paris, P.C. &amp; Erdogan, F. (1963) — ASME J. Basic Eng.</td><td>Original Paris Law paper: da/dN = C·(ΔK)^m — the foundation of fracture mechanics-based life prediction</td></tr></tbody></table>[[IMGFILE:post-206.jpg|generated_image_toolu_01XgQKdzrws8jrLmrUX1gMMj.jpg]]</article><p><a href="/post/205">Previous article</a> | <a href="/library">All articles</a> | <a href="/post/207">Next article</a></p></div><script>const configuration={"documents":["assets/2D7EQHMN.jpg","assets/2L3TNOC4.woff2","assets/3XFOYUCL.jpg","assets/6HBTCF3E.woff2","assets/6SLPSXEH.jpg","assets/7UAGB34N.woff2","assets/AE2YLK5C.jpg","assets/BJGBVURS.jpg","assets/D2R2RAH2.jpg","assets/DCUCO6EG.woff2","assets/DYXVC6JC.jpg","assets/E34RMFMI.woff2","assets/E6V57EIK.jpg","assets/EDUFJISK.woff2","assets/ESVYJHOG.woff2","assets/F5VMG4UY.jpg","assets/FO2IQCTN.jpg","assets/FVBAF4IY.jpg","assets/GWBPHQBQ.woff2","assets/KZYIEKM3.woff2","assets/M3U42OKC.jpg","assets/MLIVVTW4.jpg","assets/NUCQDOMQ.jpg","assets/PCRBJMNY.jpg","assets/PQNVRRKH.otf","assets/RK4X2PXO.woff2","assets/UMQYETUO.jpg","assets/WBLUZRA3.jpg","assets/WM77GZQE.ttf","assets/X3CST44S.jpg","assets/XLZJ5VFT.jpg","assets/YIV3ICR5.jpg","assets/ZITNQAWX.woff2"],"hasStyles":true,"host":location.origin,"lease":"eyJmIjoiZmlsZS0wMU04ODRNOEhCRjZWTUJFQlBLUzhDV0NFRyIsInIiOiJmaWxlcmV2aXNpb24tMDFNOFdDRVo0UVIyOThKR0gyV004VFhBNjAiLCJvIjoidXNlci0wMU04NDlSTUpLR1BKRVRWQTNKRjQzRDZKUSIsInUiOiJ1c2VyLTAxTTg0OVJNSktHUEpFVFZBM0pGNDNENkpRIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNODQ5Uk1KS0dQSkVUVkEzSkY0M0Q2SlEvaG9zdGVkLWZpbGUvZmlsZS0wMU04ODRNOEhCRjZWTUJFQlBLUzhDV0NFRy8wYmQ1NjE2NTM3ZGEyYTNjMzYxYjg3MjVkYTE5NmQyNWRhZTkyMWRjOGFmMTYzYjRjMzI2OWQ5Y2ZiYzI0NGY3IiwiaSI6MTc5NjI0ODk1NSwiZSI6MTc5NjI0OTAxNX0.xMehpLDWOzuGgrXzG6CI86pUofthyF9K5W0bfX5tFoI","origin":"https://files.instinct.com","styleAssets":["assets/2L3TNOC4.woff2","assets/GWBPHQBQ.woff2","assets/6HBTCF3E.woff2","assets/7UAGB34N.woff2","assets/ZITNQAWX.woff2","assets/RK4X2PXO.woff2","assets/E34RMFMI.woff2","assets/DCUCO6EG.woff2","assets/WM77GZQE.ttf","assets/EDUFJISK.woff2","assets/ESVYJHOG.woff2","assets/PQNVRRKH.otf","assets/KZYIEKM3.woff2"]};
+(() => {
+ let lease = configuration.lease;
+ const started = performance.now();
+ let leaseReceived = started;
+ let renewed = [];
+ const media = new WeakMap();
+ const nativeHost = window.parent === window && typeof window.ReactNativeWebView?.postMessage === 'function';
+ const postNative = nativeHost ? window.ReactNativeWebView.postMessage.bind(window.ReactNativeWebView) : null;
+ const imageStyle = document.createElement('style');
+ imageStyle.textContent = 'img[data-instinct-loading]{background:linear-gradient(90deg,var(--ds-hairline,#eae9ea) 25%,var(--ds-page,#fbfafa) 50%,var(--ds-hairline,#eae9ea) 75%);background-size:200% 100%;animation:instinct-image-loading 1.6s ease-in-out infinite;color:transparent}@keyframes instinct-image-loading{to{background-position:-200% 0}}@media(prefers-reduced-motion:reduce){img[data-instinct-loading]{animation:none}}';
+ document.head.append(imageStyle);
+ // The shared app-shell stylesheet pins html, body and #root to a fixed viewport-height scroller; in the web iframe a File must grow with its content so the shell sizes the frame to it. When hosted top-level in the native WebView, the WebView itself is the scroller and native <dialog:modal> anchors directly to its viewport.
+ if (!nativeHost) {
+   const frameStyle = document.createElement('style');
+   frameStyle.textContent = 'html,body,#root{position:static!important;height:auto!important;overflow:visible!important;overflow-x:clip!important;overscroll-behavior:auto!important}';
+   document.head.append(frameStyle);
+   const modalStyle = document.createElement('style');
+   modalStyle.textContent = 'html[data-instinct-modal-viewport] dialog:modal{position:fixed!important;top:var(--instinct-modal-top)!important;bottom:var(--instinct-modal-bottom)!important;max-height:var(--instinct-modal-height)!important;margin-top:auto!important;margin-bottom:auto!important}html[data-instinct-modal-ack][data-instinct-modal-pending] dialog:modal,html[data-instinct-modal-ack][data-instinct-modal-pending] dialog:modal::backdrop{opacity:0!important;pointer-events:none!important}';
+   document.head.append(modalStyle);
+ }
+ const channel = crypto.randomUUID();
+ const send = (type, value, details) => {
+   const payload = {...details, source:'instinct-file', channel, type, value};
+   if (postNative) postNative(JSON.stringify(payload));
+   else parent.postMessage(payload, configuration.origin);
+ };
+ const requests = new Map();
+ const request = (method, params) => new Promise(resolve => {
+   if (requests.size >= 32) { resolve({status:'unavailable'}); return; }
+   const id = crypto.randomUUID();
+   const timer = setTimeout(() => { requests.delete(id); resolve({status:'unknown'}); }, 20000);
+   requests.set(id, result => { clearTimeout(timer); requests.delete(id); resolve(result); });
+   send('request', {id, method, params});
+ });
+ const assetURL = value => {
+   const url = new URL(value, configuration.host + '/');
+   if (url.origin === configuration.host) url.searchParams.set('lease', lease);
+   return url.href;
+ };
+ // A link to one of the File's own files (an imported PDF, a copied public/ file) rather than a route; the gateway lists them, since a route can have a dot too, such as /day/11.05.
+ const documents = new Set(configuration.documents);
+ const fileLink = anchor => {
+   try {
+     const url = new URL(anchor.getAttribute('href') || '', configuration.host + '/');
+     return url.origin === configuration.host && documents.has(decodeURIComponent(url.pathname.slice(1))) ? url : null;
+   } catch { return null; }
+ };
+ const fetchOriginal = window.fetch.bind(window);
+ // detail is a runtime error's message, base64url-encoded into the path: the content edge and the API drop query strings before the gateway.
+ const metric = (event, detail) => {
+   let path = '/_instinct/' + event + '/' + Math.min(300000, Math.round(performance.now() - started));
+   if (detail) path += '/' + btoa(String.fromCharCode(...new TextEncoder().encode(detail.slice(0, 200)))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+   void fetchOriginal(assetURL(path), {credentials:'omit'}).catch(() => {});
+ };
+ const waitForLease = () => new Promise(resolve => {
+   const timer = setTimeout(() => { renewed = renewed.filter(callback => callback !== done); resolve(); }, 10000);
+   const done = () => { clearTimeout(timer); resolve(); };
+   renewed.push(done); send('renew', null);
+ });
+ window.fetch = async (input, init) => {
+   const value = typeof input === 'string' ? input : input instanceof URL ? input.href : input.url;
+   const url = new URL(value, configuration.host + '/');
+   if (url.origin !== configuration.host) return fetchOriginal(input, init);
+   const request = new Request(assetURL(url.href), input instanceof Request ? input : init);
+   const options = {...init, credentials:'omit'};
+   const response = await fetchOriginal(new Request(request.clone(), options));
+   if (response.status !== 401) return response;
+   await waitForLease();
+   return fetchOriginal(new Request(assetURL(url.href), new Request(request, options)));
+ };
+ const styleAssets = new Map();
+ const styleAsset = href => {
+   if (!styleAssets.has(href)) {
+     styleAssets.set(href, window.fetch(href).then(response => {
+       if (!response.ok) throw new Error('Style asset unavailable');
+       return response.blob();
+     }).then(blob => URL.createObjectURL(blob)));
+   }
+   return styleAssets.get(href);
+ };
+ const inlineStyles = new WeakMap();
+ const materializeStyle = async css => {
+   const replacements = new Map();
+   await Promise.all([...css.matchAll(/url\(["']?([^)'"\s]+)["']?\)/g)].map(async ([, value]) => {
+     const url = new URL(value, configuration.host + '/');
+     if (value.startsWith('#') || url.origin !== configuration.host) return;
+     const fragment = url.hash; url.hash = ''; url.searchParams.delete('lease');
+     replacements.set(value, await styleAsset(url.href) + fragment);
+   }));
+   return css.replace(/url\(["']?([^)'"\s]+)["']?\)/g, (match, value) => replacements.has(value) ? 'url("' + replacements.get(value) + '")' : match);
+ };
+ // Reused images (for example a product photo in a newly opened dialog) have no intrinsic size until they decode again.
+ const imageSizes = new Map(), imageRatioHints = new WeakMap();
+ const reserveImageSpace = element => {
+   const source = element.getAttribute('src');
+   const hint = imageRatioHints.get(element);
+   if (hint && hint.source === source && element.style.aspectRatio === hint.ratio && !element.complete && !element.srcset && element.parentElement?.tagName !== 'PICTURE' && element.closest('dialog')) return;
+   if (hint && element.style.aspectRatio === hint.ratio) element.style.setProperty('aspect-ratio', hint.previous, hint.priority);
+   imageRatioHints.delete(element);
+   if (!source || element.srcset || element.parentElement?.tagName === 'PICTURE') return;
+   const url = new URL(source, configuration.host + '/');
+   if (url.origin !== configuration.host) return;
+   url.searchParams.delete('lease');
+   if (element.complete && element.naturalWidth > 0) {
+     imageSizes.set(url.href, element.naturalWidth + ' / ' + element.naturalHeight);
+     return;
+   }
+   const size = imageSizes.get(url.href);
+   if (!size || !element.closest('dialog') || element.hasAttribute('width') || element.hasAttribute('height') || getComputedStyle(element).aspectRatio !== 'auto') return;
+   const ratio = 'auto ' + size;
+   const previous = element.style.aspectRatio, priority = element.style.getPropertyPriority('aspect-ratio');
+   element.style.setProperty('aspect-ratio', ratio, priority);
+   imageRatioHints.set(element, {source, ratio: element.style.aspectRatio, previous, priority});
+ };
+ const rewrite = element => {
+   if (!element.isConnected || element instanceof HTMLScriptElement) return; if (element instanceof HTMLLinkElement && /^(canonical|alternate)$/.test(element.rel)) return;
+   // The shell sizes this frame to its content, so native lazy loading waits for the parent page to scroll each image into view and it pops in late.
+   if (element instanceof HTMLImageElement) { if (element.loading === 'lazy') element.loading = 'eager'; reserveImageSpace(element); element.toggleAttribute('data-instinct-loading', !element.complete); }
+   if (element instanceof HTMLAnchorElement) {
+     try {
+       const url = new URL(element.getAttribute('href') || '', configuration.host + '/');
+       if ((url.origin !== configuration.host && ['https:', 'http:', 'mailto:', 'tel:'].includes(url.protocol)) || fileLink(element)) {
+         element.target = '_blank';
+         element.rel = 'noopener noreferrer';
+       }
+     } catch {}
+   }
+   for (const attribute of ['src', 'href', 'poster']) {
+     if (element instanceof HTMLAnchorElement && attribute === 'href') continue;
+     const value = element.getAttribute(attribute);
+     const current = media.get(element);
+     if (attribute === 'src' && current && value !== current.url && value !== current.source) {
+       if (current.url) URL.revokeObjectURL(current.url); media.delete(element);
+     }
+     if (!value || value.startsWith('#')) continue;
+     const url = new URL(value, configuration.host + '/');
+     if (url.origin !== configuration.host || element instanceof HTMLAnchorElement) continue;
+     if (attribute === 'src' && (element instanceof HTMLMediaElement || element instanceof HTMLSourceElement && element.parentElement instanceof HTMLMediaElement)) {
+       if (current?.source === value) {
+         if (current.url) element.setAttribute('src', current.url);
+         continue;
+       }
+       const pending = {source:value}; media.set(element, pending);
+       void window.fetch(value).then(response => { if (!response.ok) throw new Error('Media unavailable'); return response.blob(); }).then(blob => {
+         if (media.get(element) !== pending || !element.isConnected) return;
+         pending.url = URL.createObjectURL(blob); element.setAttribute('src', pending.url);
+         if (element instanceof HTMLSourceElement) element.parentElement.load();
+       }).catch(() => send('load-failed', null));
+       continue;
+     }
+     const next = assetURL(value);
+     if (value !== next) element.setAttribute(attribute, next);
+   }
+   const srcset = element.getAttribute('srcset');
+   if (srcset && !srcset.includes('data:')) {
+     const next = srcset.split(',').map(candidate => { const [url, ...descriptor] = candidate.trim().split(/\s+/); return [assetURL(url), ...descriptor].join(' '); }).join(', ');
+     if (srcset !== next) element.setAttribute('srcset', next);
+   }
+   const style = element.getAttribute('style');
+   if (style && inlineStyles.get(element)?.style !== style) {
+     const pending = {style}; inlineStyles.set(element, pending);
+     void materializeStyle(style).then(next => {
+       if (inlineStyles.get(element) !== pending || element.getAttribute('style') !== style || !element.isConnected) return;
+       pending.style = next;
+       if (style !== next) element.setAttribute('style', next);
+     }).catch(() => send('load-failed', null));
+   }
+ };
+ // A file link carries the lease only while it is followed: leases expire within a minute, so one written at render time would fail later, and a copied address would hand it on.
+ for (const type of ['click', 'auxclick']) document.addEventListener(type, event => {
+   if (!(event.target instanceof Element)) return;
+   const anchor = event.target.closest('a[href]');
+   if (!anchor) return;
+   rewrite(anchor);
+   const url = fileLink(anchor);
+   if (!url || event.button > 1) return;
+   // The sandbox blocks downloads, so the shell starts them, under the link's download name since an imported file is served under a hashed one.
+   if (/\.(?:csv|zip)$/i.test(url.pathname)) {
+     event.preventDefault();
+     send('download', url.pathname, {name: anchor.getAttribute('download') || null});
+     return;
+   }
+   // The shell renews every forty seconds, so an older lease means renewal stalled, for example while the tab was hidden.
+   // The shell opens the tab and loads it once it holds a fresh lease: under its same-origin opener policy a tab this frame opened would come back without a handle to load it.
+   if (performance.now() - leaseReceived > 45000) {
+     event.preventDefault();
+     send('open', url.pathname + url.hash);
+     return;
+   }
+   // An SVG link has no rewritten target, so it would load the file into this frame.
+   if (!(anchor instanceof HTMLAnchorElement)) {
+     event.preventDefault();
+     window.open(assetURL(url.href), '_blank', 'noopener,noreferrer');
+     return;
+   }
+   const original = anchor.getAttribute('href'), leased = assetURL(url.href);
+   anchor.setAttribute('href', leased);
+   setTimeout(() => { if (anchor.getAttribute('href') === leased) anchor.setAttribute('href', original); });
+ }, true);
+ const releaseMedia = node => {
+   if (!(node instanceof Element) || node.isConnected) return;
+   for (const element of [node, ...node.querySelectorAll('audio,video,source')]) {
+     const current = media.get(element);
+     if (current?.url) {
+       if (element.getAttribute('src') === current.url) element.setAttribute('src', current.source);
+       URL.revokeObjectURL(current.url);
+     }
+     media.delete(element);
+   }
+ };
+ const observer = new MutationObserver(changes => {
+   for (const change of changes) {
+     if (change.type === 'attributes') rewrite(change.target);
+     for (const node of change.addedNodes) if (node instanceof Element) { rewrite(node); node.querySelectorAll('[src],[href],[poster],[srcset],[style]').forEach(rewrite); }
+     change.removedNodes.forEach(releaseMedia);
+   }
+ });
+ observer.observe(document.documentElement, {subtree:true,childList:true,attributes:true,attributeFilter:['src','href','poster','srcset','style']});
+ const imageRetries = new WeakMap();
+ document.addEventListener('load', event => { if (event.target instanceof HTMLImageElement) { reserveImageSpace(event.target); imageRetries.delete(event.target); event.target.removeAttribute('data-instinct-loading'); } }, true);
+ document.addEventListener('error', event => {
+   if (!(event.target instanceof HTMLImageElement)) return;
+   const element = event.target;
+   element.removeAttribute('data-instinct-loading');
+   const failed = new URL(element.currentSrc || element.src, configuration.host + '/');
+   if (failed.origin !== configuration.host) return;
+   const source = new URL(failed); source.searchParams.delete('lease');
+   if (imageRetries.get(element) === source.href) return;
+   imageRetries.set(element, source.href);
+   void (failed.searchParams.get('lease') === lease ? waitForLease() : Promise.resolve()).then(() => {
+     if (!element.isConnected || (element.currentSrc || element.src) !== failed.href || failed.searchParams.get('lease') === lease) return;
+     if (element.parentElement instanceof HTMLPictureElement) element.parentElement.querySelectorAll('source').forEach(rewrite);
+     rewrite(element);
+   });
+ }, true);
+ window.addEventListener('message', event => {
+   const message = event.data;
+   if (!nativeHost && (event.source !== parent || event.origin !== configuration.origin)) return;
+   if (!message || message.source !== 'instinct-shell' || message.channel !== channel) return;
+   if (message.type === 'modal-viewport' && message.value && ['top','bottom','height'].every(key => typeof message.value[key] === 'number' && Number.isFinite(message.value[key]))) {
+     modalViewport = null;
+     for (const key of ['top','bottom','height']) document.documentElement.style.setProperty('--instinct-modal-' + key, message.value[key] + 'px');
+     document.documentElement.setAttribute('data-instinct-modal-viewport', '');
+     if (typeof message.value.open === 'boolean') document.documentElement.setAttribute('data-instinct-modal-ack', '');
+     if (!modalOpen || message.value.open !== false) document.documentElement.removeAttribute('data-instinct-modal-pending');
+   }
+   if (message.type === 'response' && message.value && typeof message.value.id === 'string') {
+     requests.get(message.value.id)?.(message.value.result);
+   }
+   if (message.type === 'lease' && typeof message.value === 'string' && message.value.length <= 2048) {
+     lease = message.value; leaseReceived = performance.now();
+     const callbacks = renewed; renewed = []; callbacks.forEach(callback => callback());
+   }
+   if (message.type === 'route' && typeof message.value === 'string' && message.value.length <= 2048 && message.value.startsWith('/') && !message.value.startsWith('//')) {
+     window.dispatchEvent(new CustomEvent('instinct-route', {detail:message.value}));
+   }
+   if (message.type === 'live' && message.value && typeof message.value === 'object' && typeof message.value.kind === 'string') {
+     for (const listener of [...liveListeners]) listener(message.value);
+   }
+ });
+ // Live Files: the shell holds the stream and forwards each op and focus, and resync when the File must read its live data again; this frame never sees the stream or its ticket. The kit's live store subscribes. For a focus the kit finds the element and reveal reports where it is, so the shell can scroll its page, which is the one scroller.
+ const liveListeners = new Set();
+ // A File that reads its live data gives its first read here while it renders, and ready waits for it, so the first paint already has the data.
+ const liveHolds = [];
+ const live = Object.freeze({
+   subscribe: listener => { liveListeners.add(listener); return () => { liveListeners.delete(listener); }; },
+   hold: read => { if (read && typeof read.then === 'function' && liveHolds.length < 8) liveHolds.push(Promise.resolve(read).catch(() => {})); },
+   reveal: (request, element) => {
+     if (typeof request !== 'number' || !(element instanceof Element)) return;
+     if (nativeHost) {
+       if (typeof element.scrollIntoView === 'function') element.scrollIntoView({behavior:'smooth', block:'center'});
+       return;
+     }
+     const bounds = element.getBoundingClientRect();
+     send('live-reveal', {request, top: Math.max(0, bounds.top + window.scrollY), bottom: Math.max(0, bounds.bottom + window.scrollY)});
+   },
+ });
+ let errorCount = 0;
+ const rejectionMessage = reason => { try { return 'Unhandled rejection: ' + (reason instanceof Error ? reason.message : String(reason)); } catch { return 'Unhandled rejection'; } };
+ window.addEventListener('error', event => { if (++errorCount <= 20) { const message = String(event.message).slice(0,1024); send('diagnostic', message); metric('error', message); } });
+ window.addEventListener('unhandledrejection', event => { if (++errorCount <= 20) { send('diagnostic','Unhandled application promise rejection'); metric('error', rejectionMessage(event.reason)); } });
+ window.instinctFile = Object.freeze({initialRoute: decodeURIComponent((location.hash.slice(1).startsWith('/') && location.hash.slice(1)) || location.pathname || '/'), route: path => {if (typeof path === 'string' && path.startsWith('/') && !path.startsWith('//') && path.length <= 2048) { if (window.parent === window) { if (location.pathname + location.search !== path) history.pushState(null, '', path); } else send('route',path);}}, asset: assetURL, request, live}); if (window.parent === window) window.addEventListener('popstate', () => { window.dispatchEvent(new CustomEvent('instinct-route', {detail: location.pathname + location.search || '/'})); });
+ const loadStyles = async () => {
+   if (!configuration.hasStyles) return;
+   const requested = window.fetch('main.css');
+   // The gateway names the files main.css loads, so they are on their way before the stylesheet has arrived. They are asked for after the script and the stylesheet, which a browser that sends six requests at a time would otherwise hold behind them. The stylesheet waits on these same fetches, and a failed one fails it as before; the catch only keeps that failure from being reported twice.
+   for (const name of configuration.styleAssets || []) styleAsset(new URL(name, configuration.host + '/').href).catch(() => {});
+   const response = await requested;
+   if (!response.ok) throw new Error('Styles unavailable');
+   const css = await materializeStyle(await response.text());
+   const stylesheet = document.createElement('style');
+   stylesheet.textContent = css + '\nbody:has(> #root > .artifact-card){background:transparent}body:has(> #root > .artifact-card)>#root{padding:0}#root>.artifact-card{border-radius:0;box-shadow:none;background:transparent}'; document.head.append(stylesheet);
+ };
+ const waitForContent = async () => {
+   const root = document.getElementById('root');
+   if (!root.hasChildNodes()) await new Promise((resolve, reject) => {
+     const mounted = new MutationObserver(() => {
+       if (root.hasChildNodes()) { clearTimeout(deadline); mounted.disconnect(); resolve(); }
+     });
+     const deadline = setTimeout(() => {
+       mounted.disconnect(); reject(new Error('File did not render within 30 seconds'));
+     }, 30000);
+     mounted.observe(root, {childList:true});
+   });
+   // The wait is short: a slow or lost read must not keep the rest of the File hidden, and its data still arrives when the read returns. The extra turn lets the File render what the read brought.
+   if (liveHolds.length) {
+     await Promise.race([Promise.all(liveHolds), new Promise(resolve => setTimeout(resolve, 1500))]);
+     await new Promise(resolve => setTimeout(resolve));
+   }
+   // Layout starts font loading even while the parent keeps this frame offscreen.
+   root.getBoundingClientRect();
+   const images = [...root.querySelectorAll('img')].filter(image => {
+     const bounds = image.getBoundingClientRect();
+     return bounds.width > 0 && bounds.height > 0 && bounds.bottom > 0 && bounds.top < innerHeight && bounds.right > 0 && bounds.left < innerWidth;
+   });
+   const assets = Promise.all([...styleAssets.values(), document.fonts.ready, ...images.map(image => {
+     image.loading = 'eager';
+     // A missing image must not hide the rest of the file indefinitely.
+     return image.decode().catch(() => {});
+   })]);
+   // Slow media must not keep already-rendered content hidden.
+   await Promise.race([assets, new Promise(resolve => setTimeout(resolve, 500))]);
+ };
+ // A native dialog needs the visible viewport, not the full document height of the expanded frame.
+ let modalOpen = false, modalViewport = null;
+ const reportModal = () => {
+   const open = document.querySelector('dialog:modal') !== null;
+   if (open === modalOpen) return;
+   modalOpen = open;
+   document.documentElement.toggleAttribute('data-instinct-modal-pending', open);
+   if (open && modalViewport === null) modalViewport = window.innerHeight;
+   send('modal', open);
+   if (!open) reportHeight();
+ };
+ if (!nativeHost) new MutationObserver(reportModal).observe(document.documentElement, {subtree:true,childList:true,attributes:true,attributeFilter:['open']});
+ // The trusted shell sizes this frame to its content so one page scroll carries the hero, the card and the file together.
+ let reportedHeight = 0, lastViewport = window.innerHeight, lastHeight = 0, mutated = false, lastSettled = 0, coincidences = 0;
+ // Images, media and fonts that finished, so growth they cause can be told from growth that only follows the viewport.
+ const settledResources = () => {
+   let count = 0;
+   for (const image of document.images) if (image.complete) count++;
+   for (const media of document.querySelectorAll('video, audio')) if (media.readyState > 0) count++;
+   document.fonts.forEach((font) => { if (font.status === 'loaded') count++; });
+   return count;
+ };
+ const reportHeight = () => {
+   // Closing posts across frames; wait for the shell to restore our viewport before measuring viewport-sized content.
+   if (modalOpen || (modalViewport !== null && window.innerHeight !== modalViewport)) return;
+   const restoring = modalViewport !== null;
+   modalViewport = null;
+   const height = Math.ceil(document.getElementById('root').getBoundingClientRect().bottom + window.scrollY);
+   const viewportDelta = window.innerHeight - lastViewport, heightDelta = height - lastHeight;
+   const settled = settledResources(), contentChanged = !restoring && (mutated || settled !== lastSettled);
+   lastViewport = window.innerHeight; lastHeight = height; mutated = false; lastSettled = settled;
+   // Content sized in viewport units grows with the frame the shell just resized; reporting that would resize it again without end.
+   // Growth that lands with a change of the File's own, such as a DOM change or a finished image, font or video, is reported, up to
+   // three resizes in a row so content that changes on every frame cannot keep growing the frame.
+   const tracksViewport = viewportDelta > 0 && heightDelta > 0 && heightDelta <= viewportDelta;
+   if (viewportDelta !== 0 && !tracksViewport) coincidences = 0;
+   if (tracksViewport && (!contentChanged || ++coincidences > 3)) { reportedHeight = height; return; }
+   if (height === reportedHeight) return;
+   reportedHeight = height;
+   send('height', height);
+ };
+ const watchHeight = () => {
+   new MutationObserver(() => { mutated = true; }).observe(document.getElementById('root'), {subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['class','style','hidden']});
+   new ResizeObserver(reportHeight).observe(document.getElementById('root'));
+   window.addEventListener('resize', reportHeight);
+   reportHeight();
+ };
+ let scriptAttempts = 0;
+ const loadScript = () => {
+   const script = document.createElement('script');
+   script.src = assetURL('main.js'); script.crossOrigin = 'anonymous';
+   script.onload = () => { void waitForContent().then(() => { if (document.documentElement.hasAttribute('data-instinct-full-screen')) send('full-screen', null); send('ready', null); metric('ready'); if (!nativeHost) watchHeight(); }).catch(() => send('load-failed', null)); };
+   script.onerror = () => { script.remove(); if (++scriptAttempts < 3) setTimeout(loadScript, 1000 * scriptAttempts); else send('load-failed', null); };
+   document.body.append(script);
+ };
+ const preload = document.createElement('link');
+ preload.rel = 'preload'; preload.as = 'script'; preload.crossOrigin = 'anonymous'; preload.href = assetURL('main.js');
+ document.head.append(preload);
+ void loadStyles().then(loadScript).catch(() => send('load-failed', null));
+ send('handshake', null);
+ if (!nativeHost) send('modal-viewport', null);
+})();</script></body></html>

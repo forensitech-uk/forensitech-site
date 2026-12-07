@@ -1,0 +1,389 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=fbe484e1-7c8a-4737-a63e-6c4ef4ace6f5
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. --><meta name="viewport" content="width=device-width,initial-scale=1"><title>Steel Structures After Fire: Assessing Residual Capacity and Deciding on Repair | Forensitech</title><meta name="description" content="Committee Briefing A building fire does not simply scorch the surface of a steel structure — it can permanently alter the metal&#x27;s internal chemistry,..."><link rel="canonical" href="https://forensitech.co.uk/post/324"><meta property="og:type" content="article"><meta property="og:site_name" content="Forensitech"><meta property="og:title" content="Steel Structures After Fire: Assessing Residual Capacity and Deciding on Repair | Forensitech"><meta property="og:description" content="Committee Briefing A building fire does not simply scorch the surface of a steel structure — it can permanently alter the metal&#x27;s internal chemistry,..."><meta property="og:url" content="https://forensitech.co.uk/post/324"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Steel Structures After Fire: Assessing Residual Capacity and Deciding on Repair", "inLanguage": "en", "mainEntityOfPage": "https://forensitech.co.uk/post/324", "publisher": {"@type": "Organization", "name": "FORENSITECH LTD", "url": "https://forensitech.co.uk"}, "image": "https://forensitech.co.uk/post-img/post-324.jpg"}</script><meta property="og:image" content="https://forensitech.co.uk/post-img/post-324.jpg"><link rel="alternate" hreflang="en" href="https://forensitech.co.uk/post/324"><link rel="alternate" hreflang="ar" href="https://forensitech.co.uk/ar/post/324"><link rel="alternate" hreflang="x-default" href="https://forensitech.co.uk/post/324"></head><body><div id="root"><nav><a href="/">Home</a> | <a href="/library">Library</a> | <a href="/services">Services</a> | <a href="/case-studies">Case studies</a> | <a href="/about">About</a> | <a href="/contact">Contact</a></nav><article><h1>Steel Structures After Fire: Assessing Residual Capacity and Deciding on Repair</h1><img src="/post-img/post-324.jpg" alt="Steel Structures After Fire: Assessing Residual Capacity and Deciding on Repair" width="800"><p>Committee Briefing</p><p>A building fire does not simply scorch the surface of a steel structure — it can permanently alter the metal's internal chemistry, reduce its load-carrying capacity to a fraction of its original strength, and leave behind damage that is completely invisible to the naked eye. Yet in many post-fire investigations, the most consequential question goes unanswered: is this steel still safe to carry load, or must it be replaced?</p><p>This post walks through the full forensic assessment workflow — from decoding discoloration in the field to laboratory coupon testing and the repair-or-replace decision — drawing on EN 1993-1-2, AISC Design Guide 19, FEMA 355D, and the UK's SCI P288/P375 guidance documents. Whether you are an engineer preparing a post-fire structural report or a building owner trying to understand what your insurer's consultant is telling you, the framework below will give you a clear, evidence-based picture.</p></td></tr></table><table><tr><td></td></tr></table><table><tr><td><p>Section 1</p><h2>How Fire Changes Steel — The Temperature Story</h2><p>Structural steel is not a monolithic material — it is a carefully balanced alloy whose mechanical properties depend heavily on its thermal history. When a fire heats a steel member, two separate properties degrade along different curves: <strong>yield strength</strong> (the stress at which steel begins to permanently deform, measured in megapascals, MPa) and <strong>elastic modulus</strong> (the stiffness — how much a member deflects under a given load before permanent deformation begins). Both are critical to whether a beam or column can safely carry its design loads.</p><p>European standard <strong>EN 1993-1-2:2005 (Eurocode 3, Part 1-2: Structural Fire Design)</strong> codifies these reductions using dimensionless multipliers called <strong>reduction factors</strong>. Two are most important: <em>k<sub>y,θ</sub></em> is the ratio of yield strength at elevated temperature to yield strength at room temperature (20°C), and <em>k<sub>E,θ</sub></em> is the same ratio for elastic modulus. A value of 1.000 means full original capacity is retained; 0.470 means only 47% remains. Table 3.1 of EN 1993-1-2 provides the following values at six critical temperature thresholds:</p><table><tr><td>Temperature (°C)</td><td>k<sub>y,θ</sub><br/>Yield strength ratio</td><td>k<sub>E,θ</sub><br/>Elastic modulus ratio</td><td>Engineering Significance</td></tr><tr><td>300°C</td><td>1.000</td><td>0.800</td><td>Yield strength intact; stiffness already down 20%. Blue brittleness zone (see §2).</td></tr><tr><td>400°C</td><td>1.000</td><td>0.700</td><td>Yield strength still full; stiffness down 30%. Deflections increase measurably under same load.</td></tr><tr><td>500°C</td><td>0.780</td><td>0.600</td><td>22% loss of yield strength; 40% stiffness loss. Columns begin to approach buckling limits.</td></tr><tr><td>600°C</td><td>0.470</td><td>0.310</td><td>Critical threshold: 53% yield strength lost; stiffness at 31%. Structural collapse risk in sustained fires.</td></tr><tr><td>700°C</td><td>0.230</td><td>0.130</td><td>77% yield strength lost; only 13% stiffness remains. Phase transformation occurring (see §2).</td></tr><tr><td>800°C</td><td>0.110</td><td>0.090</td><td>Near-total loss of structural function. 89% yield strength lost; stiffness 9% of original. Replace.</td></tr></table><p>Source: EN 1993-1-2:2005, Table 3.1 — Reduction factors for the stress-strain relationship of structural steel at elevated temperatures (carbon steel, effective yield strength and elastic modulus).</p><p>A critical and often misunderstood point: <strong>the reductions above apply during the fire</strong>. For many steels, if the peak temperature remained below approximately 600°C and cooling was gradual, the material can recover close to its original room-temperature properties after the fire. However, if temperatures exceeded ~720°C — the <strong>Ac1 temperature</strong>, where iron-carbon phase transformations begin (explained in Section 2) — permanent metallurgical changes occur regardless of how slowly the steel cools. This is why estimating peak temperature reached is the single most important task in any post-fire steel assessment.</p></td></tr></table><table><tr><td></td></tr></table><table><tr><td><p>Section 2</p><h2>Metallurgical Changes You Can't See — Blue Brittleness, Phase Transformations and Residual Stresses</h2><p>The most dangerous fire damage in structural steel is often the kind that produces no visible distortion whatsoever. Three distinct metallurgical phenomena can permanently degrade steel's safety-critical properties while the member appears geometrically undamaged:</p><p>Blue Brittleness (200–300°C)</p><p>At temperatures between approximately 200°C and 300°C — the range that produces the characteristic <em>blue oxide</em> surface discoloration on steel — a phenomenon called <strong>blue brittleness</strong> occurs. In this temperature range, nitrogen and carbon atoms in the steel alloy become mobile enough to migrate toward dislocations (the microscopic defects in the crystal lattice that allow plastic deformation). When these atoms pin the dislocations in place, the steel's resistance to deformation (its hardness and tensile strength) actually <em>increases slightly</em>, while its <strong>fracture toughness</strong> — its ability to absorb energy before brittle fracture — decreases. In plain terms: the steel becomes harder but more brittle, behaving more like glass and less like putty under sudden or impact loading.</p><p>This is particularly significant for connections, which rely on ductility (the ability to deform before breaking) to redistribute loads and prevent progressive collapse. A connection in the blue-brittleness zone may pass a simple hardness test and yet fail catastrophically under a dynamic or seismic load that the original design accounted for. Note that EN 1993-1-2 Table 3.1 shows <em>k<sub>y,θ</sub> = 1.000</em> at 300°C — the yield strength is numerically intact — but this masks the toughness degradation that blue brittleness introduces.</p><p>Phase Transformations Above ~720°C (The Ac1 Temperature)</p><p>Normal structural steel (carbon steel) has a crystalline structure called <strong>ferrite + pearlite</strong> at room temperature. When heated above approximately 720°C — known as the <strong>Ac1 temperature</strong> (the first critical temperature for iron-carbon alloys during heating) — the steel begins to transform into a different crystalline phase called <strong>austenite</strong>. This transformation fundamentally disrupts the microstructure that gives the steel its as-manufactured mechanical properties, including the controlled grain size and work-hardening history imparted during rolling at the steel mill.</p><p>What happens on cooling depends on the cooling rate. Slow, natural air cooling generally allows the steel to transform back to a relatively normal ferrite-pearlite structure — but with a <strong>coarser grain size</strong> than the original mill-rolled product, which typically reduces toughness and fatigue resistance. Rapid cooling (quenching by firefighting water) can produce <strong>martensite</strong> — an extremely hard but brittle phase — or <strong>bainite</strong>, depending on the alloy composition. Neither is desirable in a structural member, and neither will be detectable by visual inspection. Above ~780°C (Ac3), the transformation to austenite is complete, and any post-fire microstructure depends entirely on the fire-and-cooling history. This is why the SCI P288 guidance (<em>Assessment of Fire Damaged Structures</em>) and SCI P375 (<em>Reinstatement of Fire Damaged Steel and Iron Framed Structures</em>) both require metallurgical testing — not just hardness testing — when peak temperatures are suspected to have exceeded 600°C.</p><p>Residual Stresses and HAZ Effects</p><p><strong>Residual stresses</strong> are internal stresses that exist in a material in the absence of any external load — they are locked in during manufacturing (from rolling, welding, or heat treatment) and can be significantly altered by fire exposure. Non-uniform heating during a fire — for example, one flange of a beam exposed to a compartment fire while the other is protected by a concrete slab — creates differential thermal expansion. When the hotter regions cool and contract, they are restrained by the cooler regions, creating a new distribution of residual tension and compression stresses throughout the cross-section.</p><p>These fire-induced residual stresses superimpose on the existing manufacturing residual stresses and on in-service stresses from applied loads. The net effect can be a significant reduction in the effective buckling resistance of columns and the lateral-torsional buckling resistance of beams — both of which are sensitive to the distribution of residual stress — even where the peak temperature did not approach 600°C. The <strong>Heat-Affected Zone (HAZ)</strong> adjacent to welds is particularly vulnerable: weld HAZs already contain elevated residual tensile stresses and microstructural gradients from the original welding process; fire exposure can destabilize these zones and initiate cracking that propagates during post-fire loading. FEMA 355D guidance on weld quality and fracture assessment is directly applicable here.</p></td></tr></table><table><tr><td></td></tr></table><table><tr><td><p>Section 3</p><h2>Field Assessment and NDT — How Engineers Examine Fire-Damaged Steel</h2><p>Post-fire structural assessment follows a defined sequence: first, establish scene safety and document the fire pattern per <strong>NFPA 921</strong> (<em>Guide for Fire and Explosion Investigations</em>), which provides the scientific methodology for establishing fire origin and heat-flux patterns. Then conduct systematic visual inspection, deploy non-destructive testing (NDT), and collect material samples where laboratory confirmation is required. AISC Design Guide 19 (2nd ed.) structures this process into three phases: pre-assessment, detailed assessment, and repair/replacement design.</p><p>Visual Inspection — What to Look For</p><p>Visual inspection is the first and most cost-effective assessment tool, but it requires a trained eye. Key indicators to document include: <strong>member distortion</strong> (out-of-straightness, permanent deflection, warping of flanges); <strong>local buckling</strong> (wrinkling or rippling of the web or flange plates under fire-induced compressive loads); <strong>connection damage</strong> (bolt head distortion, shear tab cracking, weld cracking); and <strong>surface discoloration</strong>, which serves as a crude thermometer (detailed in Section 4's field indicator table). Paint condition is also diagnostic — intumescent fire protection paint that has fully activated indicates the steel surface reached approximately 150–200°C minimum; charred or burned-through organic paint suggests higher exposure.</p><p>Adjacent non-steel materials provide important corroborating temperature evidence: timber char depth can be analyzed per ASTM E2226; glass melting and distortion indicates ~700–800°C; aluminum melting (~660°C) in window frames or cladding confirms localized temperatures above that threshold. These calibration points help the engineer interpolate likely steel temperatures even where direct thermal data is unavailable — precisely the approach recommended in NFPA 921 §6 (scientific method for hypothesis testing).</p><p>NDT Methods Comparison</p><table><tr><td>Method</td><td>Objective / What It Finds</td><td>Best Use in Fire Damage Context</td><td>Pitfalls &amp; Limitations</td></tr><tr><td>Magnetic Particle Inspection (MPI)</td><td>Detects surface and near-surface cracks by revealing disruptions in magnetic flux lines dusted with iron particles.</td><td>Weld toes and HAZ cracking; bolt holes with fire-induced crack initiation; connection plates. Fast and relatively low-cost for large coverage areas.</td><td>Only works on ferromagnetic materials. Surface must be clean of scale and soot. Cannot detect sub-surface defects deeper than ~3–5mm. Phase-transformed steel (e.g., martensite zones) may give misleading flux patterns.</td></tr><tr><td>Ultrasonic Testing (UT)</td><td>High-frequency sound waves (typically 2–10 MHz) travel through steel and reflect off internal discontinuities, measuring their depth, size, and orientation.</td><td>Full-penetration welds in moment connections; detection of delaminations or internal cracking in thick sections; measuring remaining wall thickness on fire-distorted hollow sections. Essential per FEMA 355D §4 weld assessment protocols.</td><td>Requires a trained and certified operator (minimum ASNT Level II). Scale, heavy oxidation, and surface roughness from fire damage impede coupling — surface preparation required. Coarse-grained microstructure after high-temperature exposure can scatter signals and reduce resolution.</td></tr><tr><td>Time-of-Flight Diffraction (TOFD)</td><td>Advanced UT method using diffracted (not reflected) wave signals to precisely size and locate weld defects and cracks in two dimensions.</td><td>Critical moment-frame weld-to-column flange connections in high-consequence buildings; quantifying crack height and depth for fitness-for-purpose fracture mechanics assessment. More accurate than conventional UT for sizing planar defects (cracks).</td><td>Higher equipment cost and operator skill requirement than conventional UT. Reduced sensitivity for defects very close to the scanning surface (the "dead zone" within ~3–5mm of the scan face). Not suited to thin members under ~10mm. Interpretation requires specialist review.</td></tr><tr><td>Portable Hardness Testing (Brinell / Vickers)</td><td>Indentation tests that measure resistance of the steel surface to permanent deformation, correlating with approximate tensile strength (1 HB ≈ 3.45 MPa UTS as a rough guide).</td><td>Bolt shank screening (compare against minimum specification hardness); rapid triage of members to identify zones of anomalous hardness suggesting phase transformation; confirming grade conformance where mill certificates are unavailable. Leeb rebound instruments practical for in-situ structural access.</td><td>Hardness correlates with strength but NOT with toughness — a hardened (martensitic) steel may pass a hardness check yet be dangerously brittle. Surface scale and work-hardened oxide layers from fire give falsely elevated readings if not removed. Not a substitute for full coupon testing above 600°C exposure.</td></tr></table><p><strong>Coupon Sampling and Laboratory Testing:</strong> Where NDT reveals anomalies or where peak temperatures are suspected to have exceeded 600°C, <strong>coupon specimens</strong> (small flat or round bars machined from the actual structure) are cut and tested in a laboratory per <strong>ASTM E8/E8M</strong> (<em>Standard Test Methods for Tension Testing of Metallic Materials</em>) to determine measured yield strength, ultimate tensile strength, and elongation at fracture. <strong>ASTM A370</strong> (<em>Standard Test Methods and Definitions for Mechanical Testing of Steel Products</em>) prescribes the specific specimen geometry and test procedures for structural steel products. Coupon locations should be chosen to represent the worst-case fire exposure zone and should include a reference coupon from an unexposed member of the same section for baseline comparison. Charpy impact testing (notched specimens struck by a swinging hammer) can also be performed if blue brittleness or toughness reduction is suspected.</p></td></tr></table><table><tr><td></td></tr></table><table><tr><td><p>Section 4</p><h2>Repair or Replace? — The Decision Framework and Connection Forensics</h2><p>The repair-or-replace decision is the most consequential output of a post-fire structural assessment, and it must be made on evidence — not on visual appearance alone, not on the owner's economic preference, and not on the contractor's availability. AISC Design Guide 19 and SCI P375 both frame this as a three-level hierarchical check. A member that fails any level must be evaluated for replacement or major repair before proceeding:</p><table><tr><td><p>Level 1 — Member Geometry</p><p>Measure out-of-straightness, residual deflection, and flange/web distortion against code permissible limits (e.g., L/1000 out-of-straightness for columns per AISC §I5). Visually acceptable members may still fail geometric limits under precise survey. Members with local buckling of the web or flange are generally not repairable in-situ and require replacement.</p></td></tr><tr><td></td></tr><tr><td><p>Level 2 — Connection Integrity</p><p>Inspect all bolted and welded connections in the fire-affected zone. Apply FEMA 355D protocols for weld cracking assessment: all full-penetration welds in moment connections must be UT-tested if peak temperature is suspected above 400°C. Bolt screening is addressed below. A member with geometrically acceptable members but compromised connections cannot be safely reloaded.</p></td></tr><tr><td></td></tr><tr><td><p>Level 3 — Material Properties</p><p>Where Levels 1 and 2 are acceptable, confirm material properties through hardness testing and, if required, coupon testing per ASTM E8/A370. Compare measured yield strength and elongation against the minimum specified values for the steel grade. Members where coupon testing reveals yield strength loss &gt;10% or elongation reduction &gt;20% from specification should be replaced. Microstructural examination (metallographic section, optical microscopy) may be warranted where phase transformation is suspected.</p></td></tr></table><p>Connection Forensics — Bolt Degradation</p><p>High-strength structural bolts are among the most thermally vulnerable elements in a steel connection. The controlled proof-load process that gives <strong>ASTM A325</strong> and <strong>ASTM A490</strong> bolts their high strength involves heat treatment (quench and temper), and elevated temperature exposure partially reverses this treatment — a process called <strong>tempering back</strong> or stress relief. Critically, the shank of a fully installed bolt may be partially shielded by the connection plates, creating a thermal gradient where the exposed bolt head and nut are hotter than the shank, making field assessment unreliable by visual inspection alone.</p><table><tr><td>Bolt Type</td><td>Shear Strength Retained at 400°C</td><td>Shear Strength Retained at 600°C</td><td>Post-Fire Protocol</td></tr><tr><td>ASTM A325<br/>Min. tensile 830 MPa; medium-carbon steel, Q&amp;T</td><td>~82%</td><td>~33%</td><td>Portable hardness test all bolts in fire zone. Replace any bolt with Brinell hardness below 235 HB (minimum spec threshold) or if peak temp confirmed ≥600°C.</td></tr><tr><td>ASTM A490<br/>Min. tensile 1040 MPa; alloy steel, Q&amp;T; higher-grade than A325</td><td>~85%</td><td>~38%</td><td>Same hardness protocol. Note: A490 bolts are more susceptible to hydrogen embrittlement if rapid cooling (quenching) occurred — inspect for head cracking. Replace all if T ≥ 600°C confirmed.</td></tr></table><p>Field Temperature Estimation — Indicator Table</p><p>In the absence of installed thermal monitoring (thermocouples or thermal paint), post-fire temperature estimation relies on physical indicators. The following table — synthesizing guidance from NFPA 921, SCI P288, and AISC Design Guide 19 — provides a systematic approach. Note that these are approximate correlations; actual peak temperatures require corroboration from multiple independent indicators before engineering conclusions are drawn.</p><table><tr><td>Observable Indicator</td><td>Approximate Temperature (°C)</td><td>What It Tells the Engineer</td><td>Code/Guidance Reference</td></tr><tr><td>Steel surface: straw/golden-yellow oxide discoloration</td><td>~200–250°C</td><td>Oxide layer forming; blue brittleness zone approaching. Stiffness slightly reduced. Yield strength nominally intact.</td><td>NFPA 921 §6.3; SCI P288 §4.2</td></tr><tr><td>Steel surface: blue/purple oxide (characteristic blue brittleness color)</td><td>~250–320°C</td><td>Blue brittleness confirmed. Toughness reduced despite strength appearing intact on hardness test. Full Charpy impact testing warranted at connections.</td><td>EN 1993-1-2 §3.2; SCI P288 §4.2; AISC DG19 §3.4</td></tr><tr><td>Steel surface: grey oxide; paint fully blistered and carbonized</td><td>~400–500°C</td><td>k<sub>E,θ</sub> = 0.60–0.70. Stiffness significantly reduced. Yield strength nominally intact (k<sub>y,θ</sub> = 0.78–1.00). Bolts retain 82–85% shear strength — but verify by hardness.</td><td>EN 1993-1-2 Table 3.1; AISC DG19 §3.5</td></tr><tr><td>Grey-black thick oxide scale; steel softened/distorted; adjacent aluminum melted</td><td>~600–700°C</td><td>Critical: k<sub>y,θ</sub> = 0.23–0.47; k<sub>E,θ</sub> = 0.13–0.31. Bolt shear capacity &lt;40%. Phase transformation likely beginning. NDT + coupon testing mandatory.</td><td>EN 1993-1-2 Table 3.1; FEMA 355D §4; SCI P375 §5</td></tr><tr><td>Heavy surface scale; visible permanent deformation; glass pool residue; timber char through full section</td><td>≥750–850°C</td><td>Full austenitic transformation likely. Post-fire microstructure unknown and potentially martensitic. k<sub>y,θ</sub> approaching 0.11; k<sub>E,θ</sub> approaching 0.09. Presume replacement pending testing.</td><td>EN 1993-1-2 §3.2; SCI P288 §5; NFPA 921 §6</td></tr><tr><td>Timber char depth: 1mm char ≈ ~1 min of exposure at standard fire curve; ~25–40mm char typical in 30-min fire</td><td>Correlate with adjacent steel exposure</td><td>Provides fire duration estimate. Cross-reference with steel discoloration zone to triangulate peak temperature at steel surface.</td><td>NFPA 921 §5.5; ASTM E2226</td></tr></table><p><strong>Weld Assessment and FEMA 355D:</strong> Following the 1994 Northridge earthquake, FEMA 355D (<em>State of the Art Report on Connection Performance</em>) documented widespread fracture of welded moment-frame connections that had been considered satisfactory. The same vulnerabilities — weld root cracks, HAZ toughness deficiency, lack-of-fusion at the backing bar — are activated by fire exposure and firefighting operations. FEMA 355D Section 4 protocols require that any full-penetration groove weld in a special moment frame (SMF) connection exposed to fire above 400°C be ultrasonically tested before the structure is reloaded. This requirement is increasingly being adopted by forensic engineers for all moment connections regardless of seismic zone, given the cost consequences of undetected weld cracking under gravity reloading.</p></td></tr></table><table><tr><td><p>■ Key Takeaway</p><p><strong>The most dangerous mistake in post-fire steel assessment is equating visual normalcy with structural safety.</strong> A steel beam that returned to room temperature and shows no distortion may have lost 50% of its yield strength (if exposed to 600°C), may have brittle connections (if in the 200–300°C blue brittleness zone), or may have an internally cracked weld that will fracture at first reloading.</p><p>The EN 1993-1-2 reduction factors are the quantitative backbone of European fire engineering — commit the 600°C thresholds to memory: <em>k<sub>y,θ</sub> = 0.47</em> (53% yield strength lost) and <em>k<sub>E,θ</sub> = 0.31</em> (69% stiffness lost). Above ~720°C (Ac1), material is permanently transformed. A325 bolts retain only ~33% shear capacity at 600°C; A490 bolts only ~38%.</p><p>The correct workflow: <strong>establish peak temperature from multiple field indicators → screen all connections with NDT → apply the three-level decision framework → confirm material properties by coupon testing where warranted.</strong> Issue no clearance for reoccupancy until all three levels are resolved. This is not excessive caution — it is the minimum defensible standard under EN 1993-1-2, AISC Design Guide 19, SCI P288/P375, and FEMA 355D.</p></td></tr></table><table><tr><td></td></tr></table><table><tr><td><p>Appendix</p><h2>References &amp; Standards Cited</h2><table><tr><td>Standard / Code</td><td>Relevant Clauses / Sections</td><td>Application in Post-Fire Assessment</td></tr><tr><td>EN 1993-1-2:2005<br/>Eurocode 3 Part 1-2: Structural Fire Design</td><td>§3.2 Material Properties; Table 3.1 (k<sub>y,θ</sub>, k<sub>E,θ</sub> reduction factors); §4 Structural Fire Design methods</td><td>Primary source for temperature-dependent reduction factors used to calculate residual capacity of steel members and connections post-fire.</td></tr></table></td></tr></table>[[IMGFILE:post-324.jpg|generated_image_toolu_018Rc6vkRrDSMyW4LcVAUQQT.jpg]]</article><p><a href="/post/323">Previous article</a> | <a href="/library">All articles</a> | <a href="/post/325">Next article</a></p></div><script>const configuration={"documents":["assets/2D7EQHMN.jpg","assets/2L3TNOC4.woff2","assets/3XFOYUCL.jpg","assets/6HBTCF3E.woff2","assets/6SLPSXEH.jpg","assets/7UAGB34N.woff2","assets/AE2YLK5C.jpg","assets/BJGBVURS.jpg","assets/D2R2RAH2.jpg","assets/DCUCO6EG.woff2","assets/DYXVC6JC.jpg","assets/E34RMFMI.woff2","assets/E6V57EIK.jpg","assets/EDUFJISK.woff2","assets/ESVYJHOG.woff2","assets/F5VMG4UY.jpg","assets/FO2IQCTN.jpg","assets/FVBAF4IY.jpg","assets/GWBPHQBQ.woff2","assets/KZYIEKM3.woff2","assets/M3U42OKC.jpg","assets/MLIVVTW4.jpg","assets/NUCQDOMQ.jpg","assets/PCRBJMNY.jpg","assets/PQNVRRKH.otf","assets/RK4X2PXO.woff2","assets/UMQYETUO.jpg","assets/WBLUZRA3.jpg","assets/WM77GZQE.ttf","assets/X3CST44S.jpg","assets/XLZJ5VFT.jpg","assets/YIV3ICR5.jpg","assets/ZITNQAWX.woff2"],"hasStyles":true,"host":location.origin,"lease":"eyJmIjoiZmlsZS0wMU04ODRNOEhCRjZWTUJFQlBLUzhDV0NFRyIsInIiOiJmaWxlcmV2aXNpb24tMDFNOFdDRVo0UVIyOThKR0gyV004VFhBNjAiLCJvIjoidXNlci0wMU04NDlSTUpLR1BKRVRWQTNKRjQzRDZKUSIsInUiOiJ1c2VyLTAxTTg0OVJNSktHUEpFVFZBM0pGNDNENkpRIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNODQ5Uk1KS0dQSkVUVkEzSkY0M0Q2SlEvaG9zdGVkLWZpbGUvZmlsZS0wMU04ODRNOEhCRjZWTUJFQlBLUzhDV0NFRy8wYmQ1NjE2NTM3ZGEyYTNjMzYxYjg3MjVkYTE5NmQyNWRhZTkyMWRjOGFmMTYzYjRjMzI2OWQ5Y2ZiYzI0NGY3IiwiaSI6MTc5NjI0ODk1NSwiZSI6MTc5NjI0OTAxNX0.xMehpLDWOzuGgrXzG6CI86pUofthyF9K5W0bfX5tFoI","origin":"https://files.instinct.com","styleAssets":["assets/2L3TNOC4.woff2","assets/GWBPHQBQ.woff2","assets/6HBTCF3E.woff2","assets/7UAGB34N.woff2","assets/ZITNQAWX.woff2","assets/RK4X2PXO.woff2","assets/E34RMFMI.woff2","assets/DCUCO6EG.woff2","assets/WM77GZQE.ttf","assets/EDUFJISK.woff2","assets/ESVYJHOG.woff2","assets/PQNVRRKH.otf","assets/KZYIEKM3.woff2"]};
+(() => {
+ let lease = configuration.lease;
+ const started = performance.now();
+ let leaseReceived = started;
+ let renewed = [];
+ const media = new WeakMap();
+ const nativeHost = window.parent === window && typeof window.ReactNativeWebView?.postMessage === 'function';
+ const postNative = nativeHost ? window.ReactNativeWebView.postMessage.bind(window.ReactNativeWebView) : null;
+ const imageStyle = document.createElement('style');
+ imageStyle.textContent = 'img[data-instinct-loading]{background:linear-gradient(90deg,var(--ds-hairline,#eae9ea) 25%,var(--ds-page,#fbfafa) 50%,var(--ds-hairline,#eae9ea) 75%);background-size:200% 100%;animation:instinct-image-loading 1.6s ease-in-out infinite;color:transparent}@keyframes instinct-image-loading{to{background-position:-200% 0}}@media(prefers-reduced-motion:reduce){img[data-instinct-loading]{animation:none}}';
+ document.head.append(imageStyle);
+ // The shared app-shell stylesheet pins html, body and #root to a fixed viewport-height scroller; in the web iframe a File must grow with its content so the shell sizes the frame to it. When hosted top-level in the native WebView, the WebView itself is the scroller and native <dialog:modal> anchors directly to its viewport.
+ if (!nativeHost) {
+   const frameStyle = document.createElement('style');
+   frameStyle.textContent = 'html,body,#root{position:static!important;height:auto!important;overflow:visible!important;overflow-x:clip!important;overscroll-behavior:auto!important}';
+   document.head.append(frameStyle);
+   const modalStyle = document.createElement('style');
+   modalStyle.textContent = 'html[data-instinct-modal-viewport] dialog:modal{position:fixed!important;top:var(--instinct-modal-top)!important;bottom:var(--instinct-modal-bottom)!important;max-height:var(--instinct-modal-height)!important;margin-top:auto!important;margin-bottom:auto!important}html[data-instinct-modal-ack][data-instinct-modal-pending] dialog:modal,html[data-instinct-modal-ack][data-instinct-modal-pending] dialog:modal::backdrop{opacity:0!important;pointer-events:none!important}';
+   document.head.append(modalStyle);
+ }
+ const channel = crypto.randomUUID();
+ const send = (type, value, details) => {
+   const payload = {...details, source:'instinct-file', channel, type, value};
+   if (postNative) postNative(JSON.stringify(payload));
+   else parent.postMessage(payload, configuration.origin);
+ };
+ const requests = new Map();
+ const request = (method, params) => new Promise(resolve => {
+   if (requests.size >= 32) { resolve({status:'unavailable'}); return; }
+   const id = crypto.randomUUID();
+   const timer = setTimeout(() => { requests.delete(id); resolve({status:'unknown'}); }, 20000);
+   requests.set(id, result => { clearTimeout(timer); requests.delete(id); resolve(result); });
+   send('request', {id, method, params});
+ });
+ const assetURL = value => {
+   const url = new URL(value, configuration.host + '/');
+   if (url.origin === configuration.host) url.searchParams.set('lease', lease);
+   return url.href;
+ };
+ // A link to one of the File's own files (an imported PDF, a copied public/ file) rather than a route; the gateway lists them, since a route can have a dot too, such as /day/11.05.
+ const documents = new Set(configuration.documents);
+ const fileLink = anchor => {
+   try {
+     const url = new URL(anchor.getAttribute('href') || '', configuration.host + '/');
+     return url.origin === configuration.host && documents.has(decodeURIComponent(url.pathname.slice(1))) ? url : null;
+   } catch { return null; }
+ };
+ const fetchOriginal = window.fetch.bind(window);
+ // detail is a runtime error's message, base64url-encoded into the path: the content edge and the API drop query strings before the gateway.
+ const metric = (event, detail) => {
+   let path = '/_instinct/' + event + '/' + Math.min(300000, Math.round(performance.now() - started));
+   if (detail) path += '/' + btoa(String.fromCharCode(...new TextEncoder().encode(detail.slice(0, 200)))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+   void fetchOriginal(assetURL(path), {credentials:'omit'}).catch(() => {});
+ };
+ const waitForLease = () => new Promise(resolve => {
+   const timer = setTimeout(() => { renewed = renewed.filter(callback => callback !== done); resolve(); }, 10000);
+   const done = () => { clearTimeout(timer); resolve(); };
+   renewed.push(done); send('renew', null);
+ });
+ window.fetch = async (input, init) => {
+   const value = typeof input === 'string' ? input : input instanceof URL ? input.href : input.url;
+   const url = new URL(value, configuration.host + '/');
+   if (url.origin !== configuration.host) return fetchOriginal(input, init);
+   const request = new Request(assetURL(url.href), input instanceof Request ? input : init);
+   const options = {...init, credentials:'omit'};
+   const response = await fetchOriginal(new Request(request.clone(), options));
+   if (response.status !== 401) return response;
+   await waitForLease();
+   return fetchOriginal(new Request(assetURL(url.href), new Request(request, options)));
+ };
+ const styleAssets = new Map();
+ const styleAsset = href => {
+   if (!styleAssets.has(href)) {
+     styleAssets.set(href, window.fetch(href).then(response => {
+       if (!response.ok) throw new Error('Style asset unavailable');
+       return response.blob();
+     }).then(blob => URL.createObjectURL(blob)));
+   }
+   return styleAssets.get(href);
+ };
+ const inlineStyles = new WeakMap();
+ const materializeStyle = async css => {
+   const replacements = new Map();
+   await Promise.all([...css.matchAll(/url\(["']?([^)'"\s]+)["']?\)/g)].map(async ([, value]) => {
+     const url = new URL(value, configuration.host + '/');
+     if (value.startsWith('#') || url.origin !== configuration.host) return;
+     const fragment = url.hash; url.hash = ''; url.searchParams.delete('lease');
+     replacements.set(value, await styleAsset(url.href) + fragment);
+   }));
+   return css.replace(/url\(["']?([^)'"\s]+)["']?\)/g, (match, value) => replacements.has(value) ? 'url("' + replacements.get(value) + '")' : match);
+ };
+ // Reused images (for example a product photo in a newly opened dialog) have no intrinsic size until they decode again.
+ const imageSizes = new Map(), imageRatioHints = new WeakMap();
+ const reserveImageSpace = element => {
+   const source = element.getAttribute('src');
+   const hint = imageRatioHints.get(element);
+   if (hint && hint.source === source && element.style.aspectRatio === hint.ratio && !element.complete && !element.srcset && element.parentElement?.tagName !== 'PICTURE' && element.closest('dialog')) return;
+   if (hint && element.style.aspectRatio === hint.ratio) element.style.setProperty('aspect-ratio', hint.previous, hint.priority);
+   imageRatioHints.delete(element);
+   if (!source || element.srcset || element.parentElement?.tagName === 'PICTURE') return;
+   const url = new URL(source, configuration.host + '/');
+   if (url.origin !== configuration.host) return;
+   url.searchParams.delete('lease');
+   if (element.complete && element.naturalWidth > 0) {
+     imageSizes.set(url.href, element.naturalWidth + ' / ' + element.naturalHeight);
+     return;
+   }
+   const size = imageSizes.get(url.href);
+   if (!size || !element.closest('dialog') || element.hasAttribute('width') || element.hasAttribute('height') || getComputedStyle(element).aspectRatio !== 'auto') return;
+   const ratio = 'auto ' + size;
+   const previous = element.style.aspectRatio, priority = element.style.getPropertyPriority('aspect-ratio');
+   element.style.setProperty('aspect-ratio', ratio, priority);
+   imageRatioHints.set(element, {source, ratio: element.style.aspectRatio, previous, priority});
+ };
+ const rewrite = element => {
+   if (!element.isConnected || element instanceof HTMLScriptElement) return; if (element instanceof HTMLLinkElement && /^(canonical|alternate)$/.test(element.rel)) return;
+   // The shell sizes this frame to its content, so native lazy loading waits for the parent page to scroll each image into view and it pops in late.
+   if (element instanceof HTMLImageElement) { if (element.loading === 'lazy') element.loading = 'eager'; reserveImageSpace(element); element.toggleAttribute('data-instinct-loading', !element.complete); }
+   if (element instanceof HTMLAnchorElement) {
+     try {
+       const url = new URL(element.getAttribute('href') || '', configuration.host + '/');
+       if ((url.origin !== configuration.host && ['https:', 'http:', 'mailto:', 'tel:'].includes(url.protocol)) || fileLink(element)) {
+         element.target = '_blank';
+         element.rel = 'noopener noreferrer';
+       }
+     } catch {}
+   }
+   for (const attribute of ['src', 'href', 'poster']) {
+     if (element instanceof HTMLAnchorElement && attribute === 'href') continue;
+     const value = element.getAttribute(attribute);
+     const current = media.get(element);
+     if (attribute === 'src' && current && value !== current.url && value !== current.source) {
+       if (current.url) URL.revokeObjectURL(current.url); media.delete(element);
+     }
+     if (!value || value.startsWith('#')) continue;
+     const url = new URL(value, configuration.host + '/');
+     if (url.origin !== configuration.host || element instanceof HTMLAnchorElement) continue;
+     if (attribute === 'src' && (element instanceof HTMLMediaElement || element instanceof HTMLSourceElement && element.parentElement instanceof HTMLMediaElement)) {
+       if (current?.source === value) {
+         if (current.url) element.setAttribute('src', current.url);
+         continue;
+       }
+       const pending = {source:value}; media.set(element, pending);
+       void window.fetch(value).then(response => { if (!response.ok) throw new Error('Media unavailable'); return response.blob(); }).then(blob => {
+         if (media.get(element) !== pending || !element.isConnected) return;
+         pending.url = URL.createObjectURL(blob); element.setAttribute('src', pending.url);
+         if (element instanceof HTMLSourceElement) element.parentElement.load();
+       }).catch(() => send('load-failed', null));
+       continue;
+     }
+     const next = assetURL(value);
+     if (value !== next) element.setAttribute(attribute, next);
+   }
+   const srcset = element.getAttribute('srcset');
+   if (srcset && !srcset.includes('data:')) {
+     const next = srcset.split(',').map(candidate => { const [url, ...descriptor] = candidate.trim().split(/\s+/); return [assetURL(url), ...descriptor].join(' '); }).join(', ');
+     if (srcset !== next) element.setAttribute('srcset', next);
+   }
+   const style = element.getAttribute('style');
+   if (style && inlineStyles.get(element)?.style !== style) {
+     const pending = {style}; inlineStyles.set(element, pending);
+     void materializeStyle(style).then(next => {
+       if (inlineStyles.get(element) !== pending || element.getAttribute('style') !== style || !element.isConnected) return;
+       pending.style = next;
+       if (style !== next) element.setAttribute('style', next);
+     }).catch(() => send('load-failed', null));
+   }
+ };
+ // A file link carries the lease only while it is followed: leases expire within a minute, so one written at render time would fail later, and a copied address would hand it on.
+ for (const type of ['click', 'auxclick']) document.addEventListener(type, event => {
+   if (!(event.target instanceof Element)) return;
+   const anchor = event.target.closest('a[href]');
+   if (!anchor) return;
+   rewrite(anchor);
+   const url = fileLink(anchor);
+   if (!url || event.button > 1) return;
+   // The sandbox blocks downloads, so the shell starts them, under the link's download name since an imported file is served under a hashed one.
+   if (/\.(?:csv|zip)$/i.test(url.pathname)) {
+     event.preventDefault();
+     send('download', url.pathname, {name: anchor.getAttribute('download') || null});
+     return;
+   }
+   // The shell renews every forty seconds, so an older lease means renewal stalled, for example while the tab was hidden.
+   // The shell opens the tab and loads it once it holds a fresh lease: under its same-origin opener policy a tab this frame opened would come back without a handle to load it.
+   if (performance.now() - leaseReceived > 45000) {
+     event.preventDefault();
+     send('open', url.pathname + url.hash);
+     return;
+   }
+   // An SVG link has no rewritten target, so it would load the file into this frame.
+   if (!(anchor instanceof HTMLAnchorElement)) {
+     event.preventDefault();
+     window.open(assetURL(url.href), '_blank', 'noopener,noreferrer');
+     return;
+   }
+   const original = anchor.getAttribute('href'), leased = assetURL(url.href);
+   anchor.setAttribute('href', leased);
+   setTimeout(() => { if (anchor.getAttribute('href') === leased) anchor.setAttribute('href', original); });
+ }, true);
+ const releaseMedia = node => {
+   if (!(node instanceof Element) || node.isConnected) return;
+   for (const element of [node, ...node.querySelectorAll('audio,video,source')]) {
+     const current = media.get(element);
+     if (current?.url) {
+       if (element.getAttribute('src') === current.url) element.setAttribute('src', current.source);
+       URL.revokeObjectURL(current.url);
+     }
+     media.delete(element);
+   }
+ };
+ const observer = new MutationObserver(changes => {
+   for (const change of changes) {
+     if (change.type === 'attributes') rewrite(change.target);
+     for (const node of change.addedNodes) if (node instanceof Element) { rewrite(node); node.querySelectorAll('[src],[href],[poster],[srcset],[style]').forEach(rewrite); }
+     change.removedNodes.forEach(releaseMedia);
+   }
+ });
+ observer.observe(document.documentElement, {subtree:true,childList:true,attributes:true,attributeFilter:['src','href','poster','srcset','style']});
+ const imageRetries = new WeakMap();
+ document.addEventListener('load', event => { if (event.target instanceof HTMLImageElement) { reserveImageSpace(event.target); imageRetries.delete(event.target); event.target.removeAttribute('data-instinct-loading'); } }, true);
+ document.addEventListener('error', event => {
+   if (!(event.target instanceof HTMLImageElement)) return;
+   const element = event.target;
+   element.removeAttribute('data-instinct-loading');
+   const failed = new URL(element.currentSrc || element.src, configuration.host + '/');
+   if (failed.origin !== configuration.host) return;
+   const source = new URL(failed); source.searchParams.delete('lease');
+   if (imageRetries.get(element) === source.href) return;
+   imageRetries.set(element, source.href);
+   void (failed.searchParams.get('lease') === lease ? waitForLease() : Promise.resolve()).then(() => {
+     if (!element.isConnected || (element.currentSrc || element.src) !== failed.href || failed.searchParams.get('lease') === lease) return;
+     if (element.parentElement instanceof HTMLPictureElement) element.parentElement.querySelectorAll('source').forEach(rewrite);
+     rewrite(element);
+   });
+ }, true);
+ window.addEventListener('message', event => {
+   const message = event.data;
+   if (!nativeHost && (event.source !== parent || event.origin !== configuration.origin)) return;
+   if (!message || message.source !== 'instinct-shell' || message.channel !== channel) return;
+   if (message.type === 'modal-viewport' && message.value && ['top','bottom','height'].every(key => typeof message.value[key] === 'number' && Number.isFinite(message.value[key]))) {
+     modalViewport = null;
+     for (const key of ['top','bottom','height']) document.documentElement.style.setProperty('--instinct-modal-' + key, message.value[key] + 'px');
+     document.documentElement.setAttribute('data-instinct-modal-viewport', '');
+     if (typeof message.value.open === 'boolean') document.documentElement.setAttribute('data-instinct-modal-ack', '');
+     if (!modalOpen || message.value.open !== false) document.documentElement.removeAttribute('data-instinct-modal-pending');
+   }
+   if (message.type === 'response' && message.value && typeof message.value.id === 'string') {
+     requests.get(message.value.id)?.(message.value.result);
+   }
+   if (message.type === 'lease' && typeof message.value === 'string' && message.value.length <= 2048) {
+     lease = message.value; leaseReceived = performance.now();
+     const callbacks = renewed; renewed = []; callbacks.forEach(callback => callback());
+   }
+   if (message.type === 'route' && typeof message.value === 'string' && message.value.length <= 2048 && message.value.startsWith('/') && !message.value.startsWith('//')) {
+     window.dispatchEvent(new CustomEvent('instinct-route', {detail:message.value}));
+   }
+   if (message.type === 'live' && message.value && typeof message.value === 'object' && typeof message.value.kind === 'string') {
+     for (const listener of [...liveListeners]) listener(message.value);
+   }
+ });
+ // Live Files: the shell holds the stream and forwards each op and focus, and resync when the File must read its live data again; this frame never sees the stream or its ticket. The kit's live store subscribes. For a focus the kit finds the element and reveal reports where it is, so the shell can scroll its page, which is the one scroller.
+ const liveListeners = new Set();
+ // A File that reads its live data gives its first read here while it renders, and ready waits for it, so the first paint already has the data.
+ const liveHolds = [];
+ const live = Object.freeze({
+   subscribe: listener => { liveListeners.add(listener); return () => { liveListeners.delete(listener); }; },
+   hold: read => { if (read && typeof read.then === 'function' && liveHolds.length < 8) liveHolds.push(Promise.resolve(read).catch(() => {})); },
+   reveal: (request, element) => {
+     if (typeof request !== 'number' || !(element instanceof Element)) return;
+     if (nativeHost) {
+       if (typeof element.scrollIntoView === 'function') element.scrollIntoView({behavior:'smooth', block:'center'});
+       return;
+     }
+     const bounds = element.getBoundingClientRect();
+     send('live-reveal', {request, top: Math.max(0, bounds.top + window.scrollY), bottom: Math.max(0, bounds.bottom + window.scrollY)});
+   },
+ });
+ let errorCount = 0;
+ const rejectionMessage = reason => { try { return 'Unhandled rejection: ' + (reason instanceof Error ? reason.message : String(reason)); } catch { return 'Unhandled rejection'; } };
+ window.addEventListener('error', event => { if (++errorCount <= 20) { const message = String(event.message).slice(0,1024); send('diagnostic', message); metric('error', message); } });
+ window.addEventListener('unhandledrejection', event => { if (++errorCount <= 20) { send('diagnostic','Unhandled application promise rejection'); metric('error', rejectionMessage(event.reason)); } });
+ window.instinctFile = Object.freeze({initialRoute: decodeURIComponent((location.hash.slice(1).startsWith('/') && location.hash.slice(1)) || location.pathname || '/'), route: path => {if (typeof path === 'string' && path.startsWith('/') && !path.startsWith('//') && path.length <= 2048) { if (window.parent === window) { if (location.pathname + location.search !== path) history.pushState(null, '', path); } else send('route',path);}}, asset: assetURL, request, live}); if (window.parent === window) window.addEventListener('popstate', () => { window.dispatchEvent(new CustomEvent('instinct-route', {detail: location.pathname + location.search || '/'})); });
+ const loadStyles = async () => {
+   if (!configuration.hasStyles) return;
+   const requested = window.fetch('main.css');
+   // The gateway names the files main.css loads, so they are on their way before the stylesheet has arrived. They are asked for after the script and the stylesheet, which a browser that sends six requests at a time would otherwise hold behind them. The stylesheet waits on these same fetches, and a failed one fails it as before; the catch only keeps that failure from being reported twice.
+   for (const name of configuration.styleAssets || []) styleAsset(new URL(name, configuration.host + '/').href).catch(() => {});
+   const response = await requested;
+   if (!response.ok) throw new Error('Styles unavailable');
+   const css = await materializeStyle(await response.text());
+   const stylesheet = document.createElement('style');
+   stylesheet.textContent = css + '\nbody:has(> #root > .artifact-card){background:transparent}body:has(> #root > .artifact-card)>#root{padding:0}#root>.artifact-card{border-radius:0;box-shadow:none;background:transparent}'; document.head.append(stylesheet);
+ };
+ const waitForContent = async () => {
+   const root = document.getElementById('root');
+   if (!root.hasChildNodes()) await new Promise((resolve, reject) => {
+     const mounted = new MutationObserver(() => {
+       if (root.hasChildNodes()) { clearTimeout(deadline); mounted.disconnect(); resolve(); }
+     });
+     const deadline = setTimeout(() => {
+       mounted.disconnect(); reject(new Error('File did not render within 30 seconds'));
+     }, 30000);
+     mounted.observe(root, {childList:true});
+   });
+   // The wait is short: a slow or lost read must not keep the rest of the File hidden, and its data still arrives when the read returns. The extra turn lets the File render what the read brought.
+   if (liveHolds.length) {
+     await Promise.race([Promise.all(liveHolds), new Promise(resolve => setTimeout(resolve, 1500))]);
+     await new Promise(resolve => setTimeout(resolve));
+   }
+   // Layout starts font loading even while the parent keeps this frame offscreen.
+   root.getBoundingClientRect();
+   const images = [...root.querySelectorAll('img')].filter(image => {
+     const bounds = image.getBoundingClientRect();
+     return bounds.width > 0 && bounds.height > 0 && bounds.bottom > 0 && bounds.top < innerHeight && bounds.right > 0 && bounds.left < innerWidth;
+   });
+   const assets = Promise.all([...styleAssets.values(), document.fonts.ready, ...images.map(image => {
+     image.loading = 'eager';
+     // A missing image must not hide the rest of the file indefinitely.
+     return image.decode().catch(() => {});
+   })]);
+   // Slow media must not keep already-rendered content hidden.
+   await Promise.race([assets, new Promise(resolve => setTimeout(resolve, 500))]);
+ };
+ // A native dialog needs the visible viewport, not the full document height of the expanded frame.
+ let modalOpen = false, modalViewport = null;
+ const reportModal = () => {
+   const open = document.querySelector('dialog:modal') !== null;
+   if (open === modalOpen) return;
+   modalOpen = open;
+   document.documentElement.toggleAttribute('data-instinct-modal-pending', open);
+   if (open && modalViewport === null) modalViewport = window.innerHeight;
+   send('modal', open);
+   if (!open) reportHeight();
+ };
+ if (!nativeHost) new MutationObserver(reportModal).observe(document.documentElement, {subtree:true,childList:true,attributes:true,attributeFilter:['open']});
+ // The trusted shell sizes this frame to its content so one page scroll carries the hero, the card and the file together.
+ let reportedHeight = 0, lastViewport = window.innerHeight, lastHeight = 0, mutated = false, lastSettled = 0, coincidences = 0;
+ // Images, media and fonts that finished, so growth they cause can be told from growth that only follows the viewport.
+ const settledResources = () => {
+   let count = 0;
+   for (const image of document.images) if (image.complete) count++;
+   for (const media of document.querySelectorAll('video, audio')) if (media.readyState > 0) count++;
+   document.fonts.forEach((font) => { if (font.status === 'loaded') count++; });
+   return count;
+ };
+ const reportHeight = () => {
+   // Closing posts across frames; wait for the shell to restore our viewport before measuring viewport-sized content.
+   if (modalOpen || (modalViewport !== null && window.innerHeight !== modalViewport)) return;
+   const restoring = modalViewport !== null;
+   modalViewport = null;
+   const height = Math.ceil(document.getElementById('root').getBoundingClientRect().bottom + window.scrollY);
+   const viewportDelta = window.innerHeight - lastViewport, heightDelta = height - lastHeight;
+   const settled = settledResources(), contentChanged = !restoring && (mutated || settled !== lastSettled);
+   lastViewport = window.innerHeight; lastHeight = height; mutated = false; lastSettled = settled;
+   // Content sized in viewport units grows with the frame the shell just resized; reporting that would resize it again without end.
+   // Growth that lands with a change of the File's own, such as a DOM change or a finished image, font or video, is reported, up to
+   // three resizes in a row so content that changes on every frame cannot keep growing the frame.
+   const tracksViewport = viewportDelta > 0 && heightDelta > 0 && heightDelta <= viewportDelta;
+   if (viewportDelta !== 0 && !tracksViewport) coincidences = 0;
+   if (tracksViewport && (!contentChanged || ++coincidences > 3)) { reportedHeight = height; return; }
+   if (height === reportedHeight) return;
+   reportedHeight = height;
+   send('height', height);
+ };
+ const watchHeight = () => {
+   new MutationObserver(() => { mutated = true; }).observe(document.getElementById('root'), {subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['class','style','hidden']});
+   new ResizeObserver(reportHeight).observe(document.getElementById('root'));
+   window.addEventListener('resize', reportHeight);
+   reportHeight();
+ };
+ let scriptAttempts = 0;
+ const loadScript = () => {
+   const script = document.createElement('script');
+   script.src = assetURL('main.js'); script.crossOrigin = 'anonymous';
+   script.onload = () => { void waitForContent().then(() => { if (document.documentElement.hasAttribute('data-instinct-full-screen')) send('full-screen', null); send('ready', null); metric('ready'); if (!nativeHost) watchHeight(); }).catch(() => send('load-failed', null)); };
+   script.onerror = () => { script.remove(); if (++scriptAttempts < 3) setTimeout(loadScript, 1000 * scriptAttempts); else send('load-failed', null); };
+   document.body.append(script);
+ };
+ const preload = document.createElement('link');
+ preload.rel = 'preload'; preload.as = 'script'; preload.crossOrigin = 'anonymous'; preload.href = assetURL('main.js');
+ document.head.append(preload);
+ void loadStyles().then(loadScript).catch(() => send('load-failed', null));
+ send('handshake', null);
+ if (!nativeHost) send('modal-viewport', null);
+})();</script></body></html>

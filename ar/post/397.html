@@ -1,0 +1,389 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=fbe484e1-7c8a-4737-a63e-6c4ef4ace6f5
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. --><meta name="viewport" content="width=device-width,initial-scale=1"><title>After the Shaking Stops: How Engineers Assess, Classify, and Decide the Fate of Earthquake-Damaged RC Frame Buildings | Forensitech</title><meta name="description" content="Committee Briefing When a major earthquake strikes, reinforced concrete (RC) frame buildings — the backbone of urban construction worldwide — face a..."><link rel="canonical" href="https://forensitech.co.uk/post/397"><meta property="og:type" content="article"><meta property="og:site_name" content="Forensitech"><meta property="og:title" content="After the Shaking Stops: How Engineers Assess, Classify, and Decide the Fate of Earthquake-Damaged RC Frame Buildings | Forensitech"><meta property="og:description" content="Committee Briefing When a major earthquake strikes, reinforced concrete (RC) frame buildings — the backbone of urban construction worldwide — face a..."><meta property="og:url" content="https://forensitech.co.uk/post/397"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "After the Shaking Stops: How Engineers Assess, Classify, and Decide the Fate of Earthquake-Damaged RC Frame Buildings", "inLanguage": "en", "mainEntityOfPage": "https://forensitech.co.uk/post/397", "publisher": {"@type": "Organization", "name": "FORENSITECH LTD", "url": "https://forensitech.co.uk"}, "image": "https://forensitech.co.uk/post-img/post-397.jpg"}</script><meta property="og:image" content="https://forensitech.co.uk/post-img/post-397.jpg"><link rel="alternate" hreflang="en" href="https://forensitech.co.uk/post/397"><link rel="alternate" hreflang="ar" href="https://forensitech.co.uk/ar/post/397"><link rel="alternate" hreflang="x-default" href="https://forensitech.co.uk/post/397"></head><body><div id="root"><nav><a href="/ar/">الرئيسية</a> | <a href="/ar/library">المكتبة</a> | <a href="/ar/services">الخدمات</a> | <a href="/ar/case-studies">دراسات الحالة</a> | <a href="/ar/about">من نحن</a> | <a href="/ar/contact">اتصل بنا</a></nav><article><h1>After the Shaking Stops: How Engineers Assess, Classify, and Decide the Fate of Earthquake-Damaged RC Frame Buildings</h1><img src="/post-img/post-397.jpg" alt="After the Shaking Stops: How Engineers Assess, Classify, and Decide the Fate of Earthquake-Damaged RC Frame Buildings" width="800"><p>Committee Briefing</p><p>When a major earthquake strikes, reinforced concrete (RC) frame buildings — the backbone of urban construction worldwide — face a brutal test. Within minutes, engineers and building officials must answer the single most consequential question in post-disaster management: <em>is this building safe to enter?</em> Hours later, a deeper question emerges: <em>can it be repaired, or must it come down?</em> These decisions carry extraordinary weight. Get them wrong in the cautious direction and you strand thousands of residents and businesses unnecessarily. Get them wrong in the permissive direction and people die in aftershocks. This post walks through the full forensic workflow — from the first responder with a spray-paint can tagging a building green, yellow, or red, to the structural engineer running a computer pushover model weeks later to determine whether a badly shaken office tower has enough residual strength to justify the cost of repair. We anchor every step to the standards that govern this work: ATC-20, FEMA P-154, FEMA 306/307/308, ASCE/SEI 41-17, FEMA 356, ACI 318, ACI 369R, and Eurocode 8 (EN 1998). Real numbers, real thresholds, and the hard-won lessons of Christchurch 2011 and Kahramanmaraş 2023 bring the methodology to life.</p><h2>Section 1: The Two-Speed Response — Triage vs. Forensic Investigation</h2><p>Post-earthquake RC assessment is fundamentally a <strong>two-speed problem</strong>. Speed one is life-safety triage — the urgent, hours-to-days effort to decide who can go back inside. Speed two is forensic and engineering evaluation — the methodical, days-to-months effort to quantify what the building has left and what it will cost to bring it back. Both speeds are essential, and confusing them leads to bad outcomes.</p><p><strong>ATC-20: The Tagging Backbone.</strong> The industry standard for life-safety triage is <strong>ATC-20, “Procedures for Post-Earthquake Safety Evaluation of Buildings.”</strong> Published by the Applied Technology Council, ATC-20 provides field-tested protocols specifically designed for “on-the-spot evaluations and decisions regarding continued use and occupancy.” It operates on a <strong>two-tier inspection model</strong>:</p><ul><li><strong>Rapid Evaluation:</strong> A fast exterior and interior walkthrough — typically 15 to 30 minutes per building — to decide whether to post a placard immediately or escalate to the second tier. The inspector looks for obvious structural distress, falling hazards, and utilities danger.</li><li><strong>Detailed Evaluation:</strong> A more thorough, systematic assessment triggered when rapid findings are ambiguous, consequences are high (e.g., a hospital or apartment block), or damage patterns are complex. This tier feeds directly into the forensic investigation workflow described in Section 3.</li></ul><p><strong>The Three Placards — What Each Color Actually Means.</strong> ATC-20 communicates its findings through three standardized placards that become the legal basis for occupancy control:</p><table><thead><tr><th>Placard Color</th><th>Label</th><th>What It Means</th><th>Common Trigger</th></tr></thead><tbody><tr><td>GREEN</td><td>INSPECTED</td><td>No apparent life-safety hazard from structural damage; building may be occupied</td><td>Minor cracking, no story drift, no falling hazards</td></tr><tr><td>YELLOW</td><td>RESTRICTED USE</td><td>Specific hazards exist; entry/use restricted to stated conditions only</td><td>Partial damage, falling hazard zones, utilities, uncertain structural areas</td></tr><tr><td>RED</td><td>UNSAFE</td><td>Unsafe to occupy; risk of collapse or serious injury</td><td>Shear failure, story mechanism, large residual lean, axial distress</td></tr></tbody></table><p><em>Critical forensic note:</em> A placard color is <strong>not</strong> a repair classification. A yellow or red posting may reflect a falling cladding panel or a gas leak even when the primary structural frame retains substantial strength. Conversely, a green-tagged building can have hidden damage that reduces its safety margin for the next aftershock. The tag is a life-safety communication tool, not a structural engineering verdict.</p><p><strong>FEMA P-154: The Vulnerability Lens.</strong> <strong>FEMA P-154, “Rapid Visual Screening of Buildings for Potential Seismic Hazards”</strong> (published by FEMA, developed by ATC), is primarily a <em>pre-event</em> screening tool. An inspector walks by a building, records its construction type, age, size, and certain irregularities, and calculates a numerical score that predicts its probability of collapse in a defined earthquake. In a post-event context, FEMA P-154 is repurposed as a <strong>structured vulnerability lens</strong>: its building-typology framework (it distinguishes over a dozen structural types, including C1 — concrete moment frames — and C3 — concrete frames with unreinforced masonry infill walls) helps the forensic engineer rapidly anticipate <em>where damage is most likely to hide</em>. An older non-ductile C1 building (pre-1980 construction in most US seismic zones) triggers heightened suspicion for joint failures, short-column effects, and lap-splice distress even before a single crack is measured. Combining FEMA P-154’s pre-event score with the observed post-event damage gives the investigator a rational <strong>priority queue</strong>: which red-tagged buildings go to the front of the detailed-evaluation line.</p><p>The optimal post-earthquake workflow integrates both tools: <strong>Tag (ATC-20) → Prioritize (FEMA P-154 typology) → Stabilize → Investigate (NDT + sampling) → Model (residual capacity) → Decide (repair / retrofit / demolish).</strong></p><h2>Section 2: Reading the Damage — How Earthquakes Break RC Frames</h2><p>An earthquake does not damage a building randomly. It exploits specific structural weaknesses in predictable ways. Recognizing these patterns — and understanding what each pattern means for the building’s remaining strength — is the core skill of the post-earthquake forensic engineer. Below are the five primary failure mechanisms in RC frames, mapped to their field appearance and structural implication.</p><p><strong>1. Plastic Hinge Formation (Ductile Flexural Response)</strong></p><p>A <em>plastic hinge</em> is a zone where a beam or column has been bent so far beyond its elastic limit that the concrete cover (the outer layer of concrete protecting the steel reinforcing bars) has cracked and spalled (chipped away), exposing the steel underneath. In a well-designed modern building, this is actually <em>intentional</em>: the design philosophy of “strong column / weak beam” (codified in ACI 318 and ASCE/SEI 41-17) is to allow energy-absorbing hinges to form in beams before columns, preventing sudden story collapse. <strong>Field appearance:</strong> horizontal or diagonal cracks at beam ends and column bases; spalled concrete patches; in severe cases, buckled (bent outward) reinforcing bars. <strong>Forensic implication:</strong> not automatically catastrophic if detailing is ductile; however, repeated loading cycles progressively degrade stiffness and strength, and visible bar buckling signals that deformation capacity has been substantially consumed.</p><p><strong>2. Shear Failure (Brittle and Dangerous)</strong></p><p>Shear failure occurs when a member is torn diagonally by sliding forces rather than bent. It is <em>brittle</em> — meaning it happens suddenly with little warning — and it causes rapid, dramatic strength loss. <strong>Field appearance:</strong> the unmistakable “X” pattern of crossing diagonal cracks, crushed concrete at the center of the X, distressed or ruptured stirrups (the small rectangular loops of steel that provide shear resistance inside columns and beams). Shear failure in a column is among the highest-risk findings a forensic engineer can make. <strong>Forensic implication:</strong> major residual capacity reduction; almost always triggers a Red placard and urgent shoring of the affected story.</p><p><strong>3. Column Lap-Splice Failure (Common in Pre-1980 Buildings)</strong></p><p>A <em>lap splice</em> is where two lengths of reinforcing bar are overlapped and bonded together to transfer force from one bar to the next. In buildings designed before modern seismic codes, these splices were often placed at the worst possible location — just above a floor slab, exactly where earthquake forces create maximum demands — and the overlap length was often too short. <strong>Field appearance:</strong> longitudinal (vertical) splitting cracks along the column, heavy spalling in a band near floor level, bars visibly separating. <strong>Forensic implication:</strong> simultaneous loss of axial load capacity (the column’s ability to carry vertical building weight) and flexural capacity (its ability to resist bending); this is a high-collapse-risk finding, particularly if several columns in the same story are affected. ACI 318 and ACI 369R (the guide for seismic rehabilitation of existing buildings) contain the detailing requirements that these older buildings violated.</p><p><strong>4. Beam-Column Joint Damage</strong></p><p>The <em>beam-column joint</em> is the block of concrete where a beam meets a column. During an earthquake, this joint is subjected to extreme shear forces as the beam and column try to rotate in opposite directions. Modern codes (ACI 318, ASCE/SEI 41-17) mandate heavy confinement reinforcement (closely-spaced hoops) inside the joint; older buildings often have little or none. <strong>Field appearance:</strong> diagonal cracks through the joint core, visible concrete crushing and spalling at the joint, anchor bars pulling out of the concrete. <strong>Forensic implication:</strong> compromised moment transfer between beam and column, potentially invalidating the “strong-column/weak-beam” hierarchy the frame was designed to rely on. GPR (ground-penetrating radar) is particularly valuable here to assess confinement steel presence without demolition.</p><p><strong>5. Soft-Story / Weak-Story Mechanism (Global Instability)</strong></p><p>A <em>soft story</em> is a floor level that is significantly more flexible or weaker than the stories above it — classically the open first floor of a building with retail, parking, or a piloti (open columns) arrangement. During an earthquake, all of the building’s lateral deformation concentrates at this one weak level, producing extreme localized damage while upper floors may appear nearly undamaged. <strong>Field appearance:</strong> severe cracking and column distress concentrated at one level, visible story lean (the floor has permanently shifted sideways), infill walls (brick or block panels between columns) destroyed at that level while intact elsewhere. <strong>Forensic implication:</strong> global instability risk even under moderate aftershocks; the leaning geometry creates dangerous P-Δ (P-delta) effects, where the building’s own weight amplifies the lateral displacement and pushes it further toward collapse. This is the mechanism responsible for catastrophic pancake collapses in Kahramanmaraş 2023 and Christchurch 2011.</p><h3>Drift Thresholds: Translating Deformation into Performance Levels</h3><p><em>Interstorey drift ratio (IDR)</em> is the most field-relevant global deformation metric. It is simply the horizontal displacement of one floor relative to the floor below it, divided by the height of that story, expressed as a percentage. A 3-metre (10-foot) tall story that has shifted 30mm (1.2 inches) sideways has an IDR of 1%. Drift correlates directly with both structural and nonstructural damage severity. The following thresholds are anchored to widely used performance criteria from FEMA 356 and ASCE/SEI 41-17 for RC moment frames, combined with Eurocode 8 (EN 1998-1) nonstructural drift limits:</p><table><thead><tr><th>Drift Range</th><th>Performance Level / Limit</th><th>Source</th><th>Typical Field Conditions (RC Frames)</th></tr></thead><tbody><tr><td>&lt; 0.5%</td><td>Brittle nonstructural limit</td><td>EN 1998-1 (Eurocode 8)</td><td>Hairline cracks; brittle cladding and partitions begin to crack</td></tr><tr><td>0.5% – 0.75%</td><td>Ductile nonstructural limit</td><td>EN 1998-1 (Eurocode 8)</td><td>Wider cracking; partition damage; infill panels begin to fail</td></tr><tr><td>Up to 1.0%</td><td>Unconstrained nonstructural limit</td><td>EN 1998-1 (Eurocode 8)</td><td>Nonstructural elements detailed to move freely; frame largely elastic</td></tr><tr><td>~1%</td><td><strong>Immediate Occupancy (IO)</strong> — structural limit</td><td>FEMA 356 / ASCE/SEI 41-17</td><td>First hinge activity; building functional; minimal structural repair needed</td></tr><tr><td>~2%</td><td><strong>Life Safety (LS)</strong> — structural limit</td><td>FEMA 356 / ASCE/SEI 41-17</td><td>Significant hinge activity; cover spalling; repairable but substantial damage</td></tr><tr><td>~4%</td><td><strong>Collapse Prevention (CP)</strong> — structural limit</td><td>FEMA 356 / ASCE/SEI 41-17</td><td>Severe damage; bar buckling; high instability risk; near demolition threshold</td></tr></tbody></table><p><em>Important caveat:</em> These drift values are <strong>screening thresholds, not universal laws</strong>. Actual damage at a given drift depends heavily on reinforcement detailing quality (confinement spacing, anchorage length, splice details per ACI 318), axial load ratio on columns, the presence of infill walls that stiffen the frame and attract unexpected shear, and plan/vertical irregularities. A poorly detailed 1980 building may sustain collapse-level damage at 2% drift; a well-detailed modern building may safely accommodate 4%.</p><p><strong>Eurocode 8 Note:</strong> The EN 1998-1 nonstructural drift limits of 0.5% (for brittle non-structural elements such as unreinforced masonry partitions), 0.75% (for ductile non-structural elements such as flexible partitions), and 1.0% (where non-structural elements are detailed so as not to interfere with structural deformations) are <em>damage limitation</em> criteria — they govern whether falling hazards will develop and are highly relevant to the Yellow-placard decision even when the primary RC frame structure remains stable.</p><h2>Section 3: Tools of the Trade — Field Investigation Methods</h2><p>The forensic investigation of a damaged RC frame building is a systematic evidence-gathering exercise. The goal is to reduce <em>epistemic uncertainty</em> — the uncertainty that arises from not knowing enough about the building’s actual condition — to a level where rational engineering decisions can be made. The toolkit ranges from the simplest possible tool (human eyes) to sophisticated laboratory analysis.</p><p><strong>Step 1: Visual Inspection and Crack Mapping (Highest ROI)</strong></p><p>No instrument replaces a trained engineer’s eyes. The visual protocol begins with a safety sweep for falling hazards, then systematically documents: the structural system type (pure moment frame vs. dual system with shear walls vs. frame with masonry infills); crack patterns (widths, orientations, locations); spalled zones; exposed or buckled reinforcing bars; visible story lean or offset; and residual drift (measured with a plumb bob or total station survey instrument). <em>Crack mapping</em> means creating a grid-referenced photograph and sketch log of every significant crack, recording its width in millimetres, its orientation (horizontal = flexure, diagonal = shear, vertical = splitting/lap-splice), and its location within the structural element. The resulting map is a permanent record and the primary input to the FEMA 306/307 damage classification process described in Section 4.</p><p><strong>Non-Destructive Testing (NDT): When and Why.</strong> NDT methods are deployed when visual inspection alone leaves critical questions unanswered. The rule is: only invest in NDT <em>where the result will change a decision</em> — a tagging call, a shoring decision, the repair-vs.-demolish choice, or a key parameter in the analytical model. The comparison table below summarizes the primary tools:</p><table><thead><tr><th>Method</th><th>What It Measures</th><th>Best Post-Earthquake Use</th><th>Key Limitation</th></tr></thead><tbody><tr><td><strong>Visual Inspection &amp; Crack Mapping</strong></td><td>Crack patterns, spalls, offsets, bar buckling, lean</td><td>All stages; highest ROI; FEMA 306 primary input</td><td>Cannot see inside concrete; relies on inspector skill</td></tr><tr><td><strong>Rebound Hammer (Schmidt Hammer)</strong> — ASTM C805</td><td>Surface hardness (rebound number), correlated to relative concrete strength</td><td>Rapid screening for uniformity; flag significantly degraded zones vs. undamaged areas</td><td>Not reliable for absolute f’c; affected by moisture, carbonation, surface finish</td></tr><tr><td><strong>Ultrasonic Pulse Velocity (UPV)</strong> — ASTM C597</td><td>Speed of sound through concrete (m/s); lower velocity = more cracking/voids/degr adation</td><td>Compare damaged vs. undamaged zones; detect gross internal cracking not visible on surface</td><td>Requires access to both sides (or special surface-wave mode); not definitive alone</td></tr><tr><td><strong>Ground-Penetrating Radar (GPR)</strong></td><td>Rebar location, spacing, cover depth, voids, delamination</td><td>Verify confinement steel in joints and splices <em>without demolition</em>; critical for non-ductile building assessment</td><td>Requires skilled operator; congested reinforcement reduces resolution</td></tr><tr><td><em>*Half-Cell Potential</em> * — ASTM C876</td><td>Electrochemical potential of embedded steel; indicates probability of active corrosion</td><td>When corrosion is a co-driver (coastal buildings, post-flood damage, cracked cover allowing water ingress)</td><td>Does not directly measure corrosion rate; requires saturated surface</td></tr><tr><td><strong>Core Sampling + Lab Compression</strong> — ASTM C42</td><td>Actual compressive strength f’c of in-place concrete; enables petrographic examination</td><td>Definitive strength data for critical members (columns, joints); calibrate NDT; detect microcracking</td><td>Invasive (small holes); core location must not further compromise member; requires lab time</td></tr><tr><td><strong>Rebar Coupons (Sampling) </strong></td><td>Yield and ultimate tensile strength of reinforcing bars after earthquake cycling</td><td>Assess low-cycle fatigue damage; bars that buckled or experienced splice slip should be tested</td><td>Very invasive; requires temporary load redistribution around removed bar; typically reserved for critical decisions</td></tr></tbody></table><p><strong>FEMA 306/307 Investigation Logic.</strong> FEMA 306 (“Evaluation of Earthquake-Damaged Concrete and Masonry Wall Buildings — Basic Procedures Manual”) and its companion FEMA 307 (“Technical Resources”) provide a structured investigation framework: classify observed damage by component type and mechanism → identify which tests are needed to resolve remaining uncertainties → evaluate future performance of the damaged structure. Although originally written for wall buildings, the investigation logic transfers directly to RC frame forensic workflows and is the closest thing the profession has to a standardized “damage investigation protocol.”</p><h2>Section 4: From Damage to Decision — Repair, Retrofit, or Demolish?</h2><p>Once the field investigation is complete, the forensic engineer faces the hardest question in post-earthquake practice: what should the building owner do? This section integrates the FEMA 306/307/308 damage classification system with analytical tools and the hard-won lessons of two landmark earthquake disasters.</p><h3>Damage Classification: The Four Categories</h3><p><strong>FEMA 306</strong> provides component-level damage classification guides that map observed damage patterns to repair-relevant categories. For RC frames, the classification should be <em>mechanism-based</em> (not just cosmetic): it matters not just how bad the damage looks but <em>what failure mechanism</em> it represents and how much residual deformation capacity the building retains.</p><table><thead><tr><th>FEMA 306 Class</th><th>Typical RC Frame Observations</th><th>Drift Context (Appr ox.)</th><th>Immediate Action</th><th>Likely Disposition</th></tr></thead><tbody><tr><td>SLIGHT</td><td>Hairline flexural cracks; no spalling; no shear / joint / splice distress; no residual lean</td><td>&lt; ~1% (near IO)</td><td>Usually GREEN; address any falling hazards</td><td>Repair nonstructural; cosmetic grouting as justified; monitor</td></tr><tr><td>MODERATE</td><td>Clear hinge activity and repairable spalls; limited local shear distress; joints mostly intact; manageable residual drift</td><td>~1–2% (IO→L S band)</td><td>Often YELLOW until hazards mitigated</td><td>Repair + local strengthening; verify residual capacity with nonlinear analysis</td></tr><tr><td>EXTENSIVE</td><td>Joint shear cracking; column shear distress; splice-zone splitting; multiple severe hinges; infill-induced short-column effects; significant residual drift</td><td>Approaching / above LS ~2%</td><td>YELLOW or RED; cordon; <strong>shore</strong> selectively</td><td>Detailed investigation (cores / GPR); residual capacity model; repair only if brittle triggers can be eliminated and residual drift is manageable</td></tr><tr><td>COMPLETE</td><td>Column axial distress; large permanent story offset; story mechanism; partial collapse; severe P-Δ sensitivity</td><td>Near / above CP ~4%</td><td>RED; stabilize for rescue only; heavy shoring for adjacent safety</td><td>Typically <strong>demolish</strong> unless critical facility with extraordinary mandate</td></tr></tbody></table><h3>Key Decision Metrics: What Must Be Quantified</h3><p><strong>Residual interstorey drift ratio</strong> is the single most powerful predictor of three critical outcomes: aftershock collapse vulnerability (because the building’s own weight, acting on its leaning geometry, magnifies lateral displacement — this is the P-Δ or “P-delta” effect), functional loss and repairability (because re-plumbing a building that has permanently leaned several centimetres is enormously expensive), and demolition likelihood (economic and constructability). FEMA P-58 research has demonstrated that residual drifts above approximately 0.5% trigger significant repair cost escalation, and values above 1–2% often tip the economic analysis toward demolish-and-replace. <strong>FEMA 306/307</strong> provides the damage classification and investigation guidance; <strong>FEMA 308</strong> (“The Repair of Earthquake-Damaged Concrete and Masonry Wall Buildings”) provides practical guidance on repair methods, selecting repair materials, and framing repair design within a performance-based methodology — it explicitly links repair selection to the performance objectives being restored.</p><h3>Analytical Tools: Pushover Analysis and Fragility Curves</h3><p><em>Nonlinear static pushover analysis</em> is a computer-based technique where a mathematical model of the building is pushed sideways with gradually increasing force, simulating earthquake loading, until it reaches failure. After an earthquake, the model is updated to reflect the damaged state — reduced concrete strength, yielded bars, degraded joints — and re-run. The resulting <em>capacity curve</em> (force vs. displacement) reveals the building’s residual lateral strength, its deformation capacity, and the sequence in which remaining members will fail. This is prescribed under <strong>ASCE/SEI 41-17</strong> (“Seismic Evaluation and Retrofit of Existing Buildings”) and its predecessor <strong>FEMA 356</strong>, which contain acceptance criteria tables for RC frame components specifying allowable plastic hinge rotations and drift limits for IO, LS, and CP performance levels.</p><p><em>Fragility curves</em> are probabilistic tools that express the likelihood of exceeding a given damage state (slight, moderate, extensive, or complete) as a function of earthquake shaking intensity. After an earthquake, fragility analysis of the <em>damaged</em> building is used to assess its vulnerability to the inevitable aftershock sequence and to support insurance loss estimation and portfolio-level triage across many buildings simultaneously.</p><h3>Real-World Lessons: Christchurch 2011 and Kahramanmaraş 2023</h3><p><strong>Christchurch, New Zealand (February 22, 2011 — M6.2):</strong> Although moderate in magnitude, the Christchurch earthquake struck directly beneath the city at shallow depth, generating extraordinarily high vertical ground accelerations. The Canterbury Television (CTV) building — a 6-storey RC frame — collapsed catastrophically, killing 115 people. Subsequent forensic investigation revealed deficient beam-column joint detailing, inadequate column confinement consistent with pre-1970s New Zealand practice, and a structural configuration that produced a soft-story mechanism. The broader Christchurch experience provided a global case study in post-earthquake occupancy decision-making under aftershock sequences: over 1,000 buildings were ultimately demolished in the central city, many because residual drift and P-delta vulnerability made repair economically and structurally untenable. The decisions were made using the ATC-20-derived rapid assessment framework adapted by New Zealand authorities, combined with detailed ASCE 41-type evaluations for major structures.</p><p><strong>Kahramanmaraş, Turkey (February 6, 2023 — Mw 7.8 and Mw 7.6 doublet):</strong> Two major earthquakes struck within 9 hours of each other, collapsing over 12,000 buildings and killing more than 50,000 people. Reconnaissance investigations documented that the vast majority of collapsed RC frame buildings exhibited the same failure catalogue: soft-story mechanisms concentrated at the first or second floor, severe column shear failures in short-column configurations caused by infill masonry walls that were not detailed to separate from the structural frame, lap-splice failures in pre-1990s buildings with insufficient splice lengths per ACI 318 / Turkish Seismic Code requirements, and widespread beam-column joint failures in buildings with no joint confinement hoops. The event powerfully validated the mechanism taxonomy in this post: the buildings that performed worst were precisely those where FEMA P-154’s pre-event screening methodology would have flagged the highest vulnerability scores.</p><p><strong>De-Shoring Warning:</strong> Temporary structural shoring (installing steel or timber supports to carry loads around a damaged member) becomes mandatory — not optional — when any of the following conditions exist: column axial load path threatened by crushing or splice failure; visible story lean or permanent offset; first-floor soft-story distress in a multi-story building; or any condition suggesting P-Δ instability under the next significant aftershock. Shoring that is removed prematurely before adequate permanent repairs are in place is a leading cause of aftershock fatalities.</p><p>Key Takeaway</p><p>Post-earthquake assessment of RC frame buildings is not a single act — it is a structured, two-speed workflow that begins with ATC-20 life-safety triage and ends, when needed, with the kind of rigorous forensic investigation and nonlinear analysis that FEMA 306/307/308, ASCE/SEI 41-17, and FEMA 356 were designed to support. The key insight that unites every step is this: <strong>the building’s future risk is driven not by how it looks cosmetically, but by which failure mechanisms have been activated, how much deformation capacity has been consumed, how much residual drift remains, and whether brittle failure modes — shear, joint damage, lap-splice failure, soft-story — have compromised the load paths that gravity depends on every second of every day</strong>. Christchurch and Kahramanmaraş demonstrated, at terrible human cost, that these mechanisms are predictable, detectable with standard tools, and addressable with modern engineering — but only if the assessment is done systematically, honestly, and before the next aftershock arrives.</p><h2>References &amp; Standards Cited</h2><table><thead><tr><th>Standard / Document</th><th>Relevance to Post-Earthquake RC Assessment</th></tr></thead><tbody><tr><td><strong>ATC-20</strong> — Procedures for Post-Earthquake Safety Evaluation of Buildings (Applied Technology Council)</td><td>Industry standard for field tagging; Green / Yellow (Restricted Use) / Red placard system; Rapid and Detailed Evaluation tiers</td></tr><tr><td><strong>FEMA P-154</strong> — Rapid Visual Screening of Buildings for Potential Seismic Hazards, 3rd Ed. (FEMA / ATC)</td><td>Building typology framework (C1/C3 RC frame types); pre-event vulnerability scoring repurposed as post-event priority-queue tool</td></tr><tr><td><strong>FEMA 306</strong> — Evaluation of Earthquake-Damaged Concrete and Masonry Wall Buildings: Basic Procedures Manual (ATC-43 Project)</td><td>Component damage classification guides; structured investigation methodology; primary framework for classifying Slight / Moderate / Extensive / Complete damage</td></tr><tr><td><strong>FEMA 307</strong> — Evaluation of Earthquake-Damaged Concrete and Masonry Wall Buildings: Technical Resources (ATC-43 Project)</td><td>Test and investigation guides; technical background supporting FEMA 306 damage evaluation and future performance assessment</td></tr><tr><td><strong>FEMA 308</strong> — The Repair of Earthquake-Damaged Concrete and Masonry Wall Buildings (ATC-43 Project)</td><td>Performance-based repair methodology; repair material selection; connecting damage classification to repair design objectives</td></tr><tr><td><strong>ASCE/SEI 41-17</strong> — Seismic Evaluation and Retrofit of Existing Buildings (ASCE)</td><td>Acceptance criteria for RC frame components (hinge rotations, drift limits) at IO / LS / CP performance levels; nonlinear analysis procedures for residual capacity evaluation</td></tr><tr><td><strong>FEMA 356</strong> — Prestandard and Commentary for the Seismic Rehabilitation of Buildings (ASCE / FEMA)</td><td>Predecessor to ASCE 41; widely cited drift thresholds: IO ~1%, LS ~2%, CP ~4% for RC moment frames; basis for screening thresholds used in this post</td></tr><tr><td><strong>ACI 318</strong> — Building Code Requirements for Structural Concrete (American Concrete Institute)</td><td>Governing design code for RC; detailing requirements for ductile frames (confinement, lap-splice length, joint reinforcement); benchmark against which post-event deficiencies are assessed</td></tr><tr><td><strong>ACI 369R</strong> — Guide for Seismic Rehabilitation of Existing Concrete Frame Buildings (American Concrete Institute)</td><td>Assessment and rehabilitation procedures specific to existing RC frames; addresses deficient detailing (lap splices, joints, shear reinforcement) relevant to post-earthquake forensic findings</td></tr><tr><td><strong>EN 1998-1 (Eurocode 8, Part 1)</strong> — Design of Structures for Earthquake Resistance (CEN)</td><td>Damage limitation drift limits: 0.5% (brittle nonstructural), 0.75% (ductile nonstructural), 1.0% (unconstrained nonstructural); ductility class framework; referenced for international context and Yellow-placard falling-hazard assessment</td></tr></tbody></table><p>Forensic Structural Engineering Series • Post #397 • March 10, 2026</p><p>Advancing structural safety through forensic knowledge</p>[[IMGFILE:post-397.jpg|img-397.jpg]]</article><p><a href="/ar/post/396">المقال السابق</a> | <a href="/ar/library">كل المقالات</a> | <a href="/ar/post/398">المقال التالي</a></p></div><script>const configuration={"documents":["assets/2D7EQHMN.jpg","assets/2L3TNOC4.woff2","assets/3XFOYUCL.jpg","assets/6HBTCF3E.woff2","assets/6SLPSXEH.jpg","assets/7UAGB34N.woff2","assets/AE2YLK5C.jpg","assets/BJGBVURS.jpg","assets/D2R2RAH2.jpg","assets/DCUCO6EG.woff2","assets/DYXVC6JC.jpg","assets/E34RMFMI.woff2","assets/E6V57EIK.jpg","assets/EDUFJISK.woff2","assets/ESVYJHOG.woff2","assets/F5VMG4UY.jpg","assets/FO2IQCTN.jpg","assets/FVBAF4IY.jpg","assets/GWBPHQBQ.woff2","assets/KZYIEKM3.woff2","assets/M3U42OKC.jpg","assets/MLIVVTW4.jpg","assets/NUCQDOMQ.jpg","assets/PCRBJMNY.jpg","assets/PQNVRRKH.otf","assets/RK4X2PXO.woff2","assets/UMQYETUO.jpg","assets/WBLUZRA3.jpg","assets/WM77GZQE.ttf","assets/X3CST44S.jpg","assets/XLZJ5VFT.jpg","assets/YIV3ICR5.jpg","assets/ZITNQAWX.woff2"],"hasStyles":true,"host":location.origin,"lease":"eyJmIjoiZmlsZS0wMU04ODRNOEhCRjZWTUJFQlBLUzhDV0NFRyIsInIiOiJmaWxlcmV2aXNpb24tMDFNOFdDRVo0UVIyOThKR0gyV004VFhBNjAiLCJvIjoidXNlci0wMU04NDlSTUpLR1BKRVRWQTNKRjQzRDZKUSIsInUiOiJ1c2VyLTAxTTg0OVJNSktHUEpFVFZBM0pGNDNENkpRIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNODQ5Uk1KS0dQSkVUVkEzSkY0M0Q2SlEvaG9zdGVkLWZpbGUvZmlsZS0wMU04ODRNOEhCRjZWTUJFQlBLUzhDV0NFRy8wYmQ1NjE2NTM3ZGEyYTNjMzYxYjg3MjVkYTE5NmQyNWRhZTkyMWRjOGFmMTYzYjRjMzI2OWQ5Y2ZiYzI0NGY3IiwiaSI6MTc5NjI0ODk1NSwiZSI6MTc5NjI0OTAxNX0.xMehpLDWOzuGgrXzG6CI86pUofthyF9K5W0bfX5tFoI","origin":"https://files.instinct.com","styleAssets":["assets/2L3TNOC4.woff2","assets/GWBPHQBQ.woff2","assets/6HBTCF3E.woff2","assets/7UAGB34N.woff2","assets/ZITNQAWX.woff2","assets/RK4X2PXO.woff2","assets/E34RMFMI.woff2","assets/DCUCO6EG.woff2","assets/WM77GZQE.ttf","assets/EDUFJISK.woff2","assets/ESVYJHOG.woff2","assets/PQNVRRKH.otf","assets/KZYIEKM3.woff2"]};
+(() => {
+ let lease = configuration.lease;
+ const started = performance.now();
+ let leaseReceived = started;
+ let renewed = [];
+ const media = new WeakMap();
+ const nativeHost = window.parent === window && typeof window.ReactNativeWebView?.postMessage === 'function';
+ const postNative = nativeHost ? window.ReactNativeWebView.postMessage.bind(window.ReactNativeWebView) : null;
+ const imageStyle = document.createElement('style');
+ imageStyle.textContent = 'img[data-instinct-loading]{background:linear-gradient(90deg,var(--ds-hairline,#eae9ea) 25%,var(--ds-page,#fbfafa) 50%,var(--ds-hairline,#eae9ea) 75%);background-size:200% 100%;animation:instinct-image-loading 1.6s ease-in-out infinite;color:transparent}@keyframes instinct-image-loading{to{background-position:-200% 0}}@media(prefers-reduced-motion:reduce){img[data-instinct-loading]{animation:none}}';
+ document.head.append(imageStyle);
+ // The shared app-shell stylesheet pins html, body and #root to a fixed viewport-height scroller; in the web iframe a File must grow with its content so the shell sizes the frame to it. When hosted top-level in the native WebView, the WebView itself is the scroller and native <dialog:modal> anchors directly to its viewport.
+ if (!nativeHost) {
+   const frameStyle = document.createElement('style');
+   frameStyle.textContent = 'html,body,#root{position:static!important;height:auto!important;overflow:visible!important;overflow-x:clip!important;overscroll-behavior:auto!important}';
+   document.head.append(frameStyle);
+   const modalStyle = document.createElement('style');
+   modalStyle.textContent = 'html[data-instinct-modal-viewport] dialog:modal{position:fixed!important;top:var(--instinct-modal-top)!important;bottom:var(--instinct-modal-bottom)!important;max-height:var(--instinct-modal-height)!important;margin-top:auto!important;margin-bottom:auto!important}html[data-instinct-modal-ack][data-instinct-modal-pending] dialog:modal,html[data-instinct-modal-ack][data-instinct-modal-pending] dialog:modal::backdrop{opacity:0!important;pointer-events:none!important}';
+   document.head.append(modalStyle);
+ }
+ const channel = crypto.randomUUID();
+ const send = (type, value, details) => {
+   const payload = {...details, source:'instinct-file', channel, type, value};
+   if (postNative) postNative(JSON.stringify(payload));
+   else parent.postMessage(payload, configuration.origin);
+ };
+ const requests = new Map();
+ const request = (method, params) => new Promise(resolve => {
+   if (requests.size >= 32) { resolve({status:'unavailable'}); return; }
+   const id = crypto.randomUUID();
+   const timer = setTimeout(() => { requests.delete(id); resolve({status:'unknown'}); }, 20000);
+   requests.set(id, result => { clearTimeout(timer); requests.delete(id); resolve(result); });
+   send('request', {id, method, params});
+ });
+ const assetURL = value => {
+   const url = new URL(value, configuration.host + '/');
+   if (url.origin === configuration.host) url.searchParams.set('lease', lease);
+   return url.href;
+ };
+ // A link to one of the File's own files (an imported PDF, a copied public/ file) rather than a route; the gateway lists them, since a route can have a dot too, such as /day/11.05.
+ const documents = new Set(configuration.documents);
+ const fileLink = anchor => {
+   try {
+     const url = new URL(anchor.getAttribute('href') || '', configuration.host + '/');
+     return url.origin === configuration.host && documents.has(decodeURIComponent(url.pathname.slice(1))) ? url : null;
+   } catch { return null; }
+ };
+ const fetchOriginal = window.fetch.bind(window);
+ // detail is a runtime error's message, base64url-encoded into the path: the content edge and the API drop query strings before the gateway.
+ const metric = (event, detail) => {
+   let path = '/_instinct/' + event + '/' + Math.min(300000, Math.round(performance.now() - started));
+   if (detail) path += '/' + btoa(String.fromCharCode(...new TextEncoder().encode(detail.slice(0, 200)))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+   void fetchOriginal(assetURL(path), {credentials:'omit'}).catch(() => {});
+ };
+ const waitForLease = () => new Promise(resolve => {
+   const timer = setTimeout(() => { renewed = renewed.filter(callback => callback !== done); resolve(); }, 10000);
+   const done = () => { clearTimeout(timer); resolve(); };
+   renewed.push(done); send('renew', null);
+ });
+ window.fetch = async (input, init) => {
+   const value = typeof input === 'string' ? input : input instanceof URL ? input.href : input.url;
+   const url = new URL(value, configuration.host + '/');
+   if (url.origin !== configuration.host) return fetchOriginal(input, init);
+   const request = new Request(assetURL(url.href), input instanceof Request ? input : init);
+   const options = {...init, credentials:'omit'};
+   const response = await fetchOriginal(new Request(request.clone(), options));
+   if (response.status !== 401) return response;
+   await waitForLease();
+   return fetchOriginal(new Request(assetURL(url.href), new Request(request, options)));
+ };
+ const styleAssets = new Map();
+ const styleAsset = href => {
+   if (!styleAssets.has(href)) {
+     styleAssets.set(href, window.fetch(href).then(response => {
+       if (!response.ok) throw new Error('Style asset unavailable');
+       return response.blob();
+     }).then(blob => URL.createObjectURL(blob)));
+   }
+   return styleAssets.get(href);
+ };
+ const inlineStyles = new WeakMap();
+ const materializeStyle = async css => {
+   const replacements = new Map();
+   await Promise.all([...css.matchAll(/url\(["']?([^)'"\s]+)["']?\)/g)].map(async ([, value]) => {
+     const url = new URL(value, configuration.host + '/');
+     if (value.startsWith('#') || url.origin !== configuration.host) return;
+     const fragment = url.hash; url.hash = ''; url.searchParams.delete('lease');
+     replacements.set(value, await styleAsset(url.href) + fragment);
+   }));
+   return css.replace(/url\(["']?([^)'"\s]+)["']?\)/g, (match, value) => replacements.has(value) ? 'url("' + replacements.get(value) + '")' : match);
+ };
+ // Reused images (for example a product photo in a newly opened dialog) have no intrinsic size until they decode again.
+ const imageSizes = new Map(), imageRatioHints = new WeakMap();
+ const reserveImageSpace = element => {
+   const source = element.getAttribute('src');
+   const hint = imageRatioHints.get(element);
+   if (hint && hint.source === source && element.style.aspectRatio === hint.ratio && !element.complete && !element.srcset && element.parentElement?.tagName !== 'PICTURE' && element.closest('dialog')) return;
+   if (hint && element.style.aspectRatio === hint.ratio) element.style.setProperty('aspect-ratio', hint.previous, hint.priority);
+   imageRatioHints.delete(element);
+   if (!source || element.srcset || element.parentElement?.tagName === 'PICTURE') return;
+   const url = new URL(source, configuration.host + '/');
+   if (url.origin !== configuration.host) return;
+   url.searchParams.delete('lease');
+   if (element.complete && element.naturalWidth > 0) {
+     imageSizes.set(url.href, element.naturalWidth + ' / ' + element.naturalHeight);
+     return;
+   }
+   const size = imageSizes.get(url.href);
+   if (!size || !element.closest('dialog') || element.hasAttribute('width') || element.hasAttribute('height') || getComputedStyle(element).aspectRatio !== 'auto') return;
+   const ratio = 'auto ' + size;
+   const previous = element.style.aspectRatio, priority = element.style.getPropertyPriority('aspect-ratio');
+   element.style.setProperty('aspect-ratio', ratio, priority);
+   imageRatioHints.set(element, {source, ratio: element.style.aspectRatio, previous, priority});
+ };
+ const rewrite = element => {
+   if (!element.isConnected || element instanceof HTMLScriptElement) return; if (element instanceof HTMLLinkElement && /^(canonical|alternate)$/.test(element.rel)) return;
+   // The shell sizes this frame to its content, so native lazy loading waits for the parent page to scroll each image into view and it pops in late.
+   if (element instanceof HTMLImageElement) { if (element.loading === 'lazy') element.loading = 'eager'; reserveImageSpace(element); element.toggleAttribute('data-instinct-loading', !element.complete); }
+   if (element instanceof HTMLAnchorElement) {
+     try {
+       const url = new URL(element.getAttribute('href') || '', configuration.host + '/');
+       if ((url.origin !== configuration.host && ['https:', 'http:', 'mailto:', 'tel:'].includes(url.protocol)) || fileLink(element)) {
+         element.target = '_blank';
+         element.rel = 'noopener noreferrer';
+       }
+     } catch {}
+   }
+   for (const attribute of ['src', 'href', 'poster']) {
+     if (element instanceof HTMLAnchorElement && attribute === 'href') continue;
+     const value = element.getAttribute(attribute);
+     const current = media.get(element);
+     if (attribute === 'src' && current && value !== current.url && value !== current.source) {
+       if (current.url) URL.revokeObjectURL(current.url); media.delete(element);
+     }
+     if (!value || value.startsWith('#')) continue;
+     const url = new URL(value, configuration.host + '/');
+     if (url.origin !== configuration.host || element instanceof HTMLAnchorElement) continue;
+     if (attribute === 'src' && (element instanceof HTMLMediaElement || element instanceof HTMLSourceElement && element.parentElement instanceof HTMLMediaElement)) {
+       if (current?.source === value) {
+         if (current.url) element.setAttribute('src', current.url);
+         continue;
+       }
+       const pending = {source:value}; media.set(element, pending);
+       void window.fetch(value).then(response => { if (!response.ok) throw new Error('Media unavailable'); return response.blob(); }).then(blob => {
+         if (media.get(element) !== pending || !element.isConnected) return;
+         pending.url = URL.createObjectURL(blob); element.setAttribute('src', pending.url);
+         if (element instanceof HTMLSourceElement) element.parentElement.load();
+       }).catch(() => send('load-failed', null));
+       continue;
+     }
+     const next = assetURL(value);
+     if (value !== next) element.setAttribute(attribute, next);
+   }
+   const srcset = element.getAttribute('srcset');
+   if (srcset && !srcset.includes('data:')) {
+     const next = srcset.split(',').map(candidate => { const [url, ...descriptor] = candidate.trim().split(/\s+/); return [assetURL(url), ...descriptor].join(' '); }).join(', ');
+     if (srcset !== next) element.setAttribute('srcset', next);
+   }
+   const style = element.getAttribute('style');
+   if (style && inlineStyles.get(element)?.style !== style) {
+     const pending = {style}; inlineStyles.set(element, pending);
+     void materializeStyle(style).then(next => {
+       if (inlineStyles.get(element) !== pending || element.getAttribute('style') !== style || !element.isConnected) return;
+       pending.style = next;
+       if (style !== next) element.setAttribute('style', next);
+     }).catch(() => send('load-failed', null));
+   }
+ };
+ // A file link carries the lease only while it is followed: leases expire within a minute, so one written at render time would fail later, and a copied address would hand it on.
+ for (const type of ['click', 'auxclick']) document.addEventListener(type, event => {
+   if (!(event.target instanceof Element)) return;
+   const anchor = event.target.closest('a[href]');
+   if (!anchor) return;
+   rewrite(anchor);
+   const url = fileLink(anchor);
+   if (!url || event.button > 1) return;
+   // The sandbox blocks downloads, so the shell starts them, under the link's download name since an imported file is served under a hashed one.
+   if (/\.(?:csv|zip)$/i.test(url.pathname)) {
+     event.preventDefault();
+     send('download', url.pathname, {name: anchor.getAttribute('download') || null});
+     return;
+   }
+   // The shell renews every forty seconds, so an older lease means renewal stalled, for example while the tab was hidden.
+   // The shell opens the tab and loads it once it holds a fresh lease: under its same-origin opener policy a tab this frame opened would come back without a handle to load it.
+   if (performance.now() - leaseReceived > 45000) {
+     event.preventDefault();
+     send('open', url.pathname + url.hash);
+     return;
+   }
+   // An SVG link has no rewritten target, so it would load the file into this frame.
+   if (!(anchor instanceof HTMLAnchorElement)) {
+     event.preventDefault();
+     window.open(assetURL(url.href), '_blank', 'noopener,noreferrer');
+     return;
+   }
+   const original = anchor.getAttribute('href'), leased = assetURL(url.href);
+   anchor.setAttribute('href', leased);
+   setTimeout(() => { if (anchor.getAttribute('href') === leased) anchor.setAttribute('href', original); });
+ }, true);
+ const releaseMedia = node => {
+   if (!(node instanceof Element) || node.isConnected) return;
+   for (const element of [node, ...node.querySelectorAll('audio,video,source')]) {
+     const current = media.get(element);
+     if (current?.url) {
+       if (element.getAttribute('src') === current.url) element.setAttribute('src', current.source);
+       URL.revokeObjectURL(current.url);
+     }
+     media.delete(element);
+   }
+ };
+ const observer = new MutationObserver(changes => {
+   for (const change of changes) {
+     if (change.type === 'attributes') rewrite(change.target);
+     for (const node of change.addedNodes) if (node instanceof Element) { rewrite(node); node.querySelectorAll('[src],[href],[poster],[srcset],[style]').forEach(rewrite); }
+     change.removedNodes.forEach(releaseMedia);
+   }
+ });
+ observer.observe(document.documentElement, {subtree:true,childList:true,attributes:true,attributeFilter:['src','href','poster','srcset','style']});
+ const imageRetries = new WeakMap();
+ document.addEventListener('load', event => { if (event.target instanceof HTMLImageElement) { reserveImageSpace(event.target); imageRetries.delete(event.target); event.target.removeAttribute('data-instinct-loading'); } }, true);
+ document.addEventListener('error', event => {
+   if (!(event.target instanceof HTMLImageElement)) return;
+   const element = event.target;
+   element.removeAttribute('data-instinct-loading');
+   const failed = new URL(element.currentSrc || element.src, configuration.host + '/');
+   if (failed.origin !== configuration.host) return;
+   const source = new URL(failed); source.searchParams.delete('lease');
+   if (imageRetries.get(element) === source.href) return;
+   imageRetries.set(element, source.href);
+   void (failed.searchParams.get('lease') === lease ? waitForLease() : Promise.resolve()).then(() => {
+     if (!element.isConnected || (element.currentSrc || element.src) !== failed.href || failed.searchParams.get('lease') === lease) return;
+     if (element.parentElement instanceof HTMLPictureElement) element.parentElement.querySelectorAll('source').forEach(rewrite);
+     rewrite(element);
+   });
+ }, true);
+ window.addEventListener('message', event => {
+   const message = event.data;
+   if (!nativeHost && (event.source !== parent || event.origin !== configuration.origin)) return;
+   if (!message || message.source !== 'instinct-shell' || message.channel !== channel) return;
+   if (message.type === 'modal-viewport' && message.value && ['top','bottom','height'].every(key => typeof message.value[key] === 'number' && Number.isFinite(message.value[key]))) {
+     modalViewport = null;
+     for (const key of ['top','bottom','height']) document.documentElement.style.setProperty('--instinct-modal-' + key, message.value[key] + 'px');
+     document.documentElement.setAttribute('data-instinct-modal-viewport', '');
+     if (typeof message.value.open === 'boolean') document.documentElement.setAttribute('data-instinct-modal-ack', '');
+     if (!modalOpen || message.value.open !== false) document.documentElement.removeAttribute('data-instinct-modal-pending');
+   }
+   if (message.type === 'response' && message.value && typeof message.value.id === 'string') {
+     requests.get(message.value.id)?.(message.value.result);
+   }
+   if (message.type === 'lease' && typeof message.value === 'string' && message.value.length <= 2048) {
+     lease = message.value; leaseReceived = performance.now();
+     const callbacks = renewed; renewed = []; callbacks.forEach(callback => callback());
+   }
+   if (message.type === 'route' && typeof message.value === 'string' && message.value.length <= 2048 && message.value.startsWith('/') && !message.value.startsWith('//')) {
+     window.dispatchEvent(new CustomEvent('instinct-route', {detail:message.value}));
+   }
+   if (message.type === 'live' && message.value && typeof message.value === 'object' && typeof message.value.kind === 'string') {
+     for (const listener of [...liveListeners]) listener(message.value);
+   }
+ });
+ // Live Files: the shell holds the stream and forwards each op and focus, and resync when the File must read its live data again; this frame never sees the stream or its ticket. The kit's live store subscribes. For a focus the kit finds the element and reveal reports where it is, so the shell can scroll its page, which is the one scroller.
+ const liveListeners = new Set();
+ // A File that reads its live data gives its first read here while it renders, and ready waits for it, so the first paint already has the data.
+ const liveHolds = [];
+ const live = Object.freeze({
+   subscribe: listener => { liveListeners.add(listener); return () => { liveListeners.delete(listener); }; },
+   hold: read => { if (read && typeof read.then === 'function' && liveHolds.length < 8) liveHolds.push(Promise.resolve(read).catch(() => {})); },
+   reveal: (request, element) => {
+     if (typeof request !== 'number' || !(element instanceof Element)) return;
+     if (nativeHost) {
+       if (typeof element.scrollIntoView === 'function') element.scrollIntoView({behavior:'smooth', block:'center'});
+       return;
+     }
+     const bounds = element.getBoundingClientRect();
+     send('live-reveal', {request, top: Math.max(0, bounds.top + window.scrollY), bottom: Math.max(0, bounds.bottom + window.scrollY)});
+   },
+ });
+ let errorCount = 0;
+ const rejectionMessage = reason => { try { return 'Unhandled rejection: ' + (reason instanceof Error ? reason.message : String(reason)); } catch { return 'Unhandled rejection'; } };
+ window.addEventListener('error', event => { if (++errorCount <= 20) { const message = String(event.message).slice(0,1024); send('diagnostic', message); metric('error', message); } });
+ window.addEventListener('unhandledrejection', event => { if (++errorCount <= 20) { send('diagnostic','Unhandled application promise rejection'); metric('error', rejectionMessage(event.reason)); } });
+ window.instinctFile = Object.freeze({initialRoute: decodeURIComponent((location.hash.slice(1).startsWith('/') && location.hash.slice(1)) || location.pathname || '/'), route: path => {if (typeof path === 'string' && path.startsWith('/') && !path.startsWith('//') && path.length <= 2048) { if (window.parent === window) { if (location.pathname + location.search !== path) history.pushState(null, '', path); } else send('route',path);}}, asset: assetURL, request, live}); if (window.parent === window) window.addEventListener('popstate', () => { window.dispatchEvent(new CustomEvent('instinct-route', {detail: location.pathname + location.search || '/'})); });
+ const loadStyles = async () => {
+   if (!configuration.hasStyles) return;
+   const requested = window.fetch('main.css');
+   // The gateway names the files main.css loads, so they are on their way before the stylesheet has arrived. They are asked for after the script and the stylesheet, which a browser that sends six requests at a time would otherwise hold behind them. The stylesheet waits on these same fetches, and a failed one fails it as before; the catch only keeps that failure from being reported twice.
+   for (const name of configuration.styleAssets || []) styleAsset(new URL(name, configuration.host + '/').href).catch(() => {});
+   const response = await requested;
+   if (!response.ok) throw new Error('Styles unavailable');
+   const css = await materializeStyle(await response.text());
+   const stylesheet = document.createElement('style');
+   stylesheet.textContent = css + '\nbody:has(> #root > .artifact-card){background:transparent}body:has(> #root > .artifact-card)>#root{padding:0}#root>.artifact-card{border-radius:0;box-shadow:none;background:transparent}'; document.head.append(stylesheet);
+ };
+ const waitForContent = async () => {
+   const root = document.getElementById('root');
+   if (!root.hasChildNodes()) await new Promise((resolve, reject) => {
+     const mounted = new MutationObserver(() => {
+       if (root.hasChildNodes()) { clearTimeout(deadline); mounted.disconnect(); resolve(); }
+     });
+     const deadline = setTimeout(() => {
+       mounted.disconnect(); reject(new Error('File did not render within 30 seconds'));
+     }, 30000);
+     mounted.observe(root, {childList:true});
+   });
+   // The wait is short: a slow or lost read must not keep the rest of the File hidden, and its data still arrives when the read returns. The extra turn lets the File render what the read brought.
+   if (liveHolds.length) {
+     await Promise.race([Promise.all(liveHolds), new Promise(resolve => setTimeout(resolve, 1500))]);
+     await new Promise(resolve => setTimeout(resolve));
+   }
+   // Layout starts font loading even while the parent keeps this frame offscreen.
+   root.getBoundingClientRect();
+   const images = [...root.querySelectorAll('img')].filter(image => {
+     const bounds = image.getBoundingClientRect();
+     return bounds.width > 0 && bounds.height > 0 && bounds.bottom > 0 && bounds.top < innerHeight && bounds.right > 0 && bounds.left < innerWidth;
+   });
+   const assets = Promise.all([...styleAssets.values(), document.fonts.ready, ...images.map(image => {
+     image.loading = 'eager';
+     // A missing image must not hide the rest of the file indefinitely.
+     return image.decode().catch(() => {});
+   })]);
+   // Slow media must not keep already-rendered content hidden.
+   await Promise.race([assets, new Promise(resolve => setTimeout(resolve, 500))]);
+ };
+ // A native dialog needs the visible viewport, not the full document height of the expanded frame.
+ let modalOpen = false, modalViewport = null;
+ const reportModal = () => {
+   const open = document.querySelector('dialog:modal') !== null;
+   if (open === modalOpen) return;
+   modalOpen = open;
+   document.documentElement.toggleAttribute('data-instinct-modal-pending', open);
+   if (open && modalViewport === null) modalViewport = window.innerHeight;
+   send('modal', open);
+   if (!open) reportHeight();
+ };
+ if (!nativeHost) new MutationObserver(reportModal).observe(document.documentElement, {subtree:true,childList:true,attributes:true,attributeFilter:['open']});
+ // The trusted shell sizes this frame to its content so one page scroll carries the hero, the card and the file together.
+ let reportedHeight = 0, lastViewport = window.innerHeight, lastHeight = 0, mutated = false, lastSettled = 0, coincidences = 0;
+ // Images, media and fonts that finished, so growth they cause can be told from growth that only follows the viewport.
+ const settledResources = () => {
+   let count = 0;
+   for (const image of document.images) if (image.complete) count++;
+   for (const media of document.querySelectorAll('video, audio')) if (media.readyState > 0) count++;
+   document.fonts.forEach((font) => { if (font.status === 'loaded') count++; });
+   return count;
+ };
+ const reportHeight = () => {
+   // Closing posts across frames; wait for the shell to restore our viewport before measuring viewport-sized content.
+   if (modalOpen || (modalViewport !== null && window.innerHeight !== modalViewport)) return;
+   const restoring = modalViewport !== null;
+   modalViewport = null;
+   const height = Math.ceil(document.getElementById('root').getBoundingClientRect().bottom + window.scrollY);
+   const viewportDelta = window.innerHeight - lastViewport, heightDelta = height - lastHeight;
+   const settled = settledResources(), contentChanged = !restoring && (mutated || settled !== lastSettled);
+   lastViewport = window.innerHeight; lastHeight = height; mutated = false; lastSettled = settled;
+   // Content sized in viewport units grows with the frame the shell just resized; reporting that would resize it again without end.
+   // Growth that lands with a change of the File's own, such as a DOM change or a finished image, font or video, is reported, up to
+   // three resizes in a row so content that changes on every frame cannot keep growing the frame.
+   const tracksViewport = viewportDelta > 0 && heightDelta > 0 && heightDelta <= viewportDelta;
+   if (viewportDelta !== 0 && !tracksViewport) coincidences = 0;
+   if (tracksViewport && (!contentChanged || ++coincidences > 3)) { reportedHeight = height; return; }
+   if (height === reportedHeight) return;
+   reportedHeight = height;
+   send('height', height);
+ };
+ const watchHeight = () => {
+   new MutationObserver(() => { mutated = true; }).observe(document.getElementById('root'), {subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['class','style','hidden']});
+   new ResizeObserver(reportHeight).observe(document.getElementById('root'));
+   window.addEventListener('resize', reportHeight);
+   reportHeight();
+ };
+ let scriptAttempts = 0;
+ const loadScript = () => {
+   const script = document.createElement('script');
+   script.src = assetURL('main.js'); script.crossOrigin = 'anonymous';
+   script.onload = () => { void waitForContent().then(() => { if (document.documentElement.hasAttribute('data-instinct-full-screen')) send('full-screen', null); send('ready', null); metric('ready'); if (!nativeHost) watchHeight(); }).catch(() => send('load-failed', null)); };
+   script.onerror = () => { script.remove(); if (++scriptAttempts < 3) setTimeout(loadScript, 1000 * scriptAttempts); else send('load-failed', null); };
+   document.body.append(script);
+ };
+ const preload = document.createElement('link');
+ preload.rel = 'preload'; preload.as = 'script'; preload.crossOrigin = 'anonymous'; preload.href = assetURL('main.js');
+ document.head.append(preload);
+ void loadStyles().then(loadScript).catch(() => send('load-failed', null));
+ send('handshake', null);
+ if (!nativeHost) send('modal-viewport', null);
+})();</script></body></html>

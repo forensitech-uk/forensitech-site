@@ -1,0 +1,389 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=fbe484e1-7c8a-4737-a63e-6c4ef4ace6f5
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. --><meta name="viewport" content="width=device-width,initial-scale=1"><title>Building Collapse Forensics:Investigation Methods and Lessons Learned | Forensitech</title><meta name="description" content="Committee Briefing Why Building Collapse Investigation Matters Building collapses — whether sudden and catastrophic or slow and progressive — are among..."><link rel="canonical" href="https://forensitech.co.uk/post/168"><meta property="og:type" content="article"><meta property="og:site_name" content="Forensitech"><meta property="og:title" content="Building Collapse Forensics:Investigation Methods and Lessons Learned | Forensitech"><meta property="og:description" content="Committee Briefing Why Building Collapse Investigation Matters Building collapses — whether sudden and catastrophic or slow and progressive — are among..."><meta property="og:url" content="https://forensitech.co.uk/post/168"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Building Collapse Forensics:Investigation Methods and Lessons Learned", "inLanguage": "en", "mainEntityOfPage": "https://forensitech.co.uk/post/168", "publisher": {"@type": "Organization", "name": "FORENSITECH LTD", "url": "https://forensitech.co.uk"}, "image": "https://forensitech.co.uk/post-img/post-168.jpg"}</script><meta property="og:image" content="https://forensitech.co.uk/post-img/post-168.jpg"><link rel="alternate" hreflang="en" href="https://forensitech.co.uk/post/168"><link rel="alternate" hreflang="ar" href="https://forensitech.co.uk/ar/post/168"><link rel="alternate" hreflang="x-default" href="https://forensitech.co.uk/post/168"></head><body><div id="root"><nav><a href="/">Home</a> | <a href="/library">Library</a> | <a href="/services">Services</a> | <a href="/case-studies">Case studies</a> | <a href="/about">About</a> | <a href="/contact">Contact</a></nav><article><h1>Building Collapse Forensics:Investigation Methods and Lessons Learned</h1><img src="/post-img/post-168.jpg" alt="Building Collapse Forensics:Investigation Methods and Lessons Learned" width="800"></td></tr><tr><td><p>Committee Briefing</p><h2>Why Building Collapse Investigation Matters</h2><p>Building collapses — whether sudden and catastrophic or slow and progressive — are among the most consequential events in structural engineering. In a matter of seconds, decades of design, construction, and use can be reduced to rubble. But that rubble holds answers. Forensic structural investigation is the disciplined process of transforming a chaotic collapse scene into engineering intelligence: identifying what failed, why it failed, and how the same failure can be prevented in future structures. Every collapse investigated carefully becomes a chapter in the living textbook of structural safety.</p><p><strong>Progressive collapse</strong> — the phenomenon where a single, localized failure triggers a chain reaction that brings down an entire structure or a disproportionately large portion of it — is among the most feared mechanisms in structural engineering. It can be triggered by a gas explosion, a blast from an improvised device, a construction error during erection, or long-term material deterioration that silently erodes a structure&#x27;s capacity. Recognizing the severity of this threat, modern design codes including <strong>UFC 4-023-03</strong> (the U.S. Department of Defense standard for blast and robustness design), the <strong>GSA Progressive Collapse Guidelines (2016)</strong>, and <strong>ASCE 7-22</strong> (the primary U.S. structural loads standard, Sections 1.4 and 4.1.2) now explicitly require engineers to design for <em>structural robustness</em> — the ability of a structure to absorb local damage without total collapse.</p></td></tr><tr><td></td></tr><tr><td><h2>Section 1</h2><h3>The Forensic Investigation Protocol: From Scene to Collapse Sequence</h3><p>A rigorous forensic investigation follows a structured five-phase methodology. Think of it as working backward from the crime scene to reconstruct exactly what happened, and why — using physics and engineering rather than fingerprints.</p><p>Phase 1 — Scene Preservation and Safety Assessment</p><p>Before any investigation can begin, the site must be made safe for investigators. This means establishing controlled perimeters, assessing the risk of secondary collapses (partially standing structures can fall again), and preserving the debris field exactly as it fell. Disturbing the scene prematurely destroys critical evidence — like detectives trampling a crime scene. This phase also involves coordinating with emergency services, local authorities, and legal representatives who may later be involved in litigation or code reform.</p><p>Phase 2 — Evidence Documentation: Seeing Everything Before Anything Moves</p><p>Modern forensic investigation deploys sophisticated capture technology to create a permanent, measurable record of the scene before a single piece of debris is relocated. <strong>3D LiDAR scanning</strong> (Light Detection and Ranging — essentially a laser that bounces off every surface and builds a precise three-dimensional point cloud map accurate to millimeters) creates a complete digital twin of the collapse field. <strong>Drone photogrammetry</strong> (using overlapping aerial photographs to generate 3D models — similar to how Google Maps creates terrain) provides high-resolution coverage of large debris fields inaccessible on foot. Investigators also catalog crack patterns on surviving structural elements, the orientation of fallen members (which direction things fell tells you about the load path), and debris stratification (what layer of debris is on top of what tells you the sequence of collapse).</p><p>Phase 3 — Material Sampling and Non-Destructive Testing (NDT)</p><p>NDT methods allow investigators to assess material condition without destroying samples — like a doctor using an X-ray rather than surgery. Key methods include:</p><ul><li><strong>Ground-Penetrating Radar (GPR) — per ACI 228.2R-13:</strong> Radar pulses penetrate concrete and reflect off rebar (steel reinforcing bars). Used to map rebar location, detect voids (empty spaces where concrete should be), and identify hidden delamination (internal cracking). Think of it as ultrasound for concrete.</li><li><strong>Rebound Hammer (Schmidt Hammer) — ASTM C805:</strong> A spring-loaded hammer strikes the concrete surface, and the rebound distance correlates with surface hardness and approximate compressive strength (the material&#x27;s resistance to being crushed). Quick, inexpensive, and good for relative comparisons across a structure.</li><li><strong>Ultrasonic Pulse Velocity (UPV):</strong> Sound pulses travel through concrete; slower velocities indicate internal cracking, voids, or poor-quality concrete — like how sound travels slower through a cracked bell than a solid one.</li><li><strong>Half-Cell Potential Mapping — ASTM C876:</strong> Measures the electrochemical potential of embedded rebar. Values more negative than −350 mV indicate a greater than 90% probability of active corrosion (rust formation) — critical for coastal and humid environments where salt-laden air attacks steel reinforcement.</li><li><strong>Core Sampling — ASTM C42:</strong> Cylindrical cores are drilled from concrete elements and laboratory-tested to determine actual compressive strength. This is the gold standard — direct physical measurement rather than estimation.</li></ul><p>Phase 4 — Structural Analysis: Building the Collapse in a Computer</p><p><strong>Finite Element Modeling (FEM)</strong> — the process of breaking a complex structure into thousands of small elements (finite elements) and calculating stresses and displacements throughout — allows engineers to reproduce the original structural behavior and simulate the collapse scenario. <strong>Nonlinear pushdown analysis</strong> simulates progressively increasing gravity loads until failure, revealing which element fails first and triggers the cascade. <strong>Load path tracing</strong> maps how gravity loads traveled through the structure before and after the initiating failure.</p><p>Phase 5 — Collapse Sequence Reconstruction</p><p>The final phase matches physical evidence from the scene — fracture surfaces, impact marks, debris orientation — against the analytical predictions from Phase 4. When the physical evidence and the computer model agree, investigators have high confidence in the reconstructed failure sequence. This reconstruction forms the foundation of any legal findings, code change proposals, and future design guidance.</p></td></tr><tr><td></td></tr><tr><td><h2>Section 2</h2><h3>Progressive Collapse Mechanisms: How One Failure Becomes Total Ruin</h3><p><strong>ASCE 7-22, Section 1.4</strong> defines progressive collapse as: <em>“the spread of an initial local failure from element to element, eventually resulting in collapse of an entire structure or a disproportionately large part of it.”</em> The key word is <em>disproportionate</em> — the damage is far larger than the initiating event would suggest. A single gas explosion on one floor should not bring down a 22-storey building. When it does, the structure lacked the ability to contain and redistribute the damage.</p><p>There are three primary progressive collapse mechanisms:</p><table><tr><th>Mechanism</th><th>How It Works</th><th>Example Collapse</th></tr><tr><td>Pancake Collapse</td><td>Floor slabs fail sequentially, each falling onto the floor below and adding its weight to an already-overloaded slab. Like a stack of plates collapsing onto each other, the impact force at each level is amplified by dynamic load.</td><td>Champlain Towers South (2021); WTC Towers (2001)</td></tr><tr><td>Zipper Collapse</td><td>Failure propagates horizontally along one face or floor of the structure, unzipping floor connections in sequence like a zipper opening. Each connection failure loads the next connection beyond its capacity.</td><td>Ronan Point (1968) — wall panel unzipping</td></tr><tr><td>Domino Collapse</td><td>Lateral (sideways) instability in one column or wall transfers lateral loads to adjacent elements, which then also buckle or overturn — like the first domino tile striking the next in a chain.</td><td>Rana Plaza (2013) — column failures cascading laterally</td></tr></table><p>UFC 4-023-03 (2016) — Alternate Load Path Method</p><p>The <strong>Alternate Load Path (ALP) method</strong> requires engineers to <em>notionally remove</em> a structural column (imagine it simply disappears) and verify that the remaining structure can redistribute its load without catastrophic failure. This is like verifying that a bridge can still carry traffic if one pier is taken out. The performance criterion is expressed as a <strong>Demand-to-Capacity Ratio (DCR)</strong> — the ratio of the actual load (demand) to what the element can safely carry (capacity). UFC 4-023-03 requires <strong>DCR ≤ 2.0</strong> for linear elastic analysis — meaning the redistributed load must not exceed twice the element&#x27;s allowable stress. Tie force requirements under UFC 4-023-03 specify that internal floor and roof ties must be capable of resisting the greater of <strong>16 kips (71.2 kN)</strong> or the factored load <strong>(1.2D + 0.5L) × bay span / 4</strong>, where D is the dead load (the permanent weight of the structure itself) and L is the live load (the weight of occupants and contents).</p><p>GSA 2016 and ASCE 7-22 Provisions</p><p>The <strong>GSA 2016 Progressive Collapse Guidelines</strong> — developed for U.S. federal buildings — use <strong>DCR &gt; 2.0</strong> as the trigger threshold for mandatory structural redesign. <strong>ASCE 7-22 Section 4.1.2</strong> requires explicit structural integrity provisions for <strong>Risk Category III and IV</strong> structures — these are buildings whose failure would have significant consequences, such as hospitals, emergency response facilities, and structures housing large numbers of occupants. Structural integrity means designing continuous load paths and connections capable of transferring loads around a local failure without disproportionate collapse.</p></td></tr><tr><td></td></tr><tr><td><h2>Section 3</h2><h3>Five Landmark Collapses: Engineering Lessons That Changed Codes</h3> RONAN POINT — LONDON, UK — 1968<p><strong>Structure:</strong> 22-storey precast concrete residential tower (precast = concrete panels manufactured off-site and assembled on-site like giant building blocks). <strong>Failure Mechanism:</strong> A gas explosion on the 18th floor blew out a load-bearing corner wall panel. Because the panels were connected with <em>dry joints</em> (simple butted connections with no continuous reinforcement tying them together), there was no alternative load path — no way for the loads to flow around the missing panel. The floors above the explosion were left unsupported and collapsed; their impact then took down the floors below in a zipper-and-pancake combination. <strong>Casualties:</strong> 4 deaths, 17 injuries. <strong>Code Impact:</strong> Directly led to the UK Building Regulations 1970, which introduced mandatory tie force requirements for tall buildings — the first such requirements in the world. Researchers C. Pearson and N. Delatte documented this case thoroughly (ASCE Journal of Structural Engineering, 2005), and it remains the foundational reference for progressive collapse code development.</p> L&#x27;AMBIANCE PLAZA — BRIDGEPORT, CT, USA — 1987<p><strong>Structure:</strong> 16-storey residential building under construction using <em>lift-slab construction</em> — a technique where concrete floor slabs are cast at ground level, then hydraulically lifted up around steel columns to their final height. <strong>Failure Mechanism:</strong> A <em>shearhead assembly</em> (the steel lifting collar connecting the slab to the column — essentially the mechanical grip point) failed during the lifting operation. The failure was sudden and without warning; once one slab dropped, the dynamic impact overloaded adjacent connections and the entire structure pancake-collapsed in seconds. <strong>Casualties:</strong> 28 construction workers killed. <strong>Code Impact:</strong> The joint NIST/OSHA investigation resulted in <strong>OSHA 29 CFR 1926.705</strong>, which mandated a minimum <strong>2.5× safety factor</strong> for all lifting assemblies in lift-slab construction, temporary shoring requirements, and enhanced inspection protocols during erection. This standard remains mandatory for all U.S. lift-slab construction today.</p> CHAMPLAIN TOWERS SOUTH — SURFSIDE, FL, USA — 2021<p><strong>Structure:</strong> 12-storey reinforced concrete condominium, built 1981, situated near the Atlantic Ocean in a highly corrosive salt-air environment. <strong>Failure Mechanism:</strong> A multi-decade accumulation of damage culminated in <em>punching shear failure</em> at the pool deck — punching shear is the failure mode where a concentrated column load punches upward through a flat slab like a cookie cutter through dough. Investigations revealed severely corroded rebar (the salt-laden groundwater had attacked the steel reinforcement for decades), misplaced reinforcement that did not match the original design drawings, and an original design that may have underestimated long-term settlement and water infiltration effects. Pooled water on the pool deck and inadequate waterproofing compounded deterioration. <strong>Casualties:</strong> 98 deaths — the deadliest building collapse in U.S. history outside of terrorist attacks. <strong>Code Impact:</strong> The ongoing NIST NCSTAR investigation is expected to drive revisions to building maintenance and inspection codes, likely including <strong>ICC 1500</strong> (building maintenance standard), condominium association reserve fund requirements for structural repairs, and mandatory periodic structural assessments for aging coastal high-rises.</p> WTC TOWERS 1 &amp; 2 — NEW YORK, NY, USA — SEPTEMBER 11, 2001<p><strong>Structure:</strong> 110-storey steel-framed supertall towers with a perimeter tube structural system and lightweight steel floor trusses spanning between exterior columns and a central core. <strong>Failure Mechanism:</strong> Per <strong>NIST NCSTAR 1 (2005)</strong> — the definitive federal investigation — aircraft impact physically severed structural columns and, critically, dislodged the spray-applied fireproofing (the insulating material that protects structural steel from heat). Exposed to fires reaching 600–1,000°C (1,100–1,800°F), the steel floor trusses lost stiffness and sagged under thermal expansion. The sagging trusses pulled inward on the exterior perimeter columns. When the inward pull force exceeded the columns&#x27; resistance, the columns buckled — and without lateral support from the floors, the entire upper section above the impact zone began to move downward. The kinetic energy of the falling upper section overwhelmed the lower floors in a catastrophic sequential pancake collapse. <strong>Casualties:</strong> 2,977 deaths. <strong>Code Impact:</strong> NIST issued 30 recommendations including mandatory installation of enhanced spray fireproofing (passive fire protection — protection built into the structure, as opposed to sprinklers which are active), improved egress systems, and enhanced structural connection robustness for tall buildings. NIST NCSTAR 1A (2008) similarly analyzed the WTC 7 collapse, driven by fire-induced thermal effects without aircraft impact.</p> RANA PLAZA — SAVAR, BANGLADESH — APRIL 24, 2013<p><strong>Structure:</strong> 8-storey commercial building housing multiple garment factories, built on a pond that had been filled without proper ground preparation, with multiple unauthorized upper-floor additions added without structural assessment. The original structure was designed as a retail market — not for the heavy industrial loads (large machinery, thousands of workers, stored fabric) of a garment factory. <strong>Failure Mechanism:</strong> Convergence of multiple deficiencies: concrete compressive strength as low as <strong>10 MPa</strong> recovered from core samples — half of the minimum 20 MPa required by Bangladeshi codes (compressive strength is the concrete&#x27;s ability to resist crushing; lower values mean weaker, more brittle material). Rebar quantities were insufficient. Columns were undersized. Vibration from industrial sewing machines and heavy generators on upper floors accelerated deterioration of already-weak connections. Visible cracks had been noted the day before collapse, yet workers were ordered to return. <strong>Casualties:</strong> 1,134 deaths — the deadliest garment factory disaster in history. <strong>Code Impact:</strong> Prompted urgent reforms to the <strong>Bangladesh National Building Code (BNBC)</strong> and the establishment of the <strong>Accord on Fire and Building Safety in Bangladesh</strong> — an unprecedented legally binding agreement between global clothing brands and trade unions to fund structural and fire safety inspections in Bangladeshi factories.</p></td></tr><tr><td></td></tr><tr><td><h2>Section 4</h2><h3>Mitigation Strategies: Engineering Robustness Against Collapse</h3><p>Understanding collapse mechanisms is only half the mission. The other half is engineering buildings that can survive the loss of a critical element without catastrophic consequences. Five primary strategies form the modern robustness toolkit:</p><p>(a) Alternate Load Path (ALP) Method</p><p>Design the structure so that if any one element fails, loads can find an alternative route to the foundations — just as a highway detours traffic when one lane is closed. In practice, this means designing beams and connections to carry loads they would normally never see, through catenary action (the hanging cable effect — when a beam sags deeply, it begins to carry load in tension like a suspension cable rather than in bending). This requires both strength and <em>ductility</em> — the ability to deform significantly without fracturing. Mandated by UFC 4-023-03 for all medium- and high-security federal facilities.</p><p>(b) Tie Force Method</p><p>Continuous reinforcement ties “stitch” floor slabs, beams, and columns together — ensuring that even if a connection weakens, the structural elements remain connected and can develop catenary resistance. <strong>EN 1991-1-7 Annex A</strong> (the European standard for accidental actions) specifies horizontal tie force requirements as: <strong>Ti = 0.8 × (gk + ψ × qk) × st × L (kN/m)</strong>, where gk is the characteristic permanent (dead) load, ψ is the combination factor for variable loads, qk is the characteristic variable (live) load, st is the beam spacing, and L is the span. Simply put: the stronger and heavier the floor system, the stronger the ties must be.</p><p>(c) Key Element Protection</p><p>Some structural elements are so critical that removing or significantly damaging them would inevitably cause disproportionate collapse — no amount of alternate load path design can compensate for their loss. These are designated <em>key elements</em>. Rather than designing around their failure, engineers design them to be extraordinarily strong. <strong>EN 1991-1-7 Annex B</strong> requires key elements to be designed for a notional accidental pressure of <strong>34 kN/m²</strong> (equivalent to approximately 710 pounds per square foot) applied to all exposed faces — representing a severe blast or impact scenario. This is typically <em>far</em> greater than normal design loads, requiring substantially increased cross-sections and reinforcement.</p><p>(d) Structural Rehabilitation Options</p><p>For existing buildings that fail robustness assessments, several proven rehabilitation techniques are available:</p><ul><li><strong>RC Column Jacketing:</strong> Encasing an existing reinforced concrete column in a new concrete “jacket” with additional rebar — effectively enlarging and strengthening the column. Typically increases load capacity by 30–50% and dramatically improves ductility.</li><li><strong>CFRP Wrapping (per ACI 440.2R-17):</strong> Carbon Fiber Reinforced Polymer sheets — layers of incredibly strong, lightweight carbon fiber fabric bonded to the column surface with epoxy resin. The wrap acts as external confinement (like a corset), preventing the concrete core from splitting apart under load. Can achieve up to 40% strength gain and significant ductility improvement. ACI 440.2R-17 provides the design methodology.</li><li><strong>Steel Moment Frame Additions:</strong> Adding new steel frames within or around a building that provide additional lateral stability and redundant load paths without requiring demolition.</li></ul><p>(e) Structural Health Monitoring (SHM)</p><p>Real-time sensor systems that continuously monitor the structural condition of buildings — analogous to a medical patient monitoring system but for structures. Key sensor types include: <strong>tiltmeters</strong> (detect differential settlement or column rotation — early warning of foundation problems), <strong>strain gauges</strong> (measure the stretching or compression in structural members under load), and <strong>acoustic emission sensors</strong> (detect the high-frequency sound waves produced by concrete microcracking — like a stethoscope listening for a heartbeat irregularity). When pre-set thresholds are exceeded, automated alerts notify engineers and building managers, enabling proactive intervention before catastrophic failure.</p><p>Mitigation Strategy Decision Matrix</p><table><tr><th>Strategy</th><th>Applicable Hazard</th><th>Code Reference</th><th>Relative Cost</th><th>Notes</th></tr><tr><td>Alternate Load Path</td><td>Blast, vehicle impact, construction error</td><td>UFC 4-023-03; GSA 2016</td><td>Medium (design phase)</td><td>Most cost-effective when designed from the start</td></tr><tr><td>Tie Force Method</td><td>Gas explosion, impact, notional removal</td><td>EN 1991-1-7 Annex A; UFC 4-023-03</td><td>Low–Medium</td><td>Requires continuity of reinforcement through connections</td></tr><tr><td>Key Element Protection</td><td>High-consequence localized failure</td><td>EN 1991-1-7 Annex B</td><td>High</td><td>Used when ALP design is not feasible</td></tr><tr><td>CFRP Wrapping</td><td>Existing deficient columns, seismic, corrosion damage</td><td>ACI 440.2R-17</td><td>Medium</td><td>Minimal disruption; up to 40% strength gain</td></tr><tr><td>RC Column Jacketing</td><td>Deterioration, underdesign, seismic upgrade</td><td>ACI 318-19; FEMA P-2139</td><td>Medium–High</td><td>30–50% capacity increase; requires formwork and curing</td></tr><tr><td>Structural Health Monitoring</td><td>Ongoing deterioration, settlement, fatigue</td><td>ASCE 7-22; project-specific</td><td>Low–Medium (ongoing)</td><td>Early warning system; does not increase structural capacity</td></tr></table></td></tr><tr><td><p>Committee Key Takeaway</p><p>“Every building collapse is a failure of the entire system — of design, construction, inspection, and maintenance. Forensic engineering transforms that failure into knowledge, ensuring that the structural mistakes of the past become the code requirements and engineering vigilance of the future. The message from Ronan Point to Surfside is consistent: <strong>redundancy, ductility, and connectivity save lives</strong> — and they must be designed in, not assumed.”</p></td></tr><tr><td></td></tr><tr><td><h2>References &amp; Standards Cited</h2><h3>Technical Reference Library — Post #168</h3><table><tr><th>Reference</th><th>Type</th><th>Key Provision</th></tr><tr><td>NIST NCSTAR 1 (2005)</td><td>Federal Investigation Report</td><td>WTC Towers 1 &amp; 2 collapse sequence; 30 safety recommendations on fire protection and structural integrity</td></tr><tr><td>NIST NCSTAR 1A (2008)</td><td>Federal Investigation Report</td><td>WTC 7 fire-induced thermal collapse sequence and recommendations</td></tr><tr><td>UFC 4-023-03 (2016)</td><td>DoD Design Standard</td><td>Alternate load path method; DCR ≤ 2.0; tie force = max(16 kips, (1.2D+0.5L)×span/4)</td></tr><tr><td>GSA Prog. Collapse Guidelines (2016)</td><td>Federal Design Guideline</td><td>DCR &gt; 2.0 triggers redesign; nonlinear analysis acceptance criteria for federal buildings</td></tr><tr><td>ASCE/SEI 7-22, Sec. 1.4 &amp; Ch. 4</td><td>National Standard (Loads)</td><td>Progressive collapse definition; structural integrity requirements for Risk Cat. III &amp; IV</td></tr><tr><td>EN 1991-1-7:2006+A1:2014</td><td>European Standard (Eurocode)</td><td>Accidental actions; Annex A tie forces; Annex B key element 34 kN/m² notional pressure</td></tr><tr><td>ACI 228.2R-13</td><td>ACI Guide Report</td><td>NDT methods for concrete evaluation including GPR, UPV, cover meters, and IR thermography</td></tr><tr><td>ASTM C805/C805M</td><td>ASTM Test Standard</td><td>Rebound hammer test method; surface hardness correlated to compressive strength</td></tr><tr><td>ASTM C876</td><td>ASTM Test Standard</td><td>Half-cell potential; &lt; −350 mV = &gt;90% probability of active corrosion</td></tr><tr><td>ASTM C42/C42M</td><td>ASTM Test Standard</td><td>Core drilling, preparation, and compressive strength testing of hardened concrete</td></tr><tr><td>FEMA P-2139</td><td>FEMA Resource Document</td><td>Recommended options for improving the built environment for post-earthquake reoccupancy</td></tr><tr><td>ACI 440.2R-17</td><td>ACI Design Guide</td><td>FRP strengthening of concrete structures; CFRP confinement design; up to 40% strength gain</td></tr><tr><td>EN 1991-1-7 Annex A &amp; B</td><td>Eurocode Annex</td><td>Annex A: horizontal tie force formula T=0.8(gk+ψqk)stL; Annex B: key element 34 kN/m² accidental pressure</td></tr><tr><td>Pearson &amp; Delatte (2005)</td><td>Peer-Reviewed Journal Paper</td><td>“Ronan Point Apartment Tower Collapse and Its Effect on Building Codes” — ASCE JSE, Vol. 131, No. 2</td></tr><tr><td>Ellingwood &amp; Leyendecker (1978)</td><td>Peer-Reviewed Journal Paper</td><td>“Approaches for Design Against Progressive Collapse” — ASCE JSE, Vol. 104, No. 3; foundational risk-based framework</td></tr></table></td></tr><tr><td><p>Forensic Structural Engineering Series</p><p>Advancing structural safety through forensic knowledge</p><p>This email series is produced for <strong>educational and professional development purposes only</strong>. Content is provided for informational use and does not constitute engineering advice or a legal opinion. All code provisions should be verified against the current adopted edition in the applicable jurisdiction. Always consult a licensed structural engineer for project-specific guidance. © 2026 Forensic Structural Engineering Series. Post #168.</p></td></tr></table></td></tr></table></article><p><a href="/post/167">Previous article</a> | <a href="/library">All articles</a> | <a href="/post/169">Next article</a></p></div><script>const configuration={"documents":["assets/2D7EQHMN.jpg","assets/2L3TNOC4.woff2","assets/3XFOYUCL.jpg","assets/6HBTCF3E.woff2","assets/6SLPSXEH.jpg","assets/7UAGB34N.woff2","assets/AE2YLK5C.jpg","assets/BJGBVURS.jpg","assets/D2R2RAH2.jpg","assets/DCUCO6EG.woff2","assets/DYXVC6JC.jpg","assets/E34RMFMI.woff2","assets/E6V57EIK.jpg","assets/EDUFJISK.woff2","assets/ESVYJHOG.woff2","assets/F5VMG4UY.jpg","assets/FO2IQCTN.jpg","assets/FVBAF4IY.jpg","assets/GWBPHQBQ.woff2","assets/KZYIEKM3.woff2","assets/M3U42OKC.jpg","assets/MLIVVTW4.jpg","assets/NUCQDOMQ.jpg","assets/PCRBJMNY.jpg","assets/PQNVRRKH.otf","assets/RK4X2PXO.woff2","assets/UMQYETUO.jpg","assets/WBLUZRA3.jpg","assets/WM77GZQE.ttf","assets/X3CST44S.jpg","assets/XLZJ5VFT.jpg","assets/YIV3ICR5.jpg","assets/ZITNQAWX.woff2"],"hasStyles":true,"host":location.origin,"lease":"eyJmIjoiZmlsZS0wMU04ODRNOEhCRjZWTUJFQlBLUzhDV0NFRyIsInIiOiJmaWxlcmV2aXNpb24tMDFNOFdDRVo0UVIyOThKR0gyV004VFhBNjAiLCJvIjoidXNlci0wMU04NDlSTUpLR1BKRVRWQTNKRjQzRDZKUSIsInUiOiJ1c2VyLTAxTTg0OVJNSktHUEpFVFZBM0pGNDNENkpRIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNODQ5Uk1KS0dQSkVUVkEzSkY0M0Q2SlEvaG9zdGVkLWZpbGUvZmlsZS0wMU04ODRNOEhCRjZWTUJFQlBLUzhDV0NFRy8wYmQ1NjE2NTM3ZGEyYTNjMzYxYjg3MjVkYTE5NmQyNWRhZTkyMWRjOGFmMTYzYjRjMzI2OWQ5Y2ZiYzI0NGY3IiwiaSI6MTc5NjI0ODk1NSwiZSI6MTc5NjI0OTAxNX0.xMehpLDWOzuGgrXzG6CI86pUofthyF9K5W0bfX5tFoI","origin":"https://files.instinct.com","styleAssets":["assets/2L3TNOC4.woff2","assets/GWBPHQBQ.woff2","assets/6HBTCF3E.woff2","assets/7UAGB34N.woff2","assets/ZITNQAWX.woff2","assets/RK4X2PXO.woff2","assets/E34RMFMI.woff2","assets/DCUCO6EG.woff2","assets/WM77GZQE.ttf","assets/EDUFJISK.woff2","assets/ESVYJHOG.woff2","assets/PQNVRRKH.otf","assets/KZYIEKM3.woff2"]};
+(() => {
+ let lease = configuration.lease;
+ const started = performance.now();
+ let leaseReceived = started;
+ let renewed = [];
+ const media = new WeakMap();
+ const nativeHost = window.parent === window && typeof window.ReactNativeWebView?.postMessage === 'function';
+ const postNative = nativeHost ? window.ReactNativeWebView.postMessage.bind(window.ReactNativeWebView) : null;
+ const imageStyle = document.createElement('style');
+ imageStyle.textContent = 'img[data-instinct-loading]{background:linear-gradient(90deg,var(--ds-hairline,#eae9ea) 25%,var(--ds-page,#fbfafa) 50%,var(--ds-hairline,#eae9ea) 75%);background-size:200% 100%;animation:instinct-image-loading 1.6s ease-in-out infinite;color:transparent}@keyframes instinct-image-loading{to{background-position:-200% 0}}@media(prefers-reduced-motion:reduce){img[data-instinct-loading]{animation:none}}';
+ document.head.append(imageStyle);
+ // The shared app-shell stylesheet pins html, body and #root to a fixed viewport-height scroller; in the web iframe a File must grow with its content so the shell sizes the frame to it. When hosted top-level in the native WebView, the WebView itself is the scroller and native <dialog:modal> anchors directly to its viewport.
+ if (!nativeHost) {
+   const frameStyle = document.createElement('style');
+   frameStyle.textContent = 'html,body,#root{position:static!important;height:auto!important;overflow:visible!important;overflow-x:clip!important;overscroll-behavior:auto!important}';
+   document.head.append(frameStyle);
+   const modalStyle = document.createElement('style');
+   modalStyle.textContent = 'html[data-instinct-modal-viewport] dialog:modal{position:fixed!important;top:var(--instinct-modal-top)!important;bottom:var(--instinct-modal-bottom)!important;max-height:var(--instinct-modal-height)!important;margin-top:auto!important;margin-bottom:auto!important}html[data-instinct-modal-ack][data-instinct-modal-pending] dialog:modal,html[data-instinct-modal-ack][data-instinct-modal-pending] dialog:modal::backdrop{opacity:0!important;pointer-events:none!important}';
+   document.head.append(modalStyle);
+ }
+ const channel = crypto.randomUUID();
+ const send = (type, value, details) => {
+   const payload = {...details, source:'instinct-file', channel, type, value};
+   if (postNative) postNative(JSON.stringify(payload));
+   else parent.postMessage(payload, configuration.origin);
+ };
+ const requests = new Map();
+ const request = (method, params) => new Promise(resolve => {
+   if (requests.size >= 32) { resolve({status:'unavailable'}); return; }
+   const id = crypto.randomUUID();
+   const timer = setTimeout(() => { requests.delete(id); resolve({status:'unknown'}); }, 20000);
+   requests.set(id, result => { clearTimeout(timer); requests.delete(id); resolve(result); });
+   send('request', {id, method, params});
+ });
+ const assetURL = value => {
+   const url = new URL(value, configuration.host + '/');
+   if (url.origin === configuration.host) url.searchParams.set('lease', lease);
+   return url.href;
+ };
+ // A link to one of the File's own files (an imported PDF, a copied public/ file) rather than a route; the gateway lists them, since a route can have a dot too, such as /day/11.05.
+ const documents = new Set(configuration.documents);
+ const fileLink = anchor => {
+   try {
+     const url = new URL(anchor.getAttribute('href') || '', configuration.host + '/');
+     return url.origin === configuration.host && documents.has(decodeURIComponent(url.pathname.slice(1))) ? url : null;
+   } catch { return null; }
+ };
+ const fetchOriginal = window.fetch.bind(window);
+ // detail is a runtime error's message, base64url-encoded into the path: the content edge and the API drop query strings before the gateway.
+ const metric = (event, detail) => {
+   let path = '/_instinct/' + event + '/' + Math.min(300000, Math.round(performance.now() - started));
+   if (detail) path += '/' + btoa(String.fromCharCode(...new TextEncoder().encode(detail.slice(0, 200)))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+   void fetchOriginal(assetURL(path), {credentials:'omit'}).catch(() => {});
+ };
+ const waitForLease = () => new Promise(resolve => {
+   const timer = setTimeout(() => { renewed = renewed.filter(callback => callback !== done); resolve(); }, 10000);
+   const done = () => { clearTimeout(timer); resolve(); };
+   renewed.push(done); send('renew', null);
+ });
+ window.fetch = async (input, init) => {
+   const value = typeof input === 'string' ? input : input instanceof URL ? input.href : input.url;
+   const url = new URL(value, configuration.host + '/');
+   if (url.origin !== configuration.host) return fetchOriginal(input, init);
+   const request = new Request(assetURL(url.href), input instanceof Request ? input : init);
+   const options = {...init, credentials:'omit'};
+   const response = await fetchOriginal(new Request(request.clone(), options));
+   if (response.status !== 401) return response;
+   await waitForLease();
+   return fetchOriginal(new Request(assetURL(url.href), new Request(request, options)));
+ };
+ const styleAssets = new Map();
+ const styleAsset = href => {
+   if (!styleAssets.has(href)) {
+     styleAssets.set(href, window.fetch(href).then(response => {
+       if (!response.ok) throw new Error('Style asset unavailable');
+       return response.blob();
+     }).then(blob => URL.createObjectURL(blob)));
+   }
+   return styleAssets.get(href);
+ };
+ const inlineStyles = new WeakMap();
+ const materializeStyle = async css => {
+   const replacements = new Map();
+   await Promise.all([...css.matchAll(/url\(["']?([^)'"\s]+)["']?\)/g)].map(async ([, value]) => {
+     const url = new URL(value, configuration.host + '/');
+     if (value.startsWith('#') || url.origin !== configuration.host) return;
+     const fragment = url.hash; url.hash = ''; url.searchParams.delete('lease');
+     replacements.set(value, await styleAsset(url.href) + fragment);
+   }));
+   return css.replace(/url\(["']?([^)'"\s]+)["']?\)/g, (match, value) => replacements.has(value) ? 'url("' + replacements.get(value) + '")' : match);
+ };
+ // Reused images (for example a product photo in a newly opened dialog) have no intrinsic size until they decode again.
+ const imageSizes = new Map(), imageRatioHints = new WeakMap();
+ const reserveImageSpace = element => {
+   const source = element.getAttribute('src');
+   const hint = imageRatioHints.get(element);
+   if (hint && hint.source === source && element.style.aspectRatio === hint.ratio && !element.complete && !element.srcset && element.parentElement?.tagName !== 'PICTURE' && element.closest('dialog')) return;
+   if (hint && element.style.aspectRatio === hint.ratio) element.style.setProperty('aspect-ratio', hint.previous, hint.priority);
+   imageRatioHints.delete(element);
+   if (!source || element.srcset || element.parentElement?.tagName === 'PICTURE') return;
+   const url = new URL(source, configuration.host + '/');
+   if (url.origin !== configuration.host) return;
+   url.searchParams.delete('lease');
+   if (element.complete && element.naturalWidth > 0) {
+     imageSizes.set(url.href, element.naturalWidth + ' / ' + element.naturalHeight);
+     return;
+   }
+   const size = imageSizes.get(url.href);
+   if (!size || !element.closest('dialog') || element.hasAttribute('width') || element.hasAttribute('height') || getComputedStyle(element).aspectRatio !== 'auto') return;
+   const ratio = 'auto ' + size;
+   const previous = element.style.aspectRatio, priority = element.style.getPropertyPriority('aspect-ratio');
+   element.style.setProperty('aspect-ratio', ratio, priority);
+   imageRatioHints.set(element, {source, ratio: element.style.aspectRatio, previous, priority});
+ };
+ const rewrite = element => {
+   if (!element.isConnected || element instanceof HTMLScriptElement) return; if (element instanceof HTMLLinkElement && /^(canonical|alternate)$/.test(element.rel)) return;
+   // The shell sizes this frame to its content, so native lazy loading waits for the parent page to scroll each image into view and it pops in late.
+   if (element instanceof HTMLImageElement) { if (element.loading === 'lazy') element.loading = 'eager'; reserveImageSpace(element); element.toggleAttribute('data-instinct-loading', !element.complete); }
+   if (element instanceof HTMLAnchorElement) {
+     try {
+       const url = new URL(element.getAttribute('href') || '', configuration.host + '/');
+       if ((url.origin !== configuration.host && ['https:', 'http:', 'mailto:', 'tel:'].includes(url.protocol)) || fileLink(element)) {
+         element.target = '_blank';
+         element.rel = 'noopener noreferrer';
+       }
+     } catch {}
+   }
+   for (const attribute of ['src', 'href', 'poster']) {
+     if (element instanceof HTMLAnchorElement && attribute === 'href') continue;
+     const value = element.getAttribute(attribute);
+     const current = media.get(element);
+     if (attribute === 'src' && current && value !== current.url && value !== current.source) {
+       if (current.url) URL.revokeObjectURL(current.url); media.delete(element);
+     }
+     if (!value || value.startsWith('#')) continue;
+     const url = new URL(value, configuration.host + '/');
+     if (url.origin !== configuration.host || element instanceof HTMLAnchorElement) continue;
+     if (attribute === 'src' && (element instanceof HTMLMediaElement || element instanceof HTMLSourceElement && element.parentElement instanceof HTMLMediaElement)) {
+       if (current?.source === value) {
+         if (current.url) element.setAttribute('src', current.url);
+         continue;
+       }
+       const pending = {source:value}; media.set(element, pending);
+       void window.fetch(value).then(response => { if (!response.ok) throw new Error('Media unavailable'); return response.blob(); }).then(blob => {
+         if (media.get(element) !== pending || !element.isConnected) return;
+         pending.url = URL.createObjectURL(blob); element.setAttribute('src', pending.url);
+         if (element instanceof HTMLSourceElement) element.parentElement.load();
+       }).catch(() => send('load-failed', null));
+       continue;
+     }
+     const next = assetURL(value);
+     if (value !== next) element.setAttribute(attribute, next);
+   }
+   const srcset = element.getAttribute('srcset');
+   if (srcset && !srcset.includes('data:')) {
+     const next = srcset.split(',').map(candidate => { const [url, ...descriptor] = candidate.trim().split(/\s+/); return [assetURL(url), ...descriptor].join(' '); }).join(', ');
+     if (srcset !== next) element.setAttribute('srcset', next);
+   }
+   const style = element.getAttribute('style');
+   if (style && inlineStyles.get(element)?.style !== style) {
+     const pending = {style}; inlineStyles.set(element, pending);
+     void materializeStyle(style).then(next => {
+       if (inlineStyles.get(element) !== pending || element.getAttribute('style') !== style || !element.isConnected) return;
+       pending.style = next;
+       if (style !== next) element.setAttribute('style', next);
+     }).catch(() => send('load-failed', null));
+   }
+ };
+ // A file link carries the lease only while it is followed: leases expire within a minute, so one written at render time would fail later, and a copied address would hand it on.
+ for (const type of ['click', 'auxclick']) document.addEventListener(type, event => {
+   if (!(event.target instanceof Element)) return;
+   const anchor = event.target.closest('a[href]');
+   if (!anchor) return;
+   rewrite(anchor);
+   const url = fileLink(anchor);
+   if (!url || event.button > 1) return;
+   // The sandbox blocks downloads, so the shell starts them, under the link's download name since an imported file is served under a hashed one.
+   if (/\.(?:csv|zip)$/i.test(url.pathname)) {
+     event.preventDefault();
+     send('download', url.pathname, {name: anchor.getAttribute('download') || null});
+     return;
+   }
+   // The shell renews every forty seconds, so an older lease means renewal stalled, for example while the tab was hidden.
+   // The shell opens the tab and loads it once it holds a fresh lease: under its same-origin opener policy a tab this frame opened would come back without a handle to load it.
+   if (performance.now() - leaseReceived > 45000) {
+     event.preventDefault();
+     send('open', url.pathname + url.hash);
+     return;
+   }
+   // An SVG link has no rewritten target, so it would load the file into this frame.
+   if (!(anchor instanceof HTMLAnchorElement)) {
+     event.preventDefault();
+     window.open(assetURL(url.href), '_blank', 'noopener,noreferrer');
+     return;
+   }
+   const original = anchor.getAttribute('href'), leased = assetURL(url.href);
+   anchor.setAttribute('href', leased);
+   setTimeout(() => { if (anchor.getAttribute('href') === leased) anchor.setAttribute('href', original); });
+ }, true);
+ const releaseMedia = node => {
+   if (!(node instanceof Element) || node.isConnected) return;
+   for (const element of [node, ...node.querySelectorAll('audio,video,source')]) {
+     const current = media.get(element);
+     if (current?.url) {
+       if (element.getAttribute('src') === current.url) element.setAttribute('src', current.source);
+       URL.revokeObjectURL(current.url);
+     }
+     media.delete(element);
+   }
+ };
+ const observer = new MutationObserver(changes => {
+   for (const change of changes) {
+     if (change.type === 'attributes') rewrite(change.target);
+     for (const node of change.addedNodes) if (node instanceof Element) { rewrite(node); node.querySelectorAll('[src],[href],[poster],[srcset],[style]').forEach(rewrite); }
+     change.removedNodes.forEach(releaseMedia);
+   }
+ });
+ observer.observe(document.documentElement, {subtree:true,childList:true,attributes:true,attributeFilter:['src','href','poster','srcset','style']});
+ const imageRetries = new WeakMap();
+ document.addEventListener('load', event => { if (event.target instanceof HTMLImageElement) { reserveImageSpace(event.target); imageRetries.delete(event.target); event.target.removeAttribute('data-instinct-loading'); } }, true);
+ document.addEventListener('error', event => {
+   if (!(event.target instanceof HTMLImageElement)) return;
+   const element = event.target;
+   element.removeAttribute('data-instinct-loading');
+   const failed = new URL(element.currentSrc || element.src, configuration.host + '/');
+   if (failed.origin !== configuration.host) return;
+   const source = new URL(failed); source.searchParams.delete('lease');
+   if (imageRetries.get(element) === source.href) return;
+   imageRetries.set(element, source.href);
+   void (failed.searchParams.get('lease') === lease ? waitForLease() : Promise.resolve()).then(() => {
+     if (!element.isConnected || (element.currentSrc || element.src) !== failed.href || failed.searchParams.get('lease') === lease) return;
+     if (element.parentElement instanceof HTMLPictureElement) element.parentElement.querySelectorAll('source').forEach(rewrite);
+     rewrite(element);
+   });
+ }, true);
+ window.addEventListener('message', event => {
+   const message = event.data;
+   if (!nativeHost && (event.source !== parent || event.origin !== configuration.origin)) return;
+   if (!message || message.source !== 'instinct-shell' || message.channel !== channel) return;
+   if (message.type === 'modal-viewport' && message.value && ['top','bottom','height'].every(key => typeof message.value[key] === 'number' && Number.isFinite(message.value[key]))) {
+     modalViewport = null;
+     for (const key of ['top','bottom','height']) document.documentElement.style.setProperty('--instinct-modal-' + key, message.value[key] + 'px');
+     document.documentElement.setAttribute('data-instinct-modal-viewport', '');
+     if (typeof message.value.open === 'boolean') document.documentElement.setAttribute('data-instinct-modal-ack', '');
+     if (!modalOpen || message.value.open !== false) document.documentElement.removeAttribute('data-instinct-modal-pending');
+   }
+   if (message.type === 'response' && message.value && typeof message.value.id === 'string') {
+     requests.get(message.value.id)?.(message.value.result);
+   }
+   if (message.type === 'lease' && typeof message.value === 'string' && message.value.length <= 2048) {
+     lease = message.value; leaseReceived = performance.now();
+     const callbacks = renewed; renewed = []; callbacks.forEach(callback => callback());
+   }
+   if (message.type === 'route' && typeof message.value === 'string' && message.value.length <= 2048 && message.value.startsWith('/') && !message.value.startsWith('//')) {
+     window.dispatchEvent(new CustomEvent('instinct-route', {detail:message.value}));
+   }
+   if (message.type === 'live' && message.value && typeof message.value === 'object' && typeof message.value.kind === 'string') {
+     for (const listener of [...liveListeners]) listener(message.value);
+   }
+ });
+ // Live Files: the shell holds the stream and forwards each op and focus, and resync when the File must read its live data again; this frame never sees the stream or its ticket. The kit's live store subscribes. For a focus the kit finds the element and reveal reports where it is, so the shell can scroll its page, which is the one scroller.
+ const liveListeners = new Set();
+ // A File that reads its live data gives its first read here while it renders, and ready waits for it, so the first paint already has the data.
+ const liveHolds = [];
+ const live = Object.freeze({
+   subscribe: listener => { liveListeners.add(listener); return () => { liveListeners.delete(listener); }; },
+   hold: read => { if (read && typeof read.then === 'function' && liveHolds.length < 8) liveHolds.push(Promise.resolve(read).catch(() => {})); },
+   reveal: (request, element) => {
+     if (typeof request !== 'number' || !(element instanceof Element)) return;
+     if (nativeHost) {
+       if (typeof element.scrollIntoView === 'function') element.scrollIntoView({behavior:'smooth', block:'center'});
+       return;
+     }
+     const bounds = element.getBoundingClientRect();
+     send('live-reveal', {request, top: Math.max(0, bounds.top + window.scrollY), bottom: Math.max(0, bounds.bottom + window.scrollY)});
+   },
+ });
+ let errorCount = 0;
+ const rejectionMessage = reason => { try { return 'Unhandled rejection: ' + (reason instanceof Error ? reason.message : String(reason)); } catch { return 'Unhandled rejection'; } };
+ window.addEventListener('error', event => { if (++errorCount <= 20) { const message = String(event.message).slice(0,1024); send('diagnostic', message); metric('error', message); } });
+ window.addEventListener('unhandledrejection', event => { if (++errorCount <= 20) { send('diagnostic','Unhandled application promise rejection'); metric('error', rejectionMessage(event.reason)); } });
+ window.instinctFile = Object.freeze({initialRoute: decodeURIComponent((location.hash.slice(1).startsWith('/') && location.hash.slice(1)) || location.pathname || '/'), route: path => {if (typeof path === 'string' && path.startsWith('/') && !path.startsWith('//') && path.length <= 2048) { if (window.parent === window) { if (location.pathname + location.search !== path) history.pushState(null, '', path); } else send('route',path);}}, asset: assetURL, request, live}); if (window.parent === window) window.addEventListener('popstate', () => { window.dispatchEvent(new CustomEvent('instinct-route', {detail: location.pathname + location.search || '/'})); });
+ const loadStyles = async () => {
+   if (!configuration.hasStyles) return;
+   const requested = window.fetch('main.css');
+   // The gateway names the files main.css loads, so they are on their way before the stylesheet has arrived. They are asked for after the script and the stylesheet, which a browser that sends six requests at a time would otherwise hold behind them. The stylesheet waits on these same fetches, and a failed one fails it as before; the catch only keeps that failure from being reported twice.
+   for (const name of configuration.styleAssets || []) styleAsset(new URL(name, configuration.host + '/').href).catch(() => {});
+   const response = await requested;
+   if (!response.ok) throw new Error('Styles unavailable');
+   const css = await materializeStyle(await response.text());
+   const stylesheet = document.createElement('style');
+   stylesheet.textContent = css + '\nbody:has(> #root > .artifact-card){background:transparent}body:has(> #root > .artifact-card)>#root{padding:0}#root>.artifact-card{border-radius:0;box-shadow:none;background:transparent}'; document.head.append(stylesheet);
+ };
+ const waitForContent = async () => {
+   const root = document.getElementById('root');
+   if (!root.hasChildNodes()) await new Promise((resolve, reject) => {
+     const mounted = new MutationObserver(() => {
+       if (root.hasChildNodes()) { clearTimeout(deadline); mounted.disconnect(); resolve(); }
+     });
+     const deadline = setTimeout(() => {
+       mounted.disconnect(); reject(new Error('File did not render within 30 seconds'));
+     }, 30000);
+     mounted.observe(root, {childList:true});
+   });
+   // The wait is short: a slow or lost read must not keep the rest of the File hidden, and its data still arrives when the read returns. The extra turn lets the File render what the read brought.
+   if (liveHolds.length) {
+     await Promise.race([Promise.all(liveHolds), new Promise(resolve => setTimeout(resolve, 1500))]);
+     await new Promise(resolve => setTimeout(resolve));
+   }
+   // Layout starts font loading even while the parent keeps this frame offscreen.
+   root.getBoundingClientRect();
+   const images = [...root.querySelectorAll('img')].filter(image => {
+     const bounds = image.getBoundingClientRect();
+     return bounds.width > 0 && bounds.height > 0 && bounds.bottom > 0 && bounds.top < innerHeight && bounds.right > 0 && bounds.left < innerWidth;
+   });
+   const assets = Promise.all([...styleAssets.values(), document.fonts.ready, ...images.map(image => {
+     image.loading = 'eager';
+     // A missing image must not hide the rest of the file indefinitely.
+     return image.decode().catch(() => {});
+   })]);
+   // Slow media must not keep already-rendered content hidden.
+   await Promise.race([assets, new Promise(resolve => setTimeout(resolve, 500))]);
+ };
+ // A native dialog needs the visible viewport, not the full document height of the expanded frame.
+ let modalOpen = false, modalViewport = null;
+ const reportModal = () => {
+   const open = document.querySelector('dialog:modal') !== null;
+   if (open === modalOpen) return;
+   modalOpen = open;
+   document.documentElement.toggleAttribute('data-instinct-modal-pending', open);
+   if (open && modalViewport === null) modalViewport = window.innerHeight;
+   send('modal', open);
+   if (!open) reportHeight();
+ };
+ if (!nativeHost) new MutationObserver(reportModal).observe(document.documentElement, {subtree:true,childList:true,attributes:true,attributeFilter:['open']});
+ // The trusted shell sizes this frame to its content so one page scroll carries the hero, the card and the file together.
+ let reportedHeight = 0, lastViewport = window.innerHeight, lastHeight = 0, mutated = false, lastSettled = 0, coincidences = 0;
+ // Images, media and fonts that finished, so growth they cause can be told from growth that only follows the viewport.
+ const settledResources = () => {
+   let count = 0;
+   for (const image of document.images) if (image.complete) count++;
+   for (const media of document.querySelectorAll('video, audio')) if (media.readyState > 0) count++;
+   document.fonts.forEach((font) => { if (font.status === 'loaded') count++; });
+   return count;
+ };
+ const reportHeight = () => {
+   // Closing posts across frames; wait for the shell to restore our viewport before measuring viewport-sized content.
+   if (modalOpen || (modalViewport !== null && window.innerHeight !== modalViewport)) return;
+   const restoring = modalViewport !== null;
+   modalViewport = null;
+   const height = Math.ceil(document.getElementById('root').getBoundingClientRect().bottom + window.scrollY);
+   const viewportDelta = window.innerHeight - lastViewport, heightDelta = height - lastHeight;
+   const settled = settledResources(), contentChanged = !restoring && (mutated || settled !== lastSettled);
+   lastViewport = window.innerHeight; lastHeight = height; mutated = false; lastSettled = settled;
+   // Content sized in viewport units grows with the frame the shell just resized; reporting that would resize it again without end.
+   // Growth that lands with a change of the File's own, such as a DOM change or a finished image, font or video, is reported, up to
+   // three resizes in a row so content that changes on every frame cannot keep growing the frame.
+   const tracksViewport = viewportDelta > 0 && heightDelta > 0 && heightDelta <= viewportDelta;
+   if (viewportDelta !== 0 && !tracksViewport) coincidences = 0;
+   if (tracksViewport && (!contentChanged || ++coincidences > 3)) { reportedHeight = height; return; }
+   if (height === reportedHeight) return;
+   reportedHeight = height;
+   send('height', height);
+ };
+ const watchHeight = () => {
+   new MutationObserver(() => { mutated = true; }).observe(document.getElementById('root'), {subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['class','style','hidden']});
+   new ResizeObserver(reportHeight).observe(document.getElementById('root'));
+   window.addEventListener('resize', reportHeight);
+   reportHeight();
+ };
+ let scriptAttempts = 0;
+ const loadScript = () => {
+   const script = document.createElement('script');
+   script.src = assetURL('main.js'); script.crossOrigin = 'anonymous';
+   script.onload = () => { void waitForContent().then(() => { if (document.documentElement.hasAttribute('data-instinct-full-screen')) send('full-screen', null); send('ready', null); metric('ready'); if (!nativeHost) watchHeight(); }).catch(() => send('load-failed', null)); };
+   script.onerror = () => { script.remove(); if (++scriptAttempts < 3) setTimeout(loadScript, 1000 * scriptAttempts); else send('load-failed', null); };
+   document.body.append(script);
+ };
+ const preload = document.createElement('link');
+ preload.rel = 'preload'; preload.as = 'script'; preload.crossOrigin = 'anonymous'; preload.href = assetURL('main.js');
+ document.head.append(preload);
+ void loadStyles().then(loadScript).catch(() => send('load-failed', null));
+ send('handshake', null);
+ if (!nativeHost) send('modal-viewport', null);
+})();</script></body></html>

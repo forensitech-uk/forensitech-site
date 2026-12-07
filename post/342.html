@@ -1,0 +1,389 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=fbe484e1-7c8a-4737-a63e-6c4ef4ace6f5
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. --><meta name="viewport" content="width=device-width,initial-scale=1"><title>Steel Connection Forensics: Why Joints Fail | Forensitech</title><meta name="description" content="Committee Briefing Steel connections are the handshakes between structural members — the bolted joints, welded seams, and gusset plates that transfer..."><link rel="canonical" href="https://forensitech.co.uk/post/342"><meta property="og:type" content="article"><meta property="og:site_name" content="Forensitech"><meta property="og:title" content="Steel Connection Forensics: Why Joints Fail | Forensitech"><meta property="og:description" content="Committee Briefing Steel connections are the handshakes between structural members — the bolted joints, welded seams, and gusset plates that transfer..."><meta property="og:url" content="https://forensitech.co.uk/post/342"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Steel Connection Forensics: Why Joints Fail", "inLanguage": "en", "mainEntityOfPage": "https://forensitech.co.uk/post/342", "publisher": {"@type": "Organization", "name": "FORENSITECH LTD", "url": "https://forensitech.co.uk"}, "image": "https://forensitech.co.uk/post-img/post-342.jpg"}</script><meta property="og:image" content="https://forensitech.co.uk/post-img/post-342.jpg"><link rel="alternate" hreflang="en" href="https://forensitech.co.uk/post/342"><link rel="alternate" hreflang="ar" href="https://forensitech.co.uk/ar/post/342"><link rel="alternate" hreflang="x-default" href="https://forensitech.co.uk/post/342"></head><body><div id="root"><nav><a href="/">Home</a> | <a href="/library">Library</a> | <a href="/services">Services</a> | <a href="/case-studies">Case studies</a> | <a href="/about">About</a> | <a href="/contact">Contact</a></nav><article><h1>Steel Connection Forensics: Why Joints Fail</h1><img src="/post-img/post-342.jpg" alt="Steel Connection Forensics: Why Joints Fail" width="800"><p>Committee Briefing</p><p>Steel connections are the handshakes between structural members — the bolted joints, welded seams, and gusset plates that transfer forces from beam to column, brace to frame, and floor to wall. When these handshakes fail, the consequences can range from serviceability problems to catastrophic collapse, yet failures almost never result from a single mysterious cause: they trace to an interacting chain of design assumptions, detailing choices, fabrication realities, and triggering events. The 1994 Northridge earthquake was a watershed moment that shattered a long-held industry belief: that welded steel moment-frame connections would reliably bend and absorb energy before breaking. Instead, thousands of connections fractured suddenly and with little warning, prompting a generation of forensic research that fundamentally changed how engineers design, inspect, and investigate steel joints. Understanding why steel connections fail — and how to investigate them — is one of the most consequential skill sets in forensic structural engineering.</p><h2>The Anatomy of a Steel Connection: Types and How They Work</h2><p>Think of a structural steel frame as a giant three-dimensional puzzle of beams and columns — and the connections are the clips, locks, and joints that hold those puzzle pieces together and transfer forces between them. The four main families are: bolted connections (where high-strength bolts clamp plates together, like a very precisely engineered nut-and-bolt sandwich); welded connections (where steel is fused together using an electric arc, like a permanent metallic weld bead); moment connections (engineered to resist rotation at the joint, so the beam and column act as one rigid unit rather than a simple hinge); shear tabs and end plates (simpler plate-type connectors designed primarily to carry vertical load, the 'workhorses' of most floor framing); and gusset plates (the triangular or trapezoidal plates at brace and truss intersections that collect and redirect forces from multiple directions at once). The American Institute of Steel Construction (AISC) Steel Construction Manual, now in its 16th Edition (2023), provides the industry-standard connection design tables and detailing guidance that engineers use — and that forensic engineers use to reconstruct what a connection was supposed to do before it was built. The governing limit-state specification, AISC 360-22, organizes connection requirements primarily in Chapter J, defining how bolt shear, weld strength, plate bearing, block shear, and other failure mechanisms must each be checked against the applied demand.</p><table><thead><tr><th>Connection Type</th><th>Primary Failure Mode</th><th>Forensic Signature</th><th>Key Standard</th></tr></thead><tbody><tr><td>Bolted Bearing</td><td>Bolt shear fracture; hole bearing/tear-out; block shear rupture</td><td>45° shear lips on fractured bolt shanks; ovalized, elongated bolt holes in plate; L-shaped block rupture surface</td><td>AISC 360-22 Chapter J; RCSC Specification</td></tr><tr><td>Slip-Critical Bolted</td><td>Loss of pretension; faying surface contamination; slip under service load</td><td>Shiny, polished/fretted faying surfaces; no DTI washer compression; hole-to-bolt misalignment after slip event</td><td>RCSC Specifica tion; AISC 360-22 §J3</td></tr><tr><td>Welded (Fillet / Groove)</td><td>Weld metal fracture; lack-of-fusion driven rupture; fatigue cracking at weld toe or root</td><td>Beach marks (fatigue); chevron marks pointing to brittle origin; slag/oxide films on fusion surface; undercut notch at toe</td><td>AWS D1.1; AISC 360-22 §J2</td></tr><tr><td>Moment Connection (Welded Flange)</td><td>Brittle fracture at/near beam flange groove weld to column; HAZ cracking; low-cycle fatigue under seismic demand</td><td>Fracture initiating at weld access hole, backing bar, or weld defect; minimal preceding ductile distortion; column flange crack propagation</td><td>FEMA 355D; AISC DG4; AISC 360-22</td></tr><tr><td>Gusset Plate</td><td>Whitmore section yielding/rupture; block shear around bolt group; out-of-plane buckling; lamellar tearing</td><td>Gusset kinking or permanent out-of-plane bow after brace buckling; step-like lamellar tears parallel to plate surface; weld toe fatigue cracks at brace-to-gusset interface</td><td>AISC 360-22 Chapter J; AWS D1.1</td></tr></tbody></table><h2>The Northridge Earthquake: When Ductile Frames Fractured Unexpectedly</h2><p>Before the 1994 Northridge earthquake struck the Los Angeles region, engineers broadly believed that welded steel moment-frame buildings were among the most earthquake-resistant structures possible: the theory held that beam-column connections would slowly bend and absorb seismic energy — like a tree bending in a storm — before any serious damage occurred. What Northridge revealed, and what FEMA 355D (2000) exhaustively documented, is that thousands of these connections instead fractured suddenly and brittlely, with the crack often initiating at the groove weld between the beam flange and the column flange — sometimes without a single visible sign of prior bending or yielding on the outside of the building. The difference between ductile behavior and brittle fracture is profound: ductile failure is like slowly bending a paper clip back and forth until it tears — you see it coming, energy is absorbed, and there is warning; brittle fracture is like snapping a frozen candy bar — it happens instantly, absorbs almost no energy, and gives no warning whatsoever. The causal chain at Northridge was a convergence of factors: cyclic inelastic demand concentrating stress at the weld, notch-like discontinuities from backing bars and weld access hole geometry, high restraint locking residual stresses into the joint, and insufficient notch toughness in the heat-affected zone — a forensic lesson that fundamentally rewrote connection design and inspection practice for seismic regions.</p><h2>Forensic Investigation Tools: How Engineers Find Hidden Cracks</h2><p>Forensic engineers investigating steel connections have four primary non-destructive testing (NDT) tools in their kit, each analogous to a different kind of 'medical scan' for steel. Magnetic Particle Testing (MT), governed by ASTM E709, works like scattering iron filings over a magnet — fine magnetic particles are dusted over a magnetized steel surface, and they cluster visibly at cracks or near-surface defects, revealing surface and shallow subsurface discontinuities that would be invisible to the naked eye. Dye Penetrant Testing (PT) per ASTM E1417 is the engineering equivalent of a stain test: a colored liquid is applied to the surface, drawn into any open crack by capillary action, and then revealed by a developer — it catches only surface-breaking defects but works on any material including non-magnetic stainless or aluminum. For the deep interior of welds — where lack-of-fusion defects lurk invisibly between weld passes — Ultrasonic Testing (UT) and Phased Array Ultrasonic Testing (PAUT) per ASTM E2700 send sound waves through the steel and listen for echoes bouncing back from internal discontinuities, much like a medical ultrasound; and when material strength or heat damage is suspected, hardness testing per ASTM E10 (Brinell) and ASTM E18 (Rockwell) can map zones of unusual hardness that betray unintended heat treatment, hydrogen embrittlement risk, or misidentified steel grade.</p><table><thead><tr><th>NDT Method</th><th>What It Detects</th><th>Governing Standard</th><th>Best Used For</th></tr></thead><tbody><tr><td>Magnetic Particle Testing (MT)</td><td>Surface and near-surface cracks and discontinuities in ferromagnetic steel</td><td>ASTM E709</td><td>Weld toe fatigue cracks, lamellar tear surface traces, HAZ cracking after seismic events; rapid field screening of large areas</td></tr><tr><td>Dye Penetrant Testing (PT)</td><td>Surface-breaking open cracks and porosity in any metallic material</td><td>ASTM E1417</td><td>Confirming crack extent on fracture surfaces; use on non-ferromagnetic materials where MT is ineffective; detailed crack mapping at weld roots and toes</td></tr><tr><td>Phased Array Ultrasonic Testing (PAUT)</td><td>Internal volumetric and planar defects: lack of fusion, incomplete penetration, slag inclusions, embedded cracks</td><td>ASTM E2700</td><td>CJP/PJP groove welds in moment connections; detecting pre-existing lack-of-fusion defects in Northridge-type beam flange welds; sizing internal cracks for fracture mechanics analysis</td></tr><tr><td>Hardness Testing (Rockwell / Brinell )</td><td>Relative material hardness indicating strength, heat treatment anomalies, and hydrogen embrittlement susceptibility zones</td><td>ASTM E18 (Rockwel l); ASTM E10 (Brinell )</td><td>Mapping HAZ hardness gradients; detecting mis-specified steel grade; identifying fire-or blast-altered zones; screening for hydrogen-assisted cracking risk in high-strength bolts and welds</td></tr></tbody></table><h2>The Repair vs. Replace Decision: A Forensic Disposition Framework</h2><p>Once a forensic engineer has documented the failure mode, tested the materials, and reconstructed the causal chain, the most consequential professional decision is often the simplest to state but hardest to execute: repair it, or replace it? The guiding principle is that repair is defensible when the failure is local, the root cause is correctable, and the fix can be executed and inspected with confidence — for example, replacing a set of ASTM A325 bolts that were never properly pretensioned, or adding a reinforcing weld run on a fillet weld that was undersized. Replacement becomes necessary when the failure involved brittle fracture through primary structural elements — particularly moment connection beam flange welds with heat-affected zone involvement as seen at Northridge — because once a joint has fractured brittlely, the forensic engineer cannot confidently bound the remaining defect population or residual toughness without essentially rebuilding the connection. Weld defect type matters enormously in this calculus: porosity (gas bubbles) is generally less severe than a planar lack-of-fusion defect, which behaves like a pre-existing sharp crack and, if located in a high-stress, high-restraint zone, can propagate catastrophically under loads the original design never anticipated as problematic.</p><table><thead><tr><th>Decision Criterion</th><th>Repair Favored</th><th>Replacement Favored</th></tr></thead><tbody><tr><td>Failure Mode</td><td>Ductile yielding; bolt bearing/slip; isolated undersized fillet weld; missing pretension on A325/A490 bolts</td><td>Brittle fracture through primary weld or base metal; HAZ cracking; planar lack-of-fusion defect-driven rupture in moment connection</td></tr><tr><td>Crack Extent and Geometry</td><td>Short, stable, accessible surface crack with well-defined boundaries confirmed by PT/MT</td><td>Through-thickness fracture; branching cracks; propagation into column flange; geometry preventing full NDT confirmation of extent</td></tr><tr><td>Inspect ability After Repair</td><td>High — UT/PT/MT access is available to verify the repair; qualified WPS/WPQ and defined NDT hold points can be established</td><td>Low — connection geometry blocks NDT access; backing bars or stiffeners prevent reliable PAUT scanning of critical weld root area</td></tr><tr><td>Repeatability Across Structure</td><td>Isolated workmanship anomaly; no evidence of systemic replication at other connections in the building</td><td>Same vulnerable detail replicated throughout the building stock (e.g., pre-Northridge WUF-B details); systemic risk requiring programmatic remediation</td></tr><tr><td>Confidence in Root Cause</td><td>Root cause clearly identified, correctable, and verified — e.g., contaminated faying surface now cleaned and re-bolted per RCSC requirements</td><td>Root cause partially understood or involves material toughness unknowns; blast or fire may have altered metallurgy beyond easy field verification</td></tr></tbody></table><p>Key Takeaway</p><p>Steel connections are the structural handshakes of every building and bridge, and like any handshake, their strength depends entirely on the quality of the grip — the bolt pretension, the weld fusion, the plate thickness, and the toughness of the material when things get cold, fast, or cyclic. The Northridge earthquake proved that a connection can look right on a drawing, pass visual inspection, and still fracture without warning if toughness is insufficient, discontinuities exist near peak-stress zones, or restraint conditions were never properly evaluated. A defensible forensic investigation of any steel connection failure must layer visual inspection, non-destructive testing (MT, PT, UT per ASTM E709, E1417, and E2700), mechanical property verification, and rigorous back-calculation against the governing codes — AISC 360-22 Chapter J, AWS D1.1, and the RCSC Specification — to reconstruct not just what broke, but why the design and construction chain allowed it to break. That causal chain, from original design assumption to fracture surface, is the true deliverable of forensic connection engineering.</p><h2>References &amp; Standards Cited</h2><table><thead><tr><th>Standard / Document</th><th>Issuing Body</th><th>Relevance</th></tr></thead><tbody><tr><td>AISC 360-22 Specification for Structural Steel Buildings</td><td>American Institute of Steel Construction</td><td>Governing LRFD/ASD limit-state framework for connections (Chapter J), fatigue design (Appendix 3), and weld qualification references</td></tr><tr><td>AISC Steel Construction Manual, 16th Edition (2023)</td><td>American Institute of Steel Construction</td><td>Reference for standard connection design tables, detailing assumptions, bolt/weld strength back-calculation, and hole geometry</td></tr><tr><td>FEMA 355D (2000) — State of the Art Report on Connection Performance</td><td>Federal Emergency Management Agency / SAC Joint Venture</td><td>Primary post-Northridge forensic synthesis of brittle fracture behavior in welded moment connections; defines pre-1994 vulnerable details and causal mechanisms</td></tr><tr><td>AISC Design Guide 4 — Extended End-Plate Moment Connections</td><td>American Institute of Steel Construction</td><td>Complete design procedures for extended end-plate moment connections including seismic applications; used forensically to back-calculate prying and bolt tension demand</td></tr><tr><td>AWS D1.1 Structural Welding Code — Steel</td><td>American Welding Society</td><td>Governing document for WPS/PQR qualification, workmanship criteria, weld acceptance/rejection, CVN toughness supplementary requirements, and inspection protocols</td></tr><tr><td>ASTM E709 — Standard Guide for Magnetic Particle Testing</td><td>ASTM International</td><td>Methodology for surface and near-surface discontinuity detection in ferromagnetic steel; acceptance criteria referenced to governing fabrication/inspection code</td></tr><tr><td>ASTM E1417 — Standard Practice for Liquid Penetrant Examination</td><td>ASTM International</td><td>Process controls for dye penetrant examination of surface-breaking discontinuities in any material; used on non-ferromagnetic welds and base metals</td></tr><tr><td>ASTM E2700 — Standard Practice for Contact Ultrasonic Testing of Welds Using Phased Array</td><td>ASTM International</td><td>Phased array ultrasonic testing of welds for detection, sizing, and imaging of internal discontinuities including lack of fusion and incomplete penetration</td></tr><tr><td>ASTM E18 — Standard Test Methods for Rockwell Hardness</td><td>ASTM International</td><td>Canonical reference for Rockwell hardness testing; used in forensic hardness mapping to detect unintended hard zones, HAZ changes, and material mis-specification</td></tr><tr><td>ASTM E10 — Standard Test Method for Brinell Hardness of Metallic Materials</td><td>ASTM International</td><td>Brinell hardness measurement reference; complementary to E18 for assessing weld metal and base metal mechanical property verification in forensic investigations</td></tr><tr><td>ASTM A325 / A490 — High-Strength Structural Bolts</td><td>ASTM International</td><td>Material specifications for high-strength structural bolts; define mechanical properties (minimum tensile/proof loads) used to back-calculate intended bolt capacity in forensic investigations</td></tr><tr><td>RCSC Specification for Structural Joints Using High-Strength Bolts</td><td>Research Council on Structural Connections</td><td>Defines snug-tightened, pretensioned, and slip-critical joint conditions; installation method requirements; faying surface classes; pre-installation verification — critical forensic reference for bolt failure investigations</td></tr><tr><td>ASCE/SEI 7-22 — Minimum Design Loads and Associated Criteria</td><td>American Society of Civil Engineers</td><td>Governing load combinations (gravity, seismic, wind, blast) used to reconstruct design demand on connections; defines load path assumptions against which as-built connection capacity is compared</td></tr></tbody></table><p>Forensic Structural Engineering Series</p><p>Technically authenticated posts on RC &amp; steel building assessment | Fire • Blast • Aging • Seismic</p>[[IMGFILE:post-342.jpg|img-342.jpg]]</article><p><a href="/post/341">Previous article</a> | <a href="/library">All articles</a> | <a href="/post/343">Next article</a></p></div><script>const configuration={"documents":["assets/2D7EQHMN.jpg","assets/2L3TNOC4.woff2","assets/3XFOYUCL.jpg","assets/6HBTCF3E.woff2","assets/6SLPSXEH.jpg","assets/7UAGB34N.woff2","assets/AE2YLK5C.jpg","assets/BJGBVURS.jpg","assets/D2R2RAH2.jpg","assets/DCUCO6EG.woff2","assets/DYXVC6JC.jpg","assets/E34RMFMI.woff2","assets/E6V57EIK.jpg","assets/EDUFJISK.woff2","assets/ESVYJHOG.woff2","assets/F5VMG4UY.jpg","assets/FO2IQCTN.jpg","assets/FVBAF4IY.jpg","assets/GWBPHQBQ.woff2","assets/KZYIEKM3.woff2","assets/M3U42OKC.jpg","assets/MLIVVTW4.jpg","assets/NUCQDOMQ.jpg","assets/PCRBJMNY.jpg","assets/PQNVRRKH.otf","assets/RK4X2PXO.woff2","assets/UMQYETUO.jpg","assets/WBLUZRA3.jpg","assets/WM77GZQE.ttf","assets/X3CST44S.jpg","assets/XLZJ5VFT.jpg","assets/YIV3ICR5.jpg","assets/ZITNQAWX.woff2"],"hasStyles":true,"host":location.origin,"lease":"eyJmIjoiZmlsZS0wMU04ODRNOEhCRjZWTUJFQlBLUzhDV0NFRyIsInIiOiJmaWxlcmV2aXNpb24tMDFNOFdDRVo0UVIyOThKR0gyV004VFhBNjAiLCJvIjoidXNlci0wMU04NDlSTUpLR1BKRVRWQTNKRjQzRDZKUSIsInUiOiJ1c2VyLTAxTTg0OVJNSktHUEpFVFZBM0pGNDNENkpRIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNODQ5Uk1KS0dQSkVUVkEzSkY0M0Q2SlEvaG9zdGVkLWZpbGUvZmlsZS0wMU04ODRNOEhCRjZWTUJFQlBLUzhDV0NFRy8wYmQ1NjE2NTM3ZGEyYTNjMzYxYjg3MjVkYTE5NmQyNWRhZTkyMWRjOGFmMTYzYjRjMzI2OWQ5Y2ZiYzI0NGY3IiwiaSI6MTc5NjI0ODk1NSwiZSI6MTc5NjI0OTAxNX0.xMehpLDWOzuGgrXzG6CI86pUofthyF9K5W0bfX5tFoI","origin":"https://files.instinct.com","styleAssets":["assets/2L3TNOC4.woff2","assets/GWBPHQBQ.woff2","assets/6HBTCF3E.woff2","assets/7UAGB34N.woff2","assets/ZITNQAWX.woff2","assets/RK4X2PXO.woff2","assets/E34RMFMI.woff2","assets/DCUCO6EG.woff2","assets/WM77GZQE.ttf","assets/EDUFJISK.woff2","assets/ESVYJHOG.woff2","assets/PQNVRRKH.otf","assets/KZYIEKM3.woff2"]};
+(() => {
+ let lease = configuration.lease;
+ const started = performance.now();
+ let leaseReceived = started;
+ let renewed = [];
+ const media = new WeakMap();
+ const nativeHost = window.parent === window && typeof window.ReactNativeWebView?.postMessage === 'function';
+ const postNative = nativeHost ? window.ReactNativeWebView.postMessage.bind(window.ReactNativeWebView) : null;
+ const imageStyle = document.createElement('style');
+ imageStyle.textContent = 'img[data-instinct-loading]{background:linear-gradient(90deg,var(--ds-hairline,#eae9ea) 25%,var(--ds-page,#fbfafa) 50%,var(--ds-hairline,#eae9ea) 75%);background-size:200% 100%;animation:instinct-image-loading 1.6s ease-in-out infinite;color:transparent}@keyframes instinct-image-loading{to{background-position:-200% 0}}@media(prefers-reduced-motion:reduce){img[data-instinct-loading]{animation:none}}';
+ document.head.append(imageStyle);
+ // The shared app-shell stylesheet pins html, body and #root to a fixed viewport-height scroller; in the web iframe a File must grow with its content so the shell sizes the frame to it. When hosted top-level in the native WebView, the WebView itself is the scroller and native <dialog:modal> anchors directly to its viewport.
+ if (!nativeHost) {
+   const frameStyle = document.createElement('style');
+   frameStyle.textContent = 'html,body,#root{position:static!important;height:auto!important;overflow:visible!important;overflow-x:clip!important;overscroll-behavior:auto!important}';
+   document.head.append(frameStyle);
+   const modalStyle = document.createElement('style');
+   modalStyle.textContent = 'html[data-instinct-modal-viewport] dialog:modal{position:fixed!important;top:var(--instinct-modal-top)!important;bottom:var(--instinct-modal-bottom)!important;max-height:var(--instinct-modal-height)!important;margin-top:auto!important;margin-bottom:auto!important}html[data-instinct-modal-ack][data-instinct-modal-pending] dialog:modal,html[data-instinct-modal-ack][data-instinct-modal-pending] dialog:modal::backdrop{opacity:0!important;pointer-events:none!important}';
+   document.head.append(modalStyle);
+ }
+ const channel = crypto.randomUUID();
+ const send = (type, value, details) => {
+   const payload = {...details, source:'instinct-file', channel, type, value};
+   if (postNative) postNative(JSON.stringify(payload));
+   else parent.postMessage(payload, configuration.origin);
+ };
+ const requests = new Map();
+ const request = (method, params) => new Promise(resolve => {
+   if (requests.size >= 32) { resolve({status:'unavailable'}); return; }
+   const id = crypto.randomUUID();
+   const timer = setTimeout(() => { requests.delete(id); resolve({status:'unknown'}); }, 20000);
+   requests.set(id, result => { clearTimeout(timer); requests.delete(id); resolve(result); });
+   send('request', {id, method, params});
+ });
+ const assetURL = value => {
+   const url = new URL(value, configuration.host + '/');
+   if (url.origin === configuration.host) url.searchParams.set('lease', lease);
+   return url.href;
+ };
+ // A link to one of the File's own files (an imported PDF, a copied public/ file) rather than a route; the gateway lists them, since a route can have a dot too, such as /day/11.05.
+ const documents = new Set(configuration.documents);
+ const fileLink = anchor => {
+   try {
+     const url = new URL(anchor.getAttribute('href') || '', configuration.host + '/');
+     return url.origin === configuration.host && documents.has(decodeURIComponent(url.pathname.slice(1))) ? url : null;
+   } catch { return null; }
+ };
+ const fetchOriginal = window.fetch.bind(window);
+ // detail is a runtime error's message, base64url-encoded into the path: the content edge and the API drop query strings before the gateway.
+ const metric = (event, detail) => {
+   let path = '/_instinct/' + event + '/' + Math.min(300000, Math.round(performance.now() - started));
+   if (detail) path += '/' + btoa(String.fromCharCode(...new TextEncoder().encode(detail.slice(0, 200)))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+   void fetchOriginal(assetURL(path), {credentials:'omit'}).catch(() => {});
+ };
+ const waitForLease = () => new Promise(resolve => {
+   const timer = setTimeout(() => { renewed = renewed.filter(callback => callback !== done); resolve(); }, 10000);
+   const done = () => { clearTimeout(timer); resolve(); };
+   renewed.push(done); send('renew', null);
+ });
+ window.fetch = async (input, init) => {
+   const value = typeof input === 'string' ? input : input instanceof URL ? input.href : input.url;
+   const url = new URL(value, configuration.host + '/');
+   if (url.origin !== configuration.host) return fetchOriginal(input, init);
+   const request = new Request(assetURL(url.href), input instanceof Request ? input : init);
+   const options = {...init, credentials:'omit'};
+   const response = await fetchOriginal(new Request(request.clone(), options));
+   if (response.status !== 401) return response;
+   await waitForLease();
+   return fetchOriginal(new Request(assetURL(url.href), new Request(request, options)));
+ };
+ const styleAssets = new Map();
+ const styleAsset = href => {
+   if (!styleAssets.has(href)) {
+     styleAssets.set(href, window.fetch(href).then(response => {
+       if (!response.ok) throw new Error('Style asset unavailable');
+       return response.blob();
+     }).then(blob => URL.createObjectURL(blob)));
+   }
+   return styleAssets.get(href);
+ };
+ const inlineStyles = new WeakMap();
+ const materializeStyle = async css => {
+   const replacements = new Map();
+   await Promise.all([...css.matchAll(/url\(["']?([^)'"\s]+)["']?\)/g)].map(async ([, value]) => {
+     const url = new URL(value, configuration.host + '/');
+     if (value.startsWith('#') || url.origin !== configuration.host) return;
+     const fragment = url.hash; url.hash = ''; url.searchParams.delete('lease');
+     replacements.set(value, await styleAsset(url.href) + fragment);
+   }));
+   return css.replace(/url\(["']?([^)'"\s]+)["']?\)/g, (match, value) => replacements.has(value) ? 'url("' + replacements.get(value) + '")' : match);
+ };
+ // Reused images (for example a product photo in a newly opened dialog) have no intrinsic size until they decode again.
+ const imageSizes = new Map(), imageRatioHints = new WeakMap();
+ const reserveImageSpace = element => {
+   const source = element.getAttribute('src');
+   const hint = imageRatioHints.get(element);
+   if (hint && hint.source === source && element.style.aspectRatio === hint.ratio && !element.complete && !element.srcset && element.parentElement?.tagName !== 'PICTURE' && element.closest('dialog')) return;
+   if (hint && element.style.aspectRatio === hint.ratio) element.style.setProperty('aspect-ratio', hint.previous, hint.priority);
+   imageRatioHints.delete(element);
+   if (!source || element.srcset || element.parentElement?.tagName === 'PICTURE') return;
+   const url = new URL(source, configuration.host + '/');
+   if (url.origin !== configuration.host) return;
+   url.searchParams.delete('lease');
+   if (element.complete && element.naturalWidth > 0) {
+     imageSizes.set(url.href, element.naturalWidth + ' / ' + element.naturalHeight);
+     return;
+   }
+   const size = imageSizes.get(url.href);
+   if (!size || !element.closest('dialog') || element.hasAttribute('width') || element.hasAttribute('height') || getComputedStyle(element).aspectRatio !== 'auto') return;
+   const ratio = 'auto ' + size;
+   const previous = element.style.aspectRatio, priority = element.style.getPropertyPriority('aspect-ratio');
+   element.style.setProperty('aspect-ratio', ratio, priority);
+   imageRatioHints.set(element, {source, ratio: element.style.aspectRatio, previous, priority});
+ };
+ const rewrite = element => {
+   if (!element.isConnected || element instanceof HTMLScriptElement) return; if (element instanceof HTMLLinkElement && /^(canonical|alternate)$/.test(element.rel)) return;
+   // The shell sizes this frame to its content, so native lazy loading waits for the parent page to scroll each image into view and it pops in late.
+   if (element instanceof HTMLImageElement) { if (element.loading === 'lazy') element.loading = 'eager'; reserveImageSpace(element); element.toggleAttribute('data-instinct-loading', !element.complete); }
+   if (element instanceof HTMLAnchorElement) {
+     try {
+       const url = new URL(element.getAttribute('href') || '', configuration.host + '/');
+       if ((url.origin !== configuration.host && ['https:', 'http:', 'mailto:', 'tel:'].includes(url.protocol)) || fileLink(element)) {
+         element.target = '_blank';
+         element.rel = 'noopener noreferrer';
+       }
+     } catch {}
+   }
+   for (const attribute of ['src', 'href', 'poster']) {
+     if (element instanceof HTMLAnchorElement && attribute === 'href') continue;
+     const value = element.getAttribute(attribute);
+     const current = media.get(element);
+     if (attribute === 'src' && current && value !== current.url && value !== current.source) {
+       if (current.url) URL.revokeObjectURL(current.url); media.delete(element);
+     }
+     if (!value || value.startsWith('#')) continue;
+     const url = new URL(value, configuration.host + '/');
+     if (url.origin !== configuration.host || element instanceof HTMLAnchorElement) continue;
+     if (attribute === 'src' && (element instanceof HTMLMediaElement || element instanceof HTMLSourceElement && element.parentElement instanceof HTMLMediaElement)) {
+       if (current?.source === value) {
+         if (current.url) element.setAttribute('src', current.url);
+         continue;
+       }
+       const pending = {source:value}; media.set(element, pending);
+       void window.fetch(value).then(response => { if (!response.ok) throw new Error('Media unavailable'); return response.blob(); }).then(blob => {
+         if (media.get(element) !== pending || !element.isConnected) return;
+         pending.url = URL.createObjectURL(blob); element.setAttribute('src', pending.url);
+         if (element instanceof HTMLSourceElement) element.parentElement.load();
+       }).catch(() => send('load-failed', null));
+       continue;
+     }
+     const next = assetURL(value);
+     if (value !== next) element.setAttribute(attribute, next);
+   }
+   const srcset = element.getAttribute('srcset');
+   if (srcset && !srcset.includes('data:')) {
+     const next = srcset.split(',').map(candidate => { const [url, ...descriptor] = candidate.trim().split(/\s+/); return [assetURL(url), ...descriptor].join(' '); }).join(', ');
+     if (srcset !== next) element.setAttribute('srcset', next);
+   }
+   const style = element.getAttribute('style');
+   if (style && inlineStyles.get(element)?.style !== style) {
+     const pending = {style}; inlineStyles.set(element, pending);
+     void materializeStyle(style).then(next => {
+       if (inlineStyles.get(element) !== pending || element.getAttribute('style') !== style || !element.isConnected) return;
+       pending.style = next;
+       if (style !== next) element.setAttribute('style', next);
+     }).catch(() => send('load-failed', null));
+   }
+ };
+ // A file link carries the lease only while it is followed: leases expire within a minute, so one written at render time would fail later, and a copied address would hand it on.
+ for (const type of ['click', 'auxclick']) document.addEventListener(type, event => {
+   if (!(event.target instanceof Element)) return;
+   const anchor = event.target.closest('a[href]');
+   if (!anchor) return;
+   rewrite(anchor);
+   const url = fileLink(anchor);
+   if (!url || event.button > 1) return;
+   // The sandbox blocks downloads, so the shell starts them, under the link's download name since an imported file is served under a hashed one.
+   if (/\.(?:csv|zip)$/i.test(url.pathname)) {
+     event.preventDefault();
+     send('download', url.pathname, {name: anchor.getAttribute('download') || null});
+     return;
+   }
+   // The shell renews every forty seconds, so an older lease means renewal stalled, for example while the tab was hidden.
+   // The shell opens the tab and loads it once it holds a fresh lease: under its same-origin opener policy a tab this frame opened would come back without a handle to load it.
+   if (performance.now() - leaseReceived > 45000) {
+     event.preventDefault();
+     send('open', url.pathname + url.hash);
+     return;
+   }
+   // An SVG link has no rewritten target, so it would load the file into this frame.
+   if (!(anchor instanceof HTMLAnchorElement)) {
+     event.preventDefault();
+     window.open(assetURL(url.href), '_blank', 'noopener,noreferrer');
+     return;
+   }
+   const original = anchor.getAttribute('href'), leased = assetURL(url.href);
+   anchor.setAttribute('href', leased);
+   setTimeout(() => { if (anchor.getAttribute('href') === leased) anchor.setAttribute('href', original); });
+ }, true);
+ const releaseMedia = node => {
+   if (!(node instanceof Element) || node.isConnected) return;
+   for (const element of [node, ...node.querySelectorAll('audio,video,source')]) {
+     const current = media.get(element);
+     if (current?.url) {
+       if (element.getAttribute('src') === current.url) element.setAttribute('src', current.source);
+       URL.revokeObjectURL(current.url);
+     }
+     media.delete(element);
+   }
+ };
+ const observer = new MutationObserver(changes => {
+   for (const change of changes) {
+     if (change.type === 'attributes') rewrite(change.target);
+     for (const node of change.addedNodes) if (node instanceof Element) { rewrite(node); node.querySelectorAll('[src],[href],[poster],[srcset],[style]').forEach(rewrite); }
+     change.removedNodes.forEach(releaseMedia);
+   }
+ });
+ observer.observe(document.documentElement, {subtree:true,childList:true,attributes:true,attributeFilter:['src','href','poster','srcset','style']});
+ const imageRetries = new WeakMap();
+ document.addEventListener('load', event => { if (event.target instanceof HTMLImageElement) { reserveImageSpace(event.target); imageRetries.delete(event.target); event.target.removeAttribute('data-instinct-loading'); } }, true);
+ document.addEventListener('error', event => {
+   if (!(event.target instanceof HTMLImageElement)) return;
+   const element = event.target;
+   element.removeAttribute('data-instinct-loading');
+   const failed = new URL(element.currentSrc || element.src, configuration.host + '/');
+   if (failed.origin !== configuration.host) return;
+   const source = new URL(failed); source.searchParams.delete('lease');
+   if (imageRetries.get(element) === source.href) return;
+   imageRetries.set(element, source.href);
+   void (failed.searchParams.get('lease') === lease ? waitForLease() : Promise.resolve()).then(() => {
+     if (!element.isConnected || (element.currentSrc || element.src) !== failed.href || failed.searchParams.get('lease') === lease) return;
+     if (element.parentElement instanceof HTMLPictureElement) element.parentElement.querySelectorAll('source').forEach(rewrite);
+     rewrite(element);
+   });
+ }, true);
+ window.addEventListener('message', event => {
+   const message = event.data;
+   if (!nativeHost && (event.source !== parent || event.origin !== configuration.origin)) return;
+   if (!message || message.source !== 'instinct-shell' || message.channel !== channel) return;
+   if (message.type === 'modal-viewport' && message.value && ['top','bottom','height'].every(key => typeof message.value[key] === 'number' && Number.isFinite(message.value[key]))) {
+     modalViewport = null;
+     for (const key of ['top','bottom','height']) document.documentElement.style.setProperty('--instinct-modal-' + key, message.value[key] + 'px');
+     document.documentElement.setAttribute('data-instinct-modal-viewport', '');
+     if (typeof message.value.open === 'boolean') document.documentElement.setAttribute('data-instinct-modal-ack', '');
+     if (!modalOpen || message.value.open !== false) document.documentElement.removeAttribute('data-instinct-modal-pending');
+   }
+   if (message.type === 'response' && message.value && typeof message.value.id === 'string') {
+     requests.get(message.value.id)?.(message.value.result);
+   }
+   if (message.type === 'lease' && typeof message.value === 'string' && message.value.length <= 2048) {
+     lease = message.value; leaseReceived = performance.now();
+     const callbacks = renewed; renewed = []; callbacks.forEach(callback => callback());
+   }
+   if (message.type === 'route' && typeof message.value === 'string' && message.value.length <= 2048 && message.value.startsWith('/') && !message.value.startsWith('//')) {
+     window.dispatchEvent(new CustomEvent('instinct-route', {detail:message.value}));
+   }
+   if (message.type === 'live' && message.value && typeof message.value === 'object' && typeof message.value.kind === 'string') {
+     for (const listener of [...liveListeners]) listener(message.value);
+   }
+ });
+ // Live Files: the shell holds the stream and forwards each op and focus, and resync when the File must read its live data again; this frame never sees the stream or its ticket. The kit's live store subscribes. For a focus the kit finds the element and reveal reports where it is, so the shell can scroll its page, which is the one scroller.
+ const liveListeners = new Set();
+ // A File that reads its live data gives its first read here while it renders, and ready waits for it, so the first paint already has the data.
+ const liveHolds = [];
+ const live = Object.freeze({
+   subscribe: listener => { liveListeners.add(listener); return () => { liveListeners.delete(listener); }; },
+   hold: read => { if (read && typeof read.then === 'function' && liveHolds.length < 8) liveHolds.push(Promise.resolve(read).catch(() => {})); },
+   reveal: (request, element) => {
+     if (typeof request !== 'number' || !(element instanceof Element)) return;
+     if (nativeHost) {
+       if (typeof element.scrollIntoView === 'function') element.scrollIntoView({behavior:'smooth', block:'center'});
+       return;
+     }
+     const bounds = element.getBoundingClientRect();
+     send('live-reveal', {request, top: Math.max(0, bounds.top + window.scrollY), bottom: Math.max(0, bounds.bottom + window.scrollY)});
+   },
+ });
+ let errorCount = 0;
+ const rejectionMessage = reason => { try { return 'Unhandled rejection: ' + (reason instanceof Error ? reason.message : String(reason)); } catch { return 'Unhandled rejection'; } };
+ window.addEventListener('error', event => { if (++errorCount <= 20) { const message = String(event.message).slice(0,1024); send('diagnostic', message); metric('error', message); } });
+ window.addEventListener('unhandledrejection', event => { if (++errorCount <= 20) { send('diagnostic','Unhandled application promise rejection'); metric('error', rejectionMessage(event.reason)); } });
+ window.instinctFile = Object.freeze({initialRoute: decodeURIComponent((location.hash.slice(1).startsWith('/') && location.hash.slice(1)) || location.pathname || '/'), route: path => {if (typeof path === 'string' && path.startsWith('/') && !path.startsWith('//') && path.length <= 2048) { if (window.parent === window) { if (location.pathname + location.search !== path) history.pushState(null, '', path); } else send('route',path);}}, asset: assetURL, request, live}); if (window.parent === window) window.addEventListener('popstate', () => { window.dispatchEvent(new CustomEvent('instinct-route', {detail: location.pathname + location.search || '/'})); });
+ const loadStyles = async () => {
+   if (!configuration.hasStyles) return;
+   const requested = window.fetch('main.css');
+   // The gateway names the files main.css loads, so they are on their way before the stylesheet has arrived. They are asked for after the script and the stylesheet, which a browser that sends six requests at a time would otherwise hold behind them. The stylesheet waits on these same fetches, and a failed one fails it as before; the catch only keeps that failure from being reported twice.
+   for (const name of configuration.styleAssets || []) styleAsset(new URL(name, configuration.host + '/').href).catch(() => {});
+   const response = await requested;
+   if (!response.ok) throw new Error('Styles unavailable');
+   const css = await materializeStyle(await response.text());
+   const stylesheet = document.createElement('style');
+   stylesheet.textContent = css + '\nbody:has(> #root > .artifact-card){background:transparent}body:has(> #root > .artifact-card)>#root{padding:0}#root>.artifact-card{border-radius:0;box-shadow:none;background:transparent}'; document.head.append(stylesheet);
+ };
+ const waitForContent = async () => {
+   const root = document.getElementById('root');
+   if (!root.hasChildNodes()) await new Promise((resolve, reject) => {
+     const mounted = new MutationObserver(() => {
+       if (root.hasChildNodes()) { clearTimeout(deadline); mounted.disconnect(); resolve(); }
+     });
+     const deadline = setTimeout(() => {
+       mounted.disconnect(); reject(new Error('File did not render within 30 seconds'));
+     }, 30000);
+     mounted.observe(root, {childList:true});
+   });
+   // The wait is short: a slow or lost read must not keep the rest of the File hidden, and its data still arrives when the read returns. The extra turn lets the File render what the read brought.
+   if (liveHolds.length) {
+     await Promise.race([Promise.all(liveHolds), new Promise(resolve => setTimeout(resolve, 1500))]);
+     await new Promise(resolve => setTimeout(resolve));
+   }
+   // Layout starts font loading even while the parent keeps this frame offscreen.
+   root.getBoundingClientRect();
+   const images = [...root.querySelectorAll('img')].filter(image => {
+     const bounds = image.getBoundingClientRect();
+     return bounds.width > 0 && bounds.height > 0 && bounds.bottom > 0 && bounds.top < innerHeight && bounds.right > 0 && bounds.left < innerWidth;
+   });
+   const assets = Promise.all([...styleAssets.values(), document.fonts.ready, ...images.map(image => {
+     image.loading = 'eager';
+     // A missing image must not hide the rest of the file indefinitely.
+     return image.decode().catch(() => {});
+   })]);
+   // Slow media must not keep already-rendered content hidden.
+   await Promise.race([assets, new Promise(resolve => setTimeout(resolve, 500))]);
+ };
+ // A native dialog needs the visible viewport, not the full document height of the expanded frame.
+ let modalOpen = false, modalViewport = null;
+ const reportModal = () => {
+   const open = document.querySelector('dialog:modal') !== null;
+   if (open === modalOpen) return;
+   modalOpen = open;
+   document.documentElement.toggleAttribute('data-instinct-modal-pending', open);
+   if (open && modalViewport === null) modalViewport = window.innerHeight;
+   send('modal', open);
+   if (!open) reportHeight();
+ };
+ if (!nativeHost) new MutationObserver(reportModal).observe(document.documentElement, {subtree:true,childList:true,attributes:true,attributeFilter:['open']});
+ // The trusted shell sizes this frame to its content so one page scroll carries the hero, the card and the file together.
+ let reportedHeight = 0, lastViewport = window.innerHeight, lastHeight = 0, mutated = false, lastSettled = 0, coincidences = 0;
+ // Images, media and fonts that finished, so growth they cause can be told from growth that only follows the viewport.
+ const settledResources = () => {
+   let count = 0;
+   for (const image of document.images) if (image.complete) count++;
+   for (const media of document.querySelectorAll('video, audio')) if (media.readyState > 0) count++;
+   document.fonts.forEach((font) => { if (font.status === 'loaded') count++; });
+   return count;
+ };
+ const reportHeight = () => {
+   // Closing posts across frames; wait for the shell to restore our viewport before measuring viewport-sized content.
+   if (modalOpen || (modalViewport !== null && window.innerHeight !== modalViewport)) return;
+   const restoring = modalViewport !== null;
+   modalViewport = null;
+   const height = Math.ceil(document.getElementById('root').getBoundingClientRect().bottom + window.scrollY);
+   const viewportDelta = window.innerHeight - lastViewport, heightDelta = height - lastHeight;
+   const settled = settledResources(), contentChanged = !restoring && (mutated || settled !== lastSettled);
+   lastViewport = window.innerHeight; lastHeight = height; mutated = false; lastSettled = settled;
+   // Content sized in viewport units grows with the frame the shell just resized; reporting that would resize it again without end.
+   // Growth that lands with a change of the File's own, such as a DOM change or a finished image, font or video, is reported, up to
+   // three resizes in a row so content that changes on every frame cannot keep growing the frame.
+   const tracksViewport = viewportDelta > 0 && heightDelta > 0 && heightDelta <= viewportDelta;
+   if (viewportDelta !== 0 && !tracksViewport) coincidences = 0;
+   if (tracksViewport && (!contentChanged || ++coincidences > 3)) { reportedHeight = height; return; }
+   if (height === reportedHeight) return;
+   reportedHeight = height;
+   send('height', height);
+ };
+ const watchHeight = () => {
+   new MutationObserver(() => { mutated = true; }).observe(document.getElementById('root'), {subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['class','style','hidden']});
+   new ResizeObserver(reportHeight).observe(document.getElementById('root'));
+   window.addEventListener('resize', reportHeight);
+   reportHeight();
+ };
+ let scriptAttempts = 0;
+ const loadScript = () => {
+   const script = document.createElement('script');
+   script.src = assetURL('main.js'); script.crossOrigin = 'anonymous';
+   script.onload = () => { void waitForContent().then(() => { if (document.documentElement.hasAttribute('data-instinct-full-screen')) send('full-screen', null); send('ready', null); metric('ready'); if (!nativeHost) watchHeight(); }).catch(() => send('load-failed', null)); };
+   script.onerror = () => { script.remove(); if (++scriptAttempts < 3) setTimeout(loadScript, 1000 * scriptAttempts); else send('load-failed', null); };
+   document.body.append(script);
+ };
+ const preload = document.createElement('link');
+ preload.rel = 'preload'; preload.as = 'script'; preload.crossOrigin = 'anonymous'; preload.href = assetURL('main.js');
+ document.head.append(preload);
+ void loadStyles().then(loadScript).catch(() => send('load-failed', null));
+ send('handshake', null);
+ if (!nativeHost) send('modal-viewport', null);
+})();</script></body></html>

@@ -1,0 +1,389 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=fbe484e1-7c8a-4737-a63e-6c4ef4ace6f5
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. --><meta name="viewport" content="width=device-width,initial-scale=1"><title>Carbonation and Chloride Attack in Reinforced Concrete: A Forensic Engineer&#x27;s Field Guide to Diagnosis, Service Life Modeling, and Repair Decisions | Forensitech</title><meta name="description" content="Committee Briefing Concrete is often described as a permanent material, but two invisible chemical processes—carbonation and chloride attack—can quietly..."><link rel="canonical" href="https://forensitech.co.uk/post/242"><meta property="og:type" content="article"><meta property="og:site_name" content="Forensitech"><meta property="og:title" content="Carbonation and Chloride Attack in Reinforced Concrete: A Forensic Engineer&#x27;s Field Guide to Diagnosis, Service Life Modeling, and Repair Decisions | Forensitech"><meta property="og:description" content="Committee Briefing Concrete is often described as a permanent material, but two invisible chemical processes—carbonation and chloride attack—can quietly..."><meta property="og:url" content="https://forensitech.co.uk/post/242"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Carbonation and Chloride Attack in Reinforced Concrete: A Forensic Engineer's Field Guide to Diagnosis, Service Life Modeling, and Repair Decisions", "inLanguage": "en", "mainEntityOfPage": "https://forensitech.co.uk/post/242", "publisher": {"@type": "Organization", "name": "FORENSITECH LTD", "url": "https://forensitech.co.uk"}, "image": "https://forensitech.co.uk/post-img/post-242.jpg"}</script><meta property="og:image" content="https://forensitech.co.uk/post-img/post-242.jpg"><link rel="alternate" hreflang="en" href="https://forensitech.co.uk/post/242"><link rel="alternate" hreflang="ar" href="https://forensitech.co.uk/ar/post/242"><link rel="alternate" hreflang="x-default" href="https://forensitech.co.uk/post/242"></head><body><div id="root"><nav><a href="/">Home</a> | <a href="/library">Library</a> | <a href="/services">Services</a> | <a href="/case-studies">Case studies</a> | <a href="/about">About</a> | <a href="/contact">Contact</a></nav><article><h1>Carbonation and Chloride Attack in Reinforced Concrete: A Forensic Engineer&#x27;s Field Guide to Diagnosis, Service Life Modeling, and Repair Decisions</h1><img src="/post-img/post-242.jpg" alt="Carbonation and Chloride Attack in Reinforced Concrete: A Forensic Engineer&#x27;s Field Guide to Diagnosis, Service Life Modeling, and Repair Decisions" width="800"><p>Committee Briefing</p><p>Concrete is often described as a permanent material, but two invisible chemical processes—carbonation and chloride attack—can quietly destroy the protective environment that keeps steel reinforcement from rusting, turning a seemingly solid structure into one that is silently failing from within. Carbonation occurs when carbon dioxide from the atmosphere slowly reacts with the alkaline compounds in concrete, neutralizing the high-pH chemistry that normally shields embedded steel from corrosion. Chloride attack, most commonly caused by seawater exposure or de-icing salts, penetrates concrete and chemically breaks down that same protective layer even when the surrounding concrete remains highly alkaline. Forensic structural engineers must identify which process is at work, how far it has progressed, and what structural capacity remains—because the answers determine whether a bridge, parking garage, or coastal building can be safely used, repaired, or must be replaced.</p><h2>Attack Mechanisms: How Carbonation and Chloride Ingress Destroy Reinforced Concrete from Within</h2><p>Understanding how carbonation and chloride ingress destroy reinforcing steel requires starting at the chemistry of freshly placed concrete. When cement hydrates, it produces calcium hydroxide and other alkaline compounds that fill the concrete pore solution with a pH of approximately 12.5 to 13.5. At this extreme alkalinity, the surface of embedded steel spontaneously forms a tightly adhering iron oxide passive film only a few nanometers thick—essentially a self-healing rust-proof coating that keeps reinforcement intact for decades. Both carbonation and chloride attack dismantle this film, but through entirely different pathways. CARBONATION: THE pH NEUTRALIZATION PATHWAY Atmospheric carbon dioxide (CO₂, currently around 420 parts per million) diffuses into concrete through its network of capillary pores and microcracks. Once inside, CO₂ dissolves in the pore water and reacts with calcium hydroxide to form calcium carbonate—a process that consumes alkalinity and drops the concrete pH from above 12 to below 9. The passive film on steel is unstable below a pH of approximately 9 to 10, so once the carbonation front reaches the reinforcement depth, active corrosion initiates in the presence of oxygen and moisture. The rate of carbonation front advance follows a diffusion-controlled square-root-of-time relationship: depth d ≈ K√t, where K is the carbonation coefficient (typically 2–8 mm/year^0.5 for ordinary Portland cement concrete in sheltered outdoor exposure) and t is time in years. High water-to-cement ratio, low cement content, inadequate curing, and micro-cracking all accelerate K. A 50 mm cover depth with K = 5 mm/year^0.5 reaches the steel in approximately 100 years under ideal conditions, but real structures with higher K values or thin cover can be compromised within 20–30 years. CHLORIDE ATTACK: THE THRESHOLD DISRUPTION PATHWAY Chloride ions penetrate concrete through absorption, permeation, and diffusion—with pure diffusion dominating in saturated conditions such as submerged marine zones. Unlike carbonation, chloride attack does not neutralize the pore solution pH; the concrete surrounding the steel may remain highly alkaline while chloride ions accumulate specifically at the steel surface and disrupt the passive film through a competitive adsorption and pitting mechanism. Corrosion initiates when the free chloride concentration at the steel depth exceeds the critical chloride threshold (CCT), which is typically expressed as a percentage of cement mass. The CCT for black mild steel embedded in ordinary concrete is generally taken as 0.4% chloride by mass of cement (equivalent to approximately 0.06–0.08% by mass of concrete), though some standards accept values between 0.2% and 0.5% depending on exposure class and reinforcement type. The governing transport equation for chloride diffusion in saturated concrete is Fick's second law: C(x,t) = Cs[1 − erf(x / (2√(Dct)))], where C(x,t) is the chloride concentration at depth x after time t, Cs is the surface chloride concentration, and Dc is the apparent chloride diffusion coefficient. Dc is strongly dependent on water-to-cement ratio and binder type: a concrete with w/c = 0.45 using Portland cement might have Dc ≈ 5 × 10⁻¹² m²/s, while a blended concrete with 30% fly ash could achieve Dc ≈ 1 × 10⁻¹² m²/s. The Life-365 software implements this relationship with a time-dependent diffusion coefficient that decreases as cement continues to hydrate, providing more realistic long-term predictions than a constant Dc assumption. PASSIVE FILM DESTRUCTION AND THE ONSET OF ACTIVE CORROSION Whether initiated by carbonation or chloride ingress, once the passive film breaks down, the steel surface becomes an electrochemical cell. Anodic zones (where iron dissolves: Fe → Fe²⁺ + 2e⁻) and cathodic zones (where oxygen is reduced: O₂ + 2H₂O + 4e⁻ → 4OH⁻) are established across the bar surface. The corrosion products—various iron oxides and hydroxides collectively called rust—occupy two to six times the volume of the original steel, generating expansive pressures of 30–50 MPa within the concrete cover. Since tensile strength of concrete is typically only 2–4 MPa, cracking and spalling are inevitable once a critical rust layer thickness accumulates, typically estimated at 10–50 micrometers depending on cover concrete quality. This is why visible surface cracking is a late-stage indicator: by the time a forensic engineer can see parallel cracks over reinforcement lines or rust staining, the steel cross-section has already sustained measurable section loss.</p><h2>The Forensic Investigation Toolkit: From Half-Cell Potential Mapping to Chloride Profiling</h2><p>A rigorous forensic investigation of carbonation or chloride-induced corrosion combines rapid in-situ screening with laboratory-quality quantification. The goal is to build a three-dimensional picture of deterioration extent, severity, and rate—not just a snapshot of surface damage. The following toolkit represents current best practice, organized from visual observation through electrochemical measurement to laboratory analysis. STEP 1: STRUCTURED VISUAL SURVEY AND CONDITION MAPPING Every forensic investigation begins with a systematic visual survey documented photographically and on scaled drawings. Engineers record crack pattern geometry (parallel cracking over bar lines indicates expansive corrosion products), crack widths (typically measured with a feeler gauge or crack comparator card), rust staining locations and intensity, spalled or delaminated areas measured in square meters, and efflorescence or white calcium carbonate deposits indicating moisture movement. This visual map guides the placement of all subsequent quantitative tests, ensuring that both the worst-affected zones and apparently sound areas are sampled. STEP 2: PHENOLPHTHALEIN CARBONATION MAPPING The simplest and most immediate test for carbonation uses phenolphthalein indicator—a pH-sensitive dye that turns bright pink/magenta above pH 9 and remains colorless below it. A freshly broken or drilled concrete surface is sprayed with a 1% phenolphthalein solution in ethanol. The colorless zone from the surface to the pink boundary is the carbonated depth. This test is qualitative but fast: measurements on cores, drilled holes, or broken-off corners across dozens of locations can be completed in a single site visit. Depths are plotted against cover measurements (obtained by covermeter survey) to identify zones where the carbonation front has reached or exceeded the steel depth. EN 14630:2006 standardizes this procedure. Carbonation depths of 20–30 mm in a 20-year-old structure with 40 mm nominal cover indicate a high-risk trajectory; depths equal to or greater than cover depth confirm that corrosion initiation conditions have been met. STEP 3: COVERMETER SURVEY Electromagnetic cover measurement (covermeter or profometer survey) maps the actual concrete cover depth over the entire structure, identifying zones of inadequate cover that are most vulnerable to early carbonation or chloride breakthrough. Modern covermeters (operating on eddy-current or pulse-induction principles) can resolve cover depths to ±2 mm and simultaneously detect bar diameter and spacing. Systematic surveys on a 200 mm × 200 mm grid across slabs or a 100 mm vertical spacing on columns are typical. Minimum cover requirements in EN 1992-1-1 (Eurocode 2) range from 25 mm (XC1 exposure) to 55 mm (XS3 severe marine splash zone), and measured deficiencies below these values directly correlate with accelerated service life consumption. STEP 4: HALF-CELL POTENTIAL MAPPING (ASTM C876) Electrochemical half-cell potential measurement is the primary non-destructive method for assessing the probability of active steel corrosion. A copper-copper sulfate reference electrode (CSE) or silver-silver chloride electrode is connected to a high-impedance voltmeter, with the other terminal connected to the reinforcement through a drilled access point. The electrode is moved across a wetted concrete surface on a grid (typically 300 mm × 300 mm for slabs), and potential values are recorded at each node, then contoured into an equipotential map. ASTM C876 defines three interpretation bands for the CSE: readings more positive than −200 mV indicate a greater than 90% probability of no active corrosion; readings between −200 mV and −350 mV represent an uncertain corrosion state; and readings more negative than −350 mV indicate a greater than 90% probability of active corrosion. A potential gradient (difference between adjacent readings) greater than 100 mV over 300 mm is also significant, indicating a macrocell with active anodic and cathodic zones. Engineers must correct for concrete resistivity and temperature, and interpret potentials with caution in carbonated or partially saturated concrete where reference conditions differ from the standard. STEP 5: CONCRETE RESISTIVITY MEASUREMENT Concrete resistivity controls the rate of ionic current flow between anodic and cathodic zones—high resistivity slows the corrosion rate even when the passive film has been disrupted. The Wenner four-probe method (AASHTO T358) applies an alternating current through two outer electrodes and measures the potential drop between two inner electrodes spaced 50 mm apart. Resistivity interpretation bands: above 200 Ω·m = negligible corrosion rate; 100–200 Ω·m = low; 50–100 Ω·m = moderate; below 50 Ω·m = high corrosion rate likely. Saturated, chloride-contaminated concrete often reads below 20–30 Ω·m, indicating that ionic transport offers almost no impediment to corrosion current. Resistivity data combined with half-cell potential contour maps allows the forensic engineer to classify zones by both corrosion probability and rate, prioritizing repairs more accurately than potential data alone. STEP 6: CHLORIDE CONTENT DETERMINATION (EN 14629:2007 AND ASTM C1152) Dust or core samples are taken at multiple depths—typically at 10 mm depth intervals from 0 to 60 mm—to build a chloride concentration profile. In the laboratory, acid-soluble (total) chloride content is determined by potentiometric titration or ion chromatography following EN 14629:2007 (for hardened concrete) or ASTM C1152. Results are expressed as percentage chloride by mass of cement or concrete. By fitting measured profile data to the Fick's second law solution, the forensic engineer can back-calculate the apparent surface chloride concentration (Cs) and diffusion coefficient (Dc) for that specific structure and exposure condition—far more reliable than using generic literature values. Profiles showing Cs = 1.0–1.5% Cl⁻ by cement mass at the surface (typical for a road bridge deck exposed to de-icing salts) with a front approaching 40 mm depth after 15 years of service indicate an urgent intervention timeline. STEP 7: RAPID CHLORIDE PERMEABILITY TEST (ASTM C1202) The Rapid Chloride Permeability Test applies 60 V DC across a 50 mm thick concrete disc immersed between sodium chloride and sodium hydroxide solutions for six hours, measuring the total charge passed in coulombs as a proxy for chloride ion diffusivity. ASTM C1202 charge classification bands are: Negligible permeability at less than 100 coulombs; Very Low at 100–1,000 coulombs; Low at 1,000–2,000 coulombs; Moderate at 2,000–4,000 coulombs; and High permeability at greater than 4,000 coulombs. For a marine structure, a design target of less than 1,000 coulombs (Very Low) is often specified; existing structures testing above 2,000 coulombs (Moderate) on core samples should be flagged for accelerated chloride ingress risk. The RCPT is most useful for comparing concrete quality across a structure or assessing the effectiveness of a protective coating or admixture, rather than predicting absolute chloride profiles. STEP 8: REBAR CONDITION ASSESSMENT—PHYSICAL INSPECTION Where non-destructive testing indicates high corrosion probability, selective breakout of concrete cover (typically 300 × 300 mm windows at strategic locations) exposes reinforcing bars for direct visual assessment and pit depth measurement using a depth gauge or profilometer. Section loss is calculated from bar diameter measurements with vernier calipers and compared to the nominal diameter. Bar cross-section area reduction is directly input into structural capacity calculations. Core samples extracted adjacent to exposed bars are submitted for petrographic analysis to assess cement type, aggregate quality, water-to-cement ratio estimation, crack patterns under polarized light, and confirmation of carbonation or chloride attack products.</p><p>NDT Methods Comparison</p><table><thead><tr><th>Method</th><th>What It Measures</th><th>Strengths</th><th>Limitations</th><th>Standard</th></tr></thead><tbody><tr><td>Half-Cell Potential Mapping</td><td>Probability of active corrosion (spatial)</td><td>Fast, standardized interpretation bands; covers large areas</td><td>Moisture-dependent; indicates likelihood, not corrosion rate</td><td>ASTM C876</td></tr><tr><td>Electrical Resistivity</td><td>Concrete's ionic conductivity (corrosion rate proxy)</td><td>Complements half-cell; identifies wet/chloride-rich zones</td><td>Not a direct corrosion measure; affected by moisture and temperature</td><td>ASTM C1876; AASHTO T358</td></tr><tr><td>Ground-Penetrating Radar (GPR)</td><td>Rebar location, cover depth, delamination</td><td>Rapid, non-destructive; scans large areas quickly</td><td>Interpretation affected by moisture and salts; validate with openings</td><td>ASTM D6087; BS 1881-204</td></tr><tr><td>Carbonation Depth (Phenolphthalein)</td><td>Depth of pH loss (carbonation front)</td><td>Direct, inexpensive; tied to depassivation geometry</td><td>Requires fresh fracture; moisture can affect reading</td><td>EN 14630:2006; BS EN 14630</td></tr><tr><td>Chloride Profiling (Core)</td><td>Chloride concentration vs. depth profile</td><td>Highest evidential weight; enables service life modeling</td><td>Intrusive; limited spatial coverage; statistically designed sampling needed</td><td>EN 14629:2007; ASTM C1152/C1218</td></tr><tr><td>RCPT (Rapid Chloride Permeability)</td><td>Charge passed (coulombs) as chloride penetration proxy</td><td>Quick comparative screening; widely recognized in specifications</td><td>Not a direct diffusion test; sensitive to pore solution conductivity</td><td>ASTM C1202</td></tr></tbody></table><h2>Service Life Modeling and Structural Capacity: Quantifying What Remains</h2><p>Once the forensic data is assembled, it serves two distinct but interdependent purposes: predicting how much useful life the structure has remaining under current or modified conditions, and calculating what structural load-carrying capacity is available today given measured section losses. SERVICE LIFE MODELING FRAMEWORKS ISO 15686 provides the overarching framework for service life planning, defining service life as the period after installation during which a structure meets or exceeds minimum performance requirements. For reinforced concrete affected by carbonation or chloride ingress, service life is conventionally divided into two phases following the Tuutti model: an initiation phase (from construction until corrosion begins at the steel surface) and a propagation phase (from corrosion initiation until a defined limit state—typically first cracking of cover, 10% bar section loss, or structural inadequacy). The forensic engineer's measurements allow back-calculation of where a specific structure currently sits within this two-phase timeline. fib MODEL CODE 2010: PROBABILISTIC CARBONATION AND CHLORIDE MODELS The fib Model Code 2010 (published by the International Federation for Structural Concrete) provides fully probabilistic service life models for both mechanisms, treating material and exposure parameters as statistical distributions rather than fixed values—acknowledging that real-world variability means no single deterministic answer is defensible. For carbonation, the model calculates the probability that the carbonation depth exceeds the concrete cover at a given point in time, using probability distributions for carbonation resistance (measured by accelerated carbonation testing under 2% CO₂ per EN 13295), concrete cover depth, and CO₂ concentration. For chloride ingress, the model uses a modified Fick's second law with a time-dependent diffusion exponent n (typically 0.3–0.7, where higher n values reflect greater diffusivity reduction with time due to continued hydration) and statistical distributions for Cs, Dc, and the critical chloride threshold. A target reliability index β = 1.3 (corresponding to approximately 10% probability of depassivation within the design service life) is typically used for ordinary reinforced concrete structures. This probabilistic output allows the forensic engineer to state, for example, that a specific bridge pier currently has a 35% probability of corrosion initiation within the next 10 years, rather than simply noting that chloride levels are elevated—a far more actionable risk communication. LIFE-365 SOFTWARE: PRACTICAL CHLORIDE INGRESS MODELING Life-365 (developed by the Life-365 Consortium and freely available) implements Fick's second law with a time-dependent diffusion coefficient in a user-friendly interface widely used by practicing engineers in North America. The forensic engineer inputs the measured surface chloride concentration Cs (% by weight of concrete), the back-calculated diffusion coefficient Dc at a reference age, the time-decay exponent m (typically 0.2 for plain Portland cement, up to 0.6 for slag-blended cement), the critical chloride threshold, and the cover depth. Life-365 outputs the predicted time to corrosion initiation and the time to a defined propagation limit state. Critically, it also allows the user to model the effect of interventions—applying a sealant that reduces Cs by 50%, for example, or increasing effective cover through an overlay—and compare the resulting service life extension against repair costs, enabling a quantitative cost-benefit analysis. Comparison of Life-365 predictions against field-measured profiles from the forensic investigation allows calibration: if measured profiles after 20 years of exposure show faster ingress than the standard model predicts, the calibrated Dc and m values for that specific concrete mix and microclimate are used for all future projections. STRUCTURAL CAPACITY ASSESSMENT WITH REDUCED REINFORCEMENT If corrosion has caused measurable bar section loss, the structure's load-carrying capacity must be re-rated using the reduced steel cross-section. The forensic engineer works from measured pit depths or average diameter reductions to establish a reduced effective bar area Aₛ,red. Under ACI 318-19, flexural capacity is calculated as φMn = φAₛ,red fy(d − a/2), where a is the depth of the equivalent rectangular stress block (a = Aₛ,red fy / 0.85f'c b). A 15% reduction in bar area directly produces a 15% reduction in flexural capacity for a singly reinforced section, and a proportionally larger reduction in shear capacity where corroded stirrups control. Under EN 1992-1-1 (Eurocode 2), the design moment resistance MRd = Aₛ,red fyd z, where fyd is the design yield strength and z is the lever arm depth. For compression members (columns and piers), even modest section loss can be critical because bar buckling between spalled cover sections can trigger sudden column shortening. Beyond section area, corrosion affects steel ductility. Heavy pitting reduces the bar's elongation at fracture and shifts failure mode from ductile yielding to brittle fracture—a critical concern for seismic design. Where forensic investigation reveals pit depths exceeding 10–15% of the nominal bar radius, tensile coupon testing of extracted bar samples should be performed to confirm that yield strength, ultimate tensile strength, and elongation still meet the original material specification. If they do not, the structural re-rating must account for a reduced fracture-limited capacity rather than a yield-limited capacity. Re-rating calculations are presented as a structural assessment report that compares available capacity against the current applied loading demand (dead load, live load, environmental load), states residual safety factors relative to the governing code, and identifies the critical structural elements and load cases. This report becomes the evidentiary basis for the repair or demolition decision.</p><p>ASTM C1202 Chloride Penetration Resistance Categories</p><table><thead><tr><th>Charge Passed (Coulombs)</th><th>Chloride Penetration Rating</th><th>Typical Concrete Type</th></tr></thead><tbody><tr><td>&gt; 4,000 C</td><td>High</td><td>High w/c ratio concrete; poorly cured</td></tr><tr><td>2,000 – 4,000 C</td><td>Moderate</td><td>Moderate quality concrete; some OPC mixes</td></tr><tr><td>1,000 – 2,000 C</td><td>Low</td><td>Low w/c ratio; SCM (fly ash/slag) mixes</td></tr><tr><td>100 – 1,000 C</td><td>Very Low</td><td>Very dense concrete; silica fume mixes</td></tr><tr><td>&lt; 100 C</td><td>Negligible</td><td>Polymer-modified or latex-modified concrete</td></tr></tbody></table><h2>Repair and Rehabilitation Decision Framework: Matching EN 1504 Principles to Forensic Findings</h2><p>The forensic investigation and service life modeling culminate in a repair decision that balances structural safety, economic feasibility, and future service requirements. EN 1504 (a ten-part European standard, now adopted globally as the reference framework for concrete repair) organizes repair philosophy around eleven principles for concrete protection and repair, covering everything from restoring passivity to preventing further ingress. Selecting the right principle—and the right product system—depends directly on the mechanism identified in the forensic investigation. EN 1504 PRINCIPLE SELECTION BY MECHANISM For carbonation-induced corrosion where the attack is localized, Principle 7 (Preserving or Restoring Passivity) and Principle 11 (Preserving or Restoring Cathodic Protection) are most relevant. For chloride-induced corrosion in structures where further chloride ingress must be stopped, Principle 1 (Protection Against Ingress) and Principle 2 (Moisture Control) are applied to reduce Cs at the concrete surface. The forensic engineer's role is to match the dominant mechanism and its spatial extent to the most technically appropriate principle, preventing the common error of applying a cosmetic patch repair to a structure with diffuse chloride contamination, which accelerates macrocell corrosion in the zone adjacent to any cathodically active (unrepaired) steel. PATCH REPAIR Patch repair—removing deteriorated and chloride-contaminated concrete and reinstating with a cementitious or polymer-modified repair mortar—is appropriate only when corrosion is genuinely localized (isolated spalls rather than diffuse contamination), cover concrete in the surrounding area is sound and has low chloride content, and the repaired bars will be restored to their original cross-section area. The critical mistake to avoid is the ring anode effect: removing anodic corroding steel from its electrochemical circuit, while leaving adjacent contaminated but as-yet-uncracked concrete creates new, more aggressive anodic zones just outside the patch perimeter. Where patch repair is used in chloride-contaminated structures, it must be combined with cathodic protection or electrochemical chloride extraction across the entire affected zone. CATHODIC PROTECTION (CP) Imposed current cathodic protection (ICCP) reverses the electrochemical polarity of the corrosion cell, forcing the entire steel surface to become cathodic and suppressing further iron dissolution regardless of chloride content or carbonation state. EN ISO 12696:2016 is the governing standard, specifying a protection criterion of at least −100 mV polarization decay (measured 4 hours after current interruption) or an instant-off potential more negative than −720 mV CSE. CP is the only technique that can arrest active corrosion without removing chloride-contaminated concrete, making it economically compelling for bridge decks, parking structures, and marine substructure where chloride contamination is diffuse and full concrete removal is cost-prohibitive. Titanium mesh or discrete anode systems are embedded in a cementitious overlay, and current is impressed at 5–20 mA/m² of steel surface. CP systems require periodic monitoring (annual potential measurements, quarterly current checks) and typically have a service life of 20–40 years with proper maintenance. ELECTROCHEMICAL CHLORIDE EXTRACTION (ECE) ECE applies a temporary high-current density (1–5 A/m² of concrete surface) through an external anode (typically a titanium mesh suspended in a cellulose paste or an immersed electrolyte) for four to eight weeks. The large cathodic current at the steel drives negatively charged chloride ions outward through the concrete by electromigration. Post-treatment chloride profiles measured at multiple depths confirm whether the free chloride at bar depth has been reduced below the critical threshold. ECE is most effective for structures where concrete quality is good, cover is 40–70 mm, and initial chloride contamination is moderate (Cs below 1.5% by cement mass). For very heavily contaminated concrete or poor-quality cover, ECE efficiency is reduced and ICCP may be preferred. ECE also has the beneficial side effect of generating hydroxyl ions at the steel surface, re-raising local pH and assisting repassivation. ELECTROCHEMICAL REALKALIZATION (ER) For carbonation-induced corrosion, electrochemical realkalization (governed by EN 14038-1:2016) uses the same impressed current principle as ECE but targets pH restoration rather than chloride removal. An alkaline electrolyte (typically 1 M sodium carbonate solution) is applied to the concrete surface as the anode reservoir, and current drives the alkaline solution into the carbonated concrete while generating hydroxyl ions at the steel surface. The target outcome is raising concrete pH above 10 throughout the carbonated zone, reestablishing conditions for passive film stability. Treatment typically runs at 1 A/m² for 3–10 days. ER is cost-effective for large carbonated concrete surfaces where only the cover zone is affected, the steel is not yet heavily corroded, and the structural concrete behind the carbonation front is sound. Post-treatment pH testing with phenolphthalein at multiple locations confirms efficacy. FULL REPLACEMENT When forensic assessment reveals that corrosion has consumed more than approximately 20–25% of reinforcing bar cross-section in primary structural elements, that diffuse chloride contamination extends through the full structural depth, that the structural re-rating shows capacity below the serviceability limit state, or that the propagation phase is so advanced that repairs cannot restore a meaningful residual service life under ISO 15686 planning, full element or structural replacement is the only defensible recommendation. The cost differential between aggressive repair and replacement narrows rapidly as deterioration advances—forensic data quantifying the extent of damage is essential to making this argument transparently to clients and regulators. DECISION FRAMEWORK SUMMARY The repair decision can be structured as a four-question sequence: (1) What mechanism is active—carbonation, chloride, or both? (2) Is deterioration localized or diffuse across the structure? (3) What structural capacity remains, and is it above the required safety threshold? (4) What remaining service life does the owner require, and what does the ISO 15686 service life model predict for each repair option? Mapping these answers against EN 1504 principles and the technical standards for each intervention method produces a technically defensible, cost-transparent recommendation—the core deliverable of a forensic structural engineering investigation into reinforcement corrosion.</p><p>Repair and Rehabilitation Options Matrix</p><table><thead><tr><th>Repair Method</th><th>Mechanism</th><th>Best Applied When</th><th>Key Standard</th><th>Limitations</th></tr></thead><tbody><tr><td>Patch Repair</td><td>Remove deteriorated concrete; clean rebar; restore cover with compatible mortar</td><td>Corrosion localized; cause controlled (waterproofing fixed)</td><td>EN 1504-3; ACI 546R</td><td>"Incipient anode" ring effect if chlorides remain at patch perimeter</td></tr><tr><td>Cathodic Protection (CP)</td><td>Impressed current or galvanic anodes suppress corrosion electrochemically</td><td>Widespread chloride contamination; half-cell shows broad active corrosion zones</td><td>EN ISO 12696; EN 1504-10</td><td>Ongoing monitoring and maintenance required; not suitable for severely cracked elements</td></tr><tr><td>Electrochemical Chloride Extraction (ECE)</td><td>Impressed current drives chloride ions out of concrete toward external anode</td><td>High chloride burden but structure otherwise sound; full replacement infeasible</td><td>EN 1504-5; BS EN 14038-2</td><td>Re-chlorination possible without waterproofing; requires post-treatment verification</td></tr><tr><td>Electrochemical Realkalization</td><td>Impressed current restores alkalinity in carbonated concrete around steel</td><td>Carbonation-induced depassivation; chloride content is low; structure otherwise sound</td><td>EN 14038-1; EN 1504-5</td><td>Long-term durability data limited; re-carbonation can recur without surface protection</td></tr><tr><td>Full Structural Replacement</td><td>Remove and replace elements or entire structure where capacity/ductility cannot be restored</td><td>Structural re-rating below code minimum; stirrup/tie corrosion destroys ductility; repair cost exceeds replacement</td><td>ACI 318; EN 1992-1-1; ACI 562</td><td>High cost and disruption; must be supported by full forensic documentation</td></tr></tbody></table><p>Key Takeaway</p><p>Carbonation and chloride attack both destroy the passive film protecting reinforcing steel, but they operate through fundamentally different chemical mechanisms that demand different diagnostic tools and different repair strategies—treating one as the other is a costly and potentially dangerous error. Quantitative thresholds from ASTM C876 half-cell potential measurements, ASTM C1202 rapid chloride permeability testing, and phenolphthalein carbonation mapping give forensic engineers defensible, standards-backed evidence rather than visual guesswork. Service life models such as fib Model Code 2010 and Life-365 translate today's measured chloride profiles and carbonation depths into probabilistic forecasts of future deterioration, allowing repair investments to be sized against realistic remaining life rather than optimistic assumptions. The ultimate engineering lesson is that early forensic intervention—before corrosion products have cracked and spalled the concrete cover—dramatically expands the menu of viable, cost-effective repairs and preserves structural capacity that is irreversible once lost.</p><h2>References &amp; Standards Cited</h2><table><thead><tr><th>Document</th><th>Description</th><th>Relevance to This Post</th></tr></thead><tbody><tr><td>ACI 222R (2019)</td><td>Guide to Protection of Metals in Concrete Against Corrosion</td><td>Corrosion mechanisms, diagnostic approach, mitigation and repair option families</td></tr><tr><td>ACI 318 (2019)</td><td>Building Code Requirements for Structural Concrete</td><td>Structural verification framework for re-rating corroded members with reduced steel area</td></tr><tr><td>EN 1992-1-1 (Eurocode 2)</td><td>Design of Concrete Structures — General Rules</td><td>Exposure classification (XC/XD/XS), structural verification, durability design concepts</td></tr><tr><td>EN 14629:2007</td><td>Determination of Chloride Content in Hardened Concrete</td><td>Standardized chemical analysis for chloride profiling — the forensic gold standard</td></tr><tr><td>EN 14630:2006</td><td>Determination of Carbonation Depth by Phenolphthalein Method</td><td>Standardized procedure for carbonation depth measurement in field and lab</td></tr><tr><td>ASTM C876</td><td>Half-Cell Potentials of Uncoated Reinforcing Steel in Concrete</td><td>Probability bands for corrosion activity: −200 mV / −350 mV thresholds</td></tr><tr><td>ASTM C1202</td><td>Rapid Chloride Permeability Test (RCPT)</td><td>Coulomb charge-passed categories for chloride penetration resistance screening</td></tr><tr><td>ASTM C1152 / C1218</td><td>Acid-Soluble and Water-Soluble Chloride Content in Concrete</td><td>Laboratory determination of total vs free chloride content from core samples</td></tr><tr><td>fib Model Code 2010</td><td>fib Bulletins 55 &amp; 65 — Durability Models</td><td>Probabilistic service life models for chloride ingress and carbonation; reliability framing</td></tr><tr><td>ISO 15686</td><td>Buildings and Constructed Assets — Service Life Planning</td><td>Asset-level framework for intervention timing and life-cycle optimization</td></tr><tr><td>EN 1504 (Parts 1–10)</td><td>Protection and Repair of Concrete Structures</td><td>11 principles governing repair selection; material specification and site application</td></tr><tr><td>EN 14038-1</td><td>Electrochemical Realkalization of Carbonated Concrete</td><td>Standard for electrochemical realkalization of carbonation-damaged structures</td></tr><tr><td>EN ISO 12696</td><td>Cathodic Protection of Steel in Concrete</td><td>Design and monitoring criteria for cathodic protection systems</td></tr><tr><td>Life-365 Software</td><td>Service Life Prediction Model for RC Structures</td><td>Fick's second law-based chloride ingress modeling; cover and diffusion scenario analysis</td></tr></tbody></table>[[IMGFILE:post-242.jpg|Forensic structural engineer applying phenolphthalein indicator solution to a freshly broken concrete core sample, revealing a colorless carbonation front advancing from the surface toward the steel reinforcement, with a ruler measuring the carbonation depth in millimeters and visible rust staining around an exposed corroding rebar in the background]]</article><p><a href="/post/241">Previous article</a> | <a href="/library">All articles</a> | <a href="/post/243">Next article</a></p></div><script>const configuration={"documents":["assets/2D7EQHMN.jpg","assets/2L3TNOC4.woff2","assets/3XFOYUCL.jpg","assets/6HBTCF3E.woff2","assets/6SLPSXEH.jpg","assets/7UAGB34N.woff2","assets/AE2YLK5C.jpg","assets/BJGBVURS.jpg","assets/D2R2RAH2.jpg","assets/DCUCO6EG.woff2","assets/DYXVC6JC.jpg","assets/E34RMFMI.woff2","assets/E6V57EIK.jpg","assets/EDUFJISK.woff2","assets/ESVYJHOG.woff2","assets/F5VMG4UY.jpg","assets/FO2IQCTN.jpg","assets/FVBAF4IY.jpg","assets/GWBPHQBQ.woff2","assets/KZYIEKM3.woff2","assets/M3U42OKC.jpg","assets/MLIVVTW4.jpg","assets/NUCQDOMQ.jpg","assets/PCRBJMNY.jpg","assets/PQNVRRKH.otf","assets/RK4X2PXO.woff2","assets/UMQYETUO.jpg","assets/WBLUZRA3.jpg","assets/WM77GZQE.ttf","assets/X3CST44S.jpg","assets/XLZJ5VFT.jpg","assets/YIV3ICR5.jpg","assets/ZITNQAWX.woff2"],"hasStyles":true,"host":location.origin,"lease":"eyJmIjoiZmlsZS0wMU04ODRNOEhCRjZWTUJFQlBLUzhDV0NFRyIsInIiOiJmaWxlcmV2aXNpb24tMDFNOFdDRVo0UVIyOThKR0gyV004VFhBNjAiLCJvIjoidXNlci0wMU04NDlSTUpLR1BKRVRWQTNKRjQzRDZKUSIsInUiOiJ1c2VyLTAxTTg0OVJNSktHUEpFVFZBM0pGNDNENkpRIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNODQ5Uk1KS0dQSkVUVkEzSkY0M0Q2SlEvaG9zdGVkLWZpbGUvZmlsZS0wMU04ODRNOEhCRjZWTUJFQlBLUzhDV0NFRy8wYmQ1NjE2NTM3ZGEyYTNjMzYxYjg3MjVkYTE5NmQyNWRhZTkyMWRjOGFmMTYzYjRjMzI2OWQ5Y2ZiYzI0NGY3IiwiaSI6MTc5NjI0ODk1NSwiZSI6MTc5NjI0OTAxNX0.xMehpLDWOzuGgrXzG6CI86pUofthyF9K5W0bfX5tFoI","origin":"https://files.instinct.com","styleAssets":["assets/2L3TNOC4.woff2","assets/GWBPHQBQ.woff2","assets/6HBTCF3E.woff2","assets/7UAGB34N.woff2","assets/ZITNQAWX.woff2","assets/RK4X2PXO.woff2","assets/E34RMFMI.woff2","assets/DCUCO6EG.woff2","assets/WM77GZQE.ttf","assets/EDUFJISK.woff2","assets/ESVYJHOG.woff2","assets/PQNVRRKH.otf","assets/KZYIEKM3.woff2"]};
+(() => {
+ let lease = configuration.lease;
+ const started = performance.now();
+ let leaseReceived = started;
+ let renewed = [];
+ const media = new WeakMap();
+ const nativeHost = window.parent === window && typeof window.ReactNativeWebView?.postMessage === 'function';
+ const postNative = nativeHost ? window.ReactNativeWebView.postMessage.bind(window.ReactNativeWebView) : null;
+ const imageStyle = document.createElement('style');
+ imageStyle.textContent = 'img[data-instinct-loading]{background:linear-gradient(90deg,var(--ds-hairline,#eae9ea) 25%,var(--ds-page,#fbfafa) 50%,var(--ds-hairline,#eae9ea) 75%);background-size:200% 100%;animation:instinct-image-loading 1.6s ease-in-out infinite;color:transparent}@keyframes instinct-image-loading{to{background-position:-200% 0}}@media(prefers-reduced-motion:reduce){img[data-instinct-loading]{animation:none}}';
+ document.head.append(imageStyle);
+ // The shared app-shell stylesheet pins html, body and #root to a fixed viewport-height scroller; in the web iframe a File must grow with its content so the shell sizes the frame to it. When hosted top-level in the native WebView, the WebView itself is the scroller and native <dialog:modal> anchors directly to its viewport.
+ if (!nativeHost) {
+   const frameStyle = document.createElement('style');
+   frameStyle.textContent = 'html,body,#root{position:static!important;height:auto!important;overflow:visible!important;overflow-x:clip!important;overscroll-behavior:auto!important}';
+   document.head.append(frameStyle);
+   const modalStyle = document.createElement('style');
+   modalStyle.textContent = 'html[data-instinct-modal-viewport] dialog:modal{position:fixed!important;top:var(--instinct-modal-top)!important;bottom:var(--instinct-modal-bottom)!important;max-height:var(--instinct-modal-height)!important;margin-top:auto!important;margin-bottom:auto!important}html[data-instinct-modal-ack][data-instinct-modal-pending] dialog:modal,html[data-instinct-modal-ack][data-instinct-modal-pending] dialog:modal::backdrop{opacity:0!important;pointer-events:none!important}';
+   document.head.append(modalStyle);
+ }
+ const channel = crypto.randomUUID();
+ const send = (type, value, details) => {
+   const payload = {...details, source:'instinct-file', channel, type, value};
+   if (postNative) postNative(JSON.stringify(payload));
+   else parent.postMessage(payload, configuration.origin);
+ };
+ const requests = new Map();
+ const request = (method, params) => new Promise(resolve => {
+   if (requests.size >= 32) { resolve({status:'unavailable'}); return; }
+   const id = crypto.randomUUID();
+   const timer = setTimeout(() => { requests.delete(id); resolve({status:'unknown'}); }, 20000);
+   requests.set(id, result => { clearTimeout(timer); requests.delete(id); resolve(result); });
+   send('request', {id, method, params});
+ });
+ const assetURL = value => {
+   const url = new URL(value, configuration.host + '/');
+   if (url.origin === configuration.host) url.searchParams.set('lease', lease);
+   return url.href;
+ };
+ // A link to one of the File's own files (an imported PDF, a copied public/ file) rather than a route; the gateway lists them, since a route can have a dot too, such as /day/11.05.
+ const documents = new Set(configuration.documents);
+ const fileLink = anchor => {
+   try {
+     const url = new URL(anchor.getAttribute('href') || '', configuration.host + '/');
+     return url.origin === configuration.host && documents.has(decodeURIComponent(url.pathname.slice(1))) ? url : null;
+   } catch { return null; }
+ };
+ const fetchOriginal = window.fetch.bind(window);
+ // detail is a runtime error's message, base64url-encoded into the path: the content edge and the API drop query strings before the gateway.
+ const metric = (event, detail) => {
+   let path = '/_instinct/' + event + '/' + Math.min(300000, Math.round(performance.now() - started));
+   if (detail) path += '/' + btoa(String.fromCharCode(...new TextEncoder().encode(detail.slice(0, 200)))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+   void fetchOriginal(assetURL(path), {credentials:'omit'}).catch(() => {});
+ };
+ const waitForLease = () => new Promise(resolve => {
+   const timer = setTimeout(() => { renewed = renewed.filter(callback => callback !== done); resolve(); }, 10000);
+   const done = () => { clearTimeout(timer); resolve(); };
+   renewed.push(done); send('renew', null);
+ });
+ window.fetch = async (input, init) => {
+   const value = typeof input === 'string' ? input : input instanceof URL ? input.href : input.url;
+   const url = new URL(value, configuration.host + '/');
+   if (url.origin !== configuration.host) return fetchOriginal(input, init);
+   const request = new Request(assetURL(url.href), input instanceof Request ? input : init);
+   const options = {...init, credentials:'omit'};
+   const response = await fetchOriginal(new Request(request.clone(), options));
+   if (response.status !== 401) return response;
+   await waitForLease();
+   return fetchOriginal(new Request(assetURL(url.href), new Request(request, options)));
+ };
+ const styleAssets = new Map();
+ const styleAsset = href => {
+   if (!styleAssets.has(href)) {
+     styleAssets.set(href, window.fetch(href).then(response => {
+       if (!response.ok) throw new Error('Style asset unavailable');
+       return response.blob();
+     }).then(blob => URL.createObjectURL(blob)));
+   }
+   return styleAssets.get(href);
+ };
+ const inlineStyles = new WeakMap();
+ const materializeStyle = async css => {
+   const replacements = new Map();
+   await Promise.all([...css.matchAll(/url\(["']?([^)'"\s]+)["']?\)/g)].map(async ([, value]) => {
+     const url = new URL(value, configuration.host + '/');
+     if (value.startsWith('#') || url.origin !== configuration.host) return;
+     const fragment = url.hash; url.hash = ''; url.searchParams.delete('lease');
+     replacements.set(value, await styleAsset(url.href) + fragment);
+   }));
+   return css.replace(/url\(["']?([^)'"\s]+)["']?\)/g, (match, value) => replacements.has(value) ? 'url("' + replacements.get(value) + '")' : match);
+ };
+ // Reused images (for example a product photo in a newly opened dialog) have no intrinsic size until they decode again.
+ const imageSizes = new Map(), imageRatioHints = new WeakMap();
+ const reserveImageSpace = element => {
+   const source = element.getAttribute('src');
+   const hint = imageRatioHints.get(element);
+   if (hint && hint.source === source && element.style.aspectRatio === hint.ratio && !element.complete && !element.srcset && element.parentElement?.tagName !== 'PICTURE' && element.closest('dialog')) return;
+   if (hint && element.style.aspectRatio === hint.ratio) element.style.setProperty('aspect-ratio', hint.previous, hint.priority);
+   imageRatioHints.delete(element);
+   if (!source || element.srcset || element.parentElement?.tagName === 'PICTURE') return;
+   const url = new URL(source, configuration.host + '/');
+   if (url.origin !== configuration.host) return;
+   url.searchParams.delete('lease');
+   if (element.complete && element.naturalWidth > 0) {
+     imageSizes.set(url.href, element.naturalWidth + ' / ' + element.naturalHeight);
+     return;
+   }
+   const size = imageSizes.get(url.href);
+   if (!size || !element.closest('dialog') || element.hasAttribute('width') || element.hasAttribute('height') || getComputedStyle(element).aspectRatio !== 'auto') return;
+   const ratio = 'auto ' + size;
+   const previous = element.style.aspectRatio, priority = element.style.getPropertyPriority('aspect-ratio');
+   element.style.setProperty('aspect-ratio', ratio, priority);
+   imageRatioHints.set(element, {source, ratio: element.style.aspectRatio, previous, priority});
+ };
+ const rewrite = element => {
+   if (!element.isConnected || element instanceof HTMLScriptElement) return; if (element instanceof HTMLLinkElement && /^(canonical|alternate)$/.test(element.rel)) return;
+   // The shell sizes this frame to its content, so native lazy loading waits for the parent page to scroll each image into view and it pops in late.
+   if (element instanceof HTMLImageElement) { if (element.loading === 'lazy') element.loading = 'eager'; reserveImageSpace(element); element.toggleAttribute('data-instinct-loading', !element.complete); }
+   if (element instanceof HTMLAnchorElement) {
+     try {
+       const url = new URL(element.getAttribute('href') || '', configuration.host + '/');
+       if ((url.origin !== configuration.host && ['https:', 'http:', 'mailto:', 'tel:'].includes(url.protocol)) || fileLink(element)) {
+         element.target = '_blank';
+         element.rel = 'noopener noreferrer';
+       }
+     } catch {}
+   }
+   for (const attribute of ['src', 'href', 'poster']) {
+     if (element instanceof HTMLAnchorElement && attribute === 'href') continue;
+     const value = element.getAttribute(attribute);
+     const current = media.get(element);
+     if (attribute === 'src' && current && value !== current.url && value !== current.source) {
+       if (current.url) URL.revokeObjectURL(current.url); media.delete(element);
+     }
+     if (!value || value.startsWith('#')) continue;
+     const url = new URL(value, configuration.host + '/');
+     if (url.origin !== configuration.host || element instanceof HTMLAnchorElement) continue;
+     if (attribute === 'src' && (element instanceof HTMLMediaElement || element instanceof HTMLSourceElement && element.parentElement instanceof HTMLMediaElement)) {
+       if (current?.source === value) {
+         if (current.url) element.setAttribute('src', current.url);
+         continue;
+       }
+       const pending = {source:value}; media.set(element, pending);
+       void window.fetch(value).then(response => { if (!response.ok) throw new Error('Media unavailable'); return response.blob(); }).then(blob => {
+         if (media.get(element) !== pending || !element.isConnected) return;
+         pending.url = URL.createObjectURL(blob); element.setAttribute('src', pending.url);
+         if (element instanceof HTMLSourceElement) element.parentElement.load();
+       }).catch(() => send('load-failed', null));
+       continue;
+     }
+     const next = assetURL(value);
+     if (value !== next) element.setAttribute(attribute, next);
+   }
+   const srcset = element.getAttribute('srcset');
+   if (srcset && !srcset.includes('data:')) {
+     const next = srcset.split(',').map(candidate => { const [url, ...descriptor] = candidate.trim().split(/\s+/); return [assetURL(url), ...descriptor].join(' '); }).join(', ');
+     if (srcset !== next) element.setAttribute('srcset', next);
+   }
+   const style = element.getAttribute('style');
+   if (style && inlineStyles.get(element)?.style !== style) {
+     const pending = {style}; inlineStyles.set(element, pending);
+     void materializeStyle(style).then(next => {
+       if (inlineStyles.get(element) !== pending || element.getAttribute('style') !== style || !element.isConnected) return;
+       pending.style = next;
+       if (style !== next) element.setAttribute('style', next);
+     }).catch(() => send('load-failed', null));
+   }
+ };
+ // A file link carries the lease only while it is followed: leases expire within a minute, so one written at render time would fail later, and a copied address would hand it on.
+ for (const type of ['click', 'auxclick']) document.addEventListener(type, event => {
+   if (!(event.target instanceof Element)) return;
+   const anchor = event.target.closest('a[href]');
+   if (!anchor) return;
+   rewrite(anchor);
+   const url = fileLink(anchor);
+   if (!url || event.button > 1) return;
+   // The sandbox blocks downloads, so the shell starts them, under the link's download name since an imported file is served under a hashed one.
+   if (/\.(?:csv|zip)$/i.test(url.pathname)) {
+     event.preventDefault();
+     send('download', url.pathname, {name: anchor.getAttribute('download') || null});
+     return;
+   }
+   // The shell renews every forty seconds, so an older lease means renewal stalled, for example while the tab was hidden.
+   // The shell opens the tab and loads it once it holds a fresh lease: under its same-origin opener policy a tab this frame opened would come back without a handle to load it.
+   if (performance.now() - leaseReceived > 45000) {
+     event.preventDefault();
+     send('open', url.pathname + url.hash);
+     return;
+   }
+   // An SVG link has no rewritten target, so it would load the file into this frame.
+   if (!(anchor instanceof HTMLAnchorElement)) {
+     event.preventDefault();
+     window.open(assetURL(url.href), '_blank', 'noopener,noreferrer');
+     return;
+   }
+   const original = anchor.getAttribute('href'), leased = assetURL(url.href);
+   anchor.setAttribute('href', leased);
+   setTimeout(() => { if (anchor.getAttribute('href') === leased) anchor.setAttribute('href', original); });
+ }, true);
+ const releaseMedia = node => {
+   if (!(node instanceof Element) || node.isConnected) return;
+   for (const element of [node, ...node.querySelectorAll('audio,video,source')]) {
+     const current = media.get(element);
+     if (current?.url) {
+       if (element.getAttribute('src') === current.url) element.setAttribute('src', current.source);
+       URL.revokeObjectURL(current.url);
+     }
+     media.delete(element);
+   }
+ };
+ const observer = new MutationObserver(changes => {
+   for (const change of changes) {
+     if (change.type === 'attributes') rewrite(change.target);
+     for (const node of change.addedNodes) if (node instanceof Element) { rewrite(node); node.querySelectorAll('[src],[href],[poster],[srcset],[style]').forEach(rewrite); }
+     change.removedNodes.forEach(releaseMedia);
+   }
+ });
+ observer.observe(document.documentElement, {subtree:true,childList:true,attributes:true,attributeFilter:['src','href','poster','srcset','style']});
+ const imageRetries = new WeakMap();
+ document.addEventListener('load', event => { if (event.target instanceof HTMLImageElement) { reserveImageSpace(event.target); imageRetries.delete(event.target); event.target.removeAttribute('data-instinct-loading'); } }, true);
+ document.addEventListener('error', event => {
+   if (!(event.target instanceof HTMLImageElement)) return;
+   const element = event.target;
+   element.removeAttribute('data-instinct-loading');
+   const failed = new URL(element.currentSrc || element.src, configuration.host + '/');
+   if (failed.origin !== configuration.host) return;
+   const source = new URL(failed); source.searchParams.delete('lease');
+   if (imageRetries.get(element) === source.href) return;
+   imageRetries.set(element, source.href);
+   void (failed.searchParams.get('lease') === lease ? waitForLease() : Promise.resolve()).then(() => {
+     if (!element.isConnected || (element.currentSrc || element.src) !== failed.href || failed.searchParams.get('lease') === lease) return;
+     if (element.parentElement instanceof HTMLPictureElement) element.parentElement.querySelectorAll('source').forEach(rewrite);
+     rewrite(element);
+   });
+ }, true);
+ window.addEventListener('message', event => {
+   const message = event.data;
+   if (!nativeHost && (event.source !== parent || event.origin !== configuration.origin)) return;
+   if (!message || message.source !== 'instinct-shell' || message.channel !== channel) return;
+   if (message.type === 'modal-viewport' && message.value && ['top','bottom','height'].every(key => typeof message.value[key] === 'number' && Number.isFinite(message.value[key]))) {
+     modalViewport = null;
+     for (const key of ['top','bottom','height']) document.documentElement.style.setProperty('--instinct-modal-' + key, message.value[key] + 'px');
+     document.documentElement.setAttribute('data-instinct-modal-viewport', '');
+     if (typeof message.value.open === 'boolean') document.documentElement.setAttribute('data-instinct-modal-ack', '');
+     if (!modalOpen || message.value.open !== false) document.documentElement.removeAttribute('data-instinct-modal-pending');
+   }
+   if (message.type === 'response' && message.value && typeof message.value.id === 'string') {
+     requests.get(message.value.id)?.(message.value.result);
+   }
+   if (message.type === 'lease' && typeof message.value === 'string' && message.value.length <= 2048) {
+     lease = message.value; leaseReceived = performance.now();
+     const callbacks = renewed; renewed = []; callbacks.forEach(callback => callback());
+   }
+   if (message.type === 'route' && typeof message.value === 'string' && message.value.length <= 2048 && message.value.startsWith('/') && !message.value.startsWith('//')) {
+     window.dispatchEvent(new CustomEvent('instinct-route', {detail:message.value}));
+   }
+   if (message.type === 'live' && message.value && typeof message.value === 'object' && typeof message.value.kind === 'string') {
+     for (const listener of [...liveListeners]) listener(message.value);
+   }
+ });
+ // Live Files: the shell holds the stream and forwards each op and focus, and resync when the File must read its live data again; this frame never sees the stream or its ticket. The kit's live store subscribes. For a focus the kit finds the element and reveal reports where it is, so the shell can scroll its page, which is the one scroller.
+ const liveListeners = new Set();
+ // A File that reads its live data gives its first read here while it renders, and ready waits for it, so the first paint already has the data.
+ const liveHolds = [];
+ const live = Object.freeze({
+   subscribe: listener => { liveListeners.add(listener); return () => { liveListeners.delete(listener); }; },
+   hold: read => { if (read && typeof read.then === 'function' && liveHolds.length < 8) liveHolds.push(Promise.resolve(read).catch(() => {})); },
+   reveal: (request, element) => {
+     if (typeof request !== 'number' || !(element instanceof Element)) return;
+     if (nativeHost) {
+       if (typeof element.scrollIntoView === 'function') element.scrollIntoView({behavior:'smooth', block:'center'});
+       return;
+     }
+     const bounds = element.getBoundingClientRect();
+     send('live-reveal', {request, top: Math.max(0, bounds.top + window.scrollY), bottom: Math.max(0, bounds.bottom + window.scrollY)});
+   },
+ });
+ let errorCount = 0;
+ const rejectionMessage = reason => { try { return 'Unhandled rejection: ' + (reason instanceof Error ? reason.message : String(reason)); } catch { return 'Unhandled rejection'; } };
+ window.addEventListener('error', event => { if (++errorCount <= 20) { const message = String(event.message).slice(0,1024); send('diagnostic', message); metric('error', message); } });
+ window.addEventListener('unhandledrejection', event => { if (++errorCount <= 20) { send('diagnostic','Unhandled application promise rejection'); metric('error', rejectionMessage(event.reason)); } });
+ window.instinctFile = Object.freeze({initialRoute: decodeURIComponent((location.hash.slice(1).startsWith('/') && location.hash.slice(1)) || location.pathname || '/'), route: path => {if (typeof path === 'string' && path.startsWith('/') && !path.startsWith('//') && path.length <= 2048) { if (window.parent === window) { if (location.pathname + location.search !== path) history.pushState(null, '', path); } else send('route',path);}}, asset: assetURL, request, live}); if (window.parent === window) window.addEventListener('popstate', () => { window.dispatchEvent(new CustomEvent('instinct-route', {detail: location.pathname + location.search || '/'})); });
+ const loadStyles = async () => {
+   if (!configuration.hasStyles) return;
+   const requested = window.fetch('main.css');
+   // The gateway names the files main.css loads, so they are on their way before the stylesheet has arrived. They are asked for after the script and the stylesheet, which a browser that sends six requests at a time would otherwise hold behind them. The stylesheet waits on these same fetches, and a failed one fails it as before; the catch only keeps that failure from being reported twice.
+   for (const name of configuration.styleAssets || []) styleAsset(new URL(name, configuration.host + '/').href).catch(() => {});
+   const response = await requested;
+   if (!response.ok) throw new Error('Styles unavailable');
+   const css = await materializeStyle(await response.text());
+   const stylesheet = document.createElement('style');
+   stylesheet.textContent = css + '\nbody:has(> #root > .artifact-card){background:transparent}body:has(> #root > .artifact-card)>#root{padding:0}#root>.artifact-card{border-radius:0;box-shadow:none;background:transparent}'; document.head.append(stylesheet);
+ };
+ const waitForContent = async () => {
+   const root = document.getElementById('root');
+   if (!root.hasChildNodes()) await new Promise((resolve, reject) => {
+     const mounted = new MutationObserver(() => {
+       if (root.hasChildNodes()) { clearTimeout(deadline); mounted.disconnect(); resolve(); }
+     });
+     const deadline = setTimeout(() => {
+       mounted.disconnect(); reject(new Error('File did not render within 30 seconds'));
+     }, 30000);
+     mounted.observe(root, {childList:true});
+   });
+   // The wait is short: a slow or lost read must not keep the rest of the File hidden, and its data still arrives when the read returns. The extra turn lets the File render what the read brought.
+   if (liveHolds.length) {
+     await Promise.race([Promise.all(liveHolds), new Promise(resolve => setTimeout(resolve, 1500))]);
+     await new Promise(resolve => setTimeout(resolve));
+   }
+   // Layout starts font loading even while the parent keeps this frame offscreen.
+   root.getBoundingClientRect();
+   const images = [...root.querySelectorAll('img')].filter(image => {
+     const bounds = image.getBoundingClientRect();
+     return bounds.width > 0 && bounds.height > 0 && bounds.bottom > 0 && bounds.top < innerHeight && bounds.right > 0 && bounds.left < innerWidth;
+   });
+   const assets = Promise.all([...styleAssets.values(), document.fonts.ready, ...images.map(image => {
+     image.loading = 'eager';
+     // A missing image must not hide the rest of the file indefinitely.
+     return image.decode().catch(() => {});
+   })]);
+   // Slow media must not keep already-rendered content hidden.
+   await Promise.race([assets, new Promise(resolve => setTimeout(resolve, 500))]);
+ };
+ // A native dialog needs the visible viewport, not the full document height of the expanded frame.
+ let modalOpen = false, modalViewport = null;
+ const reportModal = () => {
+   const open = document.querySelector('dialog:modal') !== null;
+   if (open === modalOpen) return;
+   modalOpen = open;
+   document.documentElement.toggleAttribute('data-instinct-modal-pending', open);
+   if (open && modalViewport === null) modalViewport = window.innerHeight;
+   send('modal', open);
+   if (!open) reportHeight();
+ };
+ if (!nativeHost) new MutationObserver(reportModal).observe(document.documentElement, {subtree:true,childList:true,attributes:true,attributeFilter:['open']});
+ // The trusted shell sizes this frame to its content so one page scroll carries the hero, the card and the file together.
+ let reportedHeight = 0, lastViewport = window.innerHeight, lastHeight = 0, mutated = false, lastSettled = 0, coincidences = 0;
+ // Images, media and fonts that finished, so growth they cause can be told from growth that only follows the viewport.
+ const settledResources = () => {
+   let count = 0;
+   for (const image of document.images) if (image.complete) count++;
+   for (const media of document.querySelectorAll('video, audio')) if (media.readyState > 0) count++;
+   document.fonts.forEach((font) => { if (font.status === 'loaded') count++; });
+   return count;
+ };
+ const reportHeight = () => {
+   // Closing posts across frames; wait for the shell to restore our viewport before measuring viewport-sized content.
+   if (modalOpen || (modalViewport !== null && window.innerHeight !== modalViewport)) return;
+   const restoring = modalViewport !== null;
+   modalViewport = null;
+   const height = Math.ceil(document.getElementById('root').getBoundingClientRect().bottom + window.scrollY);
+   const viewportDelta = window.innerHeight - lastViewport, heightDelta = height - lastHeight;
+   const settled = settledResources(), contentChanged = !restoring && (mutated || settled !== lastSettled);
+   lastViewport = window.innerHeight; lastHeight = height; mutated = false; lastSettled = settled;
+   // Content sized in viewport units grows with the frame the shell just resized; reporting that would resize it again without end.
+   // Growth that lands with a change of the File's own, such as a DOM change or a finished image, font or video, is reported, up to
+   // three resizes in a row so content that changes on every frame cannot keep growing the frame.
+   const tracksViewport = viewportDelta > 0 && heightDelta > 0 && heightDelta <= viewportDelta;
+   if (viewportDelta !== 0 && !tracksViewport) coincidences = 0;
+   if (tracksViewport && (!contentChanged || ++coincidences > 3)) { reportedHeight = height; return; }
+   if (height === reportedHeight) return;
+   reportedHeight = height;
+   send('height', height);
+ };
+ const watchHeight = () => {
+   new MutationObserver(() => { mutated = true; }).observe(document.getElementById('root'), {subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['class','style','hidden']});
+   new ResizeObserver(reportHeight).observe(document.getElementById('root'));
+   window.addEventListener('resize', reportHeight);
+   reportHeight();
+ };
+ let scriptAttempts = 0;
+ const loadScript = () => {
+   const script = document.createElement('script');
+   script.src = assetURL('main.js'); script.crossOrigin = 'anonymous';
+   script.onload = () => { void waitForContent().then(() => { if (document.documentElement.hasAttribute('data-instinct-full-screen')) send('full-screen', null); send('ready', null); metric('ready'); if (!nativeHost) watchHeight(); }).catch(() => send('load-failed', null)); };
+   script.onerror = () => { script.remove(); if (++scriptAttempts < 3) setTimeout(loadScript, 1000 * scriptAttempts); else send('load-failed', null); };
+   document.body.append(script);
+ };
+ const preload = document.createElement('link');
+ preload.rel = 'preload'; preload.as = 'script'; preload.crossOrigin = 'anonymous'; preload.href = assetURL('main.js');
+ document.head.append(preload);
+ void loadStyles().then(loadScript).catch(() => send('load-failed', null));
+ send('handshake', null);
+ if (!nativeHost) send('modal-viewport', null);
+})();</script></body></html>

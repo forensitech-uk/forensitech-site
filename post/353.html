@@ -1,0 +1,389 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=fbe484e1-7c8a-4737-a63e-6c4ef4ace6f5
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. --><meta name="viewport" content="width=device-width,initial-scale=1"><title>Blast Loading Effects on RC Buildings: Forensic Assessment | Forensitech</title><meta name="description" content="Committee Briefing When an explosion occurs near or inside a reinforced concrete building, the damage can range from shattered windows to the total..."><link rel="canonical" href="https://forensitech.co.uk/post/353"><meta property="og:type" content="article"><meta property="og:site_name" content="Forensitech"><meta property="og:title" content="Blast Loading Effects on RC Buildings: Forensic Assessment | Forensitech"><meta property="og:description" content="Committee Briefing When an explosion occurs near or inside a reinforced concrete building, the damage can range from shattered windows to the total..."><meta property="og:url" content="https://forensitech.co.uk/post/353"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Blast Loading Effects on RC Buildings: Forensic Assessment", "inLanguage": "en", "mainEntityOfPage": "https://forensitech.co.uk/post/353", "publisher": {"@type": "Organization", "name": "FORENSITECH LTD", "url": "https://forensitech.co.uk"}, "image": "https://forensitech.co.uk/post-img/post-353.jpg"}</script><meta property="og:image" content="https://forensitech.co.uk/post-img/post-353.jpg"><link rel="alternate" hreflang="en" href="https://forensitech.co.uk/post/353"><link rel="alternate" hreflang="ar" href="https://forensitech.co.uk/ar/post/353"><link rel="alternate" hreflang="x-default" href="https://forensitech.co.uk/post/353"></head><body><div id="root"><nav><a href="/">Home</a> | <a href="/library">Library</a> | <a href="/services">Services</a> | <a href="/case-studies">Case studies</a> | <a href="/about">About</a> | <a href="/contact">Contact</a></nav><article><h1>Blast Loading Effects on RC Buildings: Forensic Assessment</h1><img src="/post-img/post-353.jpg" alt="Blast Loading Effects on RC Buildings: Forensic Assessment" width="800"><p>Committee Briefing</p><p>When an explosion occurs near or inside a reinforced concrete building, the damage can range from shattered windows to the total collapse of the structure — sometimes within seconds. Forensic structural engineers are called in after these events to answer critical questions: which structural members failed, why did they fail, and could the collapse have been prevented? Understanding how blast waves load buildings, how failure propagates, and how to systematically assess the damage is essential for improving building codes, guiding emergency response, and designing more resilient structures in the future.</p><h2>Blast Wave Physics: What Happens to a Building in an Explosion</h2><p>An explosion releases energy so rapidly that the surrounding air is compressed into a high-pressure wave — a <strong>blast wave</strong> — that propagates outward from the detonation point at supersonic speed. Understanding the shape and magnitude of this wave is the starting point for every forensic blast investigation.</p><h3>The Pressure-Time History</h3><p>The key descriptor of a blast wave is its <strong>pressure-time history</strong> at any given point. This curve has a characteristic shape: pressure rises almost instantaneously to a peak, then decays back to ambient over a short <em>positive phase</em>, followed by a sub-ambient <em>negative phase</em>. Four parameters define the engineering significance of this curve:</p><ul><li><strong>Peak side-on (incident) overpressure, Pso:</strong> The pressure measured in the free air away from any reflecting surface. Think of it as the raw strength of the wave. At 10 m from a 100 kg TNT equivalent charge, Pso is approximately 1,000–1,500 kPa (145–218 psi) — roughly 10 times atmospheric pressure.</li><li><strong>Reflected pressure, Pr:</strong> When a blast wave strikes a surface head-on, the wave cannot pass through and the pressure amplifies dramatically. For typical blast scenarios, Pr = 2 to 13 × Pso. This reflected pressure is what the building facade actually experiences, and it is the governing load in most RC structural assessments. UFC 3-340-02 provides Kingery-Bulmash polynomial equations and CONWEP chart solutions that relate charge weight (in kg TNT equivalent) and scaled distance (Z = R / W^{1/3}, where R is standoff in meters and W is charge weight in kg) to Pr and all associated parameters.</li><li><strong>Positive phase duration, t+:</strong> How long the overpressure lasts. For vehicle-borne improvised explosive devices (VBIEDs), t+ typically ranges from 5 to 50 milliseconds — far shorter than the natural period of most structural members (50–300 ms). This short duration has profound structural implications, discussed below.</li><li><strong>Positive impulse, I+:</strong> The area under the pressure-time curve during the positive phase, with units of kPa·ms or psi·ms. Impulse is arguably the most important parameter for structural response because it represents the total momentum transferred to the structure. A member may survive a high peak pressure if the duration is extremely short (low impulse), but fail under a moderate pressure sustained for longer.</li></ul><h3>Impulse-Dominated vs. Quasi-Static Response</h3><p>Structural engineers classify blast response using the ratio of the load duration (t+) to the member's natural period (Tn). When t+/Tn &lt; 0.1, the response is <strong>impulsive</strong> — the load is over before the structure has moved appreciably, and impulse alone governs. When t+/Tn &gt; 10, the response is <strong>quasi-static</strong>. Most RC building columns and slabs fall in the <strong>dynamic</strong> transition zone (0.1 &lt; t+/Tn &lt; 10), where both peak pressure and impulse matter. This is why pressure-impulse (P-I) diagrams — iso-damage curves on a log-log plot of peak pressure versus impulse — are the standard forensic tool for back-calculating probable charge size from observed damage patterns.</p><h3>Strain-Rate Effects and the Dynamic Increase Factor (DIF)</h3><p>Blast loads are applied in microseconds to milliseconds, which means material strain rates are orders of magnitude higher than in static testing. Concrete and steel are both strain-rate sensitive: they appear stronger under rapid loading. To account for this, forensic and design calculations apply a <strong>Dynamic Increase Factor (DIF)</strong> to static material strengths. Per UFC 3-340-02 and ASCE/SEI 59-22:</p><ul><li>Concrete in <strong>compression</strong>: DIF ≈ 1.25 (25% apparent strength increase)</li><li>Concrete in <strong>tension/spall</strong>: DIF ≈ 1.50 (50% increase — tension is more rate-sensitive)</li><li>Reinforcing steel at <strong>yield</strong>: DIF ≈ 1.20</li></ul><p>Forensic engineers must apply DIFs carefully: using static material strengths in a back-calculation will overestimate the charge size required to cause observed damage. Conversely, ignoring DIFs in a forward design analysis is non-conservative.</p><h3>Near-Field vs. Far-Field: When Charts Are Not Enough</h3><p>The Kingery-Bulmash / CONWEP charts are validated for <strong>far-field, hemispherical surface bursts</strong>. In near-field conditions — roughly Z &lt; 1.0 m/kg^{1/3} — the blast wave is still forming, and the simplified polynomial equations can significantly underestimate local pressures and impulse. For forensic cases involving contact or near-contact charges, <strong>Computational Fluid Dynamics (CFD)</strong> analysis using validated hydrocodes (e.g., AUTODYN, LS-DYNA with ALE formulation) is required to accurately reconstruct the loading. ASCE/SEI 59-22 explicitly flags near-field uncertainty as a limitation of simplified methods.</p><h3>The Murrah Building: Reconstructing the Blast Load</h3><p>In the April 1995 Oklahoma City bombing, a truck bomb containing approximately <strong>1,814 kg (4,000 lb) TNT equivalent</strong> was detonated approximately 4.5 m (15 ft) from the north face of the Alfred P. Murrah Federal Building — a scaled distance of roughly Z = 0.38 m/kg^{1/3}. This is deep in the near-field regime. Post-event forensic analyses estimated reflected pressures on the building facade exceeding <strong>70,000 kPa (10,000 psi)</strong> at the closest column, with positive phase durations of approximately 5–8 ms. These extreme but short-duration loads were sufficient to cause direct shear failure (punching and flexural-shear) of the ground-level transfer girder and the columns it supported — triggering the progressive collapse sequence described in Section 2.</p><table><thead><tr><th>Scaled Distance Z (m/kg^1/3 )</th><th>Standoff R (m)</th><th>Peak Reflected Pressure Pr (kPa)</th><th>Positive Impulse I+ (kPa·ms)</th><th>Positive Duration t+ (ms)</th><th>Typical RC Structural Response</th></tr></thead><tbody><tr><td>0.5</td><td>2.3</td><td>&gt;50,000</td><td>&gt;10,000</td><td>~2–4</td><td>Direct shear/breach of columns and slabs; catastrophic local failure; spall on reverse face</td></tr><tr><td>1.0</td><td>4.6</td><td>~15,000–25, 000</td><td>~3,000–6, 000</td><td>~4–8</td><td>Column shear failure; severe flexural cracking; punching shear in slabs; exposed rebar</td></tr><tr><td>2.0</td><td>9.3</td><td>~2,000–5,00 0</td><td>~500–1,50 0</td><td>~8–15</td><td>Heavy flexural damage to beams/slabs; cover spall; significant cracking; repairable with major work</td></tr><tr><td>3.0</td><td>14.0</td><td>~500–1,500</td><td>~150–400</td><td>~12–20</td><td>Moderate cracking; cover spall in high-pressure zones; windows destroyed; minor structural capacity loss</td></tr><tr><td>5.0</td><td>23.2</td><td>~100–300</td><td>~30–80</td><td>~20–35</td><td>Window breakage; minor cosmetic cracking; no significant structural damage to RC members</td></tr></tbody></table><p><em>Note: Values are approximate, based on Kingery-Bulmash equations as implemented in UFC 3-340-02. Near-field values (Z &lt; 1.0) should be confirmed with CFD analysis. Structural response descriptions assume conventional RC construction without blast-specific detailing.</em></p><h2>Progressive Collapse: When One Failure Triggers Many</h2><p>A well-designed building can absorb the loss of one or even several structural members without collapsing — but only if it has been designed with that possibility in mind. Most conventional RC buildings built before the mid-2000s were not. The result, as demonstrated catastrophically in Oklahoma City, is <strong>progressive collapse</strong>: a chain reaction in which the failure of one member overloads adjacent members, causing them to fail in turn, until a disproportionate portion of the building has collapsed relative to the initiating damage.</p><h3>The Mechanics of Progressive Collapse</h3><p>When a blast wave removes or severely damages a load-bearing column, the gravity loads that column was carrying — typically 500 to 2,000 kN per floor in a mid-rise RC frame — must be redistributed instantaneously to adjacent structure. The adjacent beams, columns, and connections must absorb this transferred load. If they lack sufficient strength or ductility to do so, they fail, transferring their loads further outward in a cascading sequence. The failure mode is typically one of three types:</p><ul><li><strong>Beam/slab flexural failure:</strong> The beam spanning over the missing column develops large deflections, eventually reaching its plastic rotation capacity. If the reinforcement is not continuous through the support, the beam simply drops.</li><li><strong>Punching shear failure at slab-column connections:</strong> As the slab attempts to span a larger area, punching shear forces at remaining columns can exceed capacity, causing the slab to drop off — sometimes pulling down multiple floors simultaneously (the 'pancake' collapse).</li><li><strong>Connection pull-out and catenary failure:</strong> As deflections increase, beams transition from flexural to <strong>catenary action</strong> — essentially acting as tension cables. This can be beneficial if connections are detailed to resist the large tensile forces developed, but in conventionally detailed frames, rebar splices and hooks pull out before catenary action can fully develop.</li></ul><h3>The Alternate Path Method</h3><p>The primary analytical framework for assessing progressive collapse vulnerability — both in design and in post-event forensic work — is the <strong>Alternate Path (AP) method</strong>, codified in <strong>UFC 4-023-03</strong> (Design of Buildings to Resist Progressive Collapse) and the <strong>GSA Progressive Collapse Guidelines (2016)</strong>. The concept is deceptively simple: remove a column (or wall segment) from the structural model and verify that the remaining structure can carry the tributary gravity loads through an alternate load path. The method is charge-size agnostic — it does not matter whether the column was removed by a bomb, a vehicle impact, or a gas explosion. What matters is whether the structure can bridge the gap.</p><p>UFC 4-023-03 defines three tiers of analysis with increasing rigor:</p><ol><li><strong>Linear Static Procedure (LSP):</strong> The removed-column tributary load is applied as a static load amplified by a <strong>Dynamic Increase Factor of 2.0</strong> (to approximate dynamic effects of sudden column loss). Demand-capacity ratios (DCRs) are checked against limits. LSP is appropriate for initial screening and low-protection buildings. It tends to be conservative.</li><li><strong>Nonlinear Static Procedure (NSP):</strong> A pushdown analysis — the gravity load above the removed column is incrementally increased until the structure either finds a stable alternate path or members fail progressively. Material and geometric nonlinearity are included. Acceptance is defined by component rotation limits (plastic hinge rotation capacities per ASCE 41).</li><li><strong>Nonlinear Dynamic Procedure (NDP):</strong> The column is instantaneously removed in a time-history analysis. Dynamic amplification is captured explicitly. NDP is required for the highest protection categories and for forensic reconstruction of actual collapse sequences. It is computationally intensive but provides the most realistic picture of how the collapse propagated.</li></ol><p>For forensic investigations, the NDP is often used in reverse: engineers model the structure as-built (not as-designed, accounting for documented construction deficiencies), apply the reconstructed blast loads, remove damaged members sequentially as their capacities are exceeded, and compare the predicted collapse geometry with field observations. Agreement between predicted and observed collapse extent validates the forensic model.</p><h3>Tie Force Requirements and Continuity</h3><p>UFC 4-023-03 also specifies prescriptive <strong>tie force requirements</strong> — minimum tensile forces that must be developable across floor systems and at column connections — to ensure a baseline level of robustness. These tie forces are what enable catenary action. <strong>ACI 318</strong> continuity requirements (continuous bottom reinforcement through supports, integrity reinforcement in two-way slabs) serve a similar function for civilian buildings, though they were not mandatory under ACI 318-71, the edition in force when the Murrah Building was designed. The GSA 2016 guidelines specify acceptance criteria for both linear and nonlinear AP analyses, including maximum allowable Demand-Capacity Ratios (DCR ≤ 2.0 for linear procedures in typical bays) and rotation limits for nonlinear hinge models.</p><h3>The Murrah Building: A Case Study in Progressive Collapse</h3><p>The Alfred P. Murrah Federal Building, a nine-story RC frame completed in 1977, was designed under <strong>ACI 318-71</strong> for gravity and wind loads only — no seismic detailing, no blast provisions, no progressive collapse considerations. The structural system featured a third-floor transfer girder spanning approximately 12 m (40 ft) that supported three upper-story columns. The blast directly destroyed <strong>column G20</strong> at ground level. The transfer girder, losing one of its three supports, failed in flexure and shear within milliseconds. The three upper-story columns supported by the transfer girder then lost their support simultaneously, triggering collapse of approximately <strong>one-third of the building floor plates</strong> across nine stories — 168 deaths resulted.</p><p>Post-event analyses conducted by ASCE and referenced by NIST found that had the building incorporated <strong>seismic-level ductile detailing</strong> — continuous rebar through joints, closed stirrups, adequate splice lengths — the transfer girder and adjacent bays might have developed sufficient catenary action to arrest or limit the collapse. This finding directly influenced the development of UFC 4-023-03 and the GSA guidelines, and NIST formally noted that seismic detailing techniques substantially improve resistance to both blast-induced and gravity-triggered progressive collapse. The Murrah collapse remains the definitive case study illustrating that <strong>progressive collapse is the primary killer in building blast events</strong> — not the direct effects of the explosion itself.</p><h2>Forensic Investigation Program: How Engineers Assess Blast Damage</h2><p>A forensic blast investigation is not simply a damage survey — it is a structured engineering reconstruction that must answer specific questions: What loads were applied? What were the actual material properties at the time of the event? Which members failed first? Is the remaining structure safe to enter? Can it be repaired? Each phase of the investigation is designed to feed the next, building toward a defensible structural model and damage classification.</p><h3>Phase 1: Pre-Investigation and Safety Screening</h3><p>Before any engineer enters a blast-damaged structure, a <strong>rapid visual assessment</strong> is conducted from outside the collapse zone to identify immediate life-safety hazards: partial collapses, unsupported floor slabs, leaning walls, and fire or chemical hazards. This is not a detailed structural assessment — it is a binary safe/unsafe determination. Temporary shoring is installed where required before the detailed investigation team enters. ASCE/SEI 59-22 and FEMA 426 both emphasize that the investigation team must include a licensed structural engineer experienced in blast effects; general structural inspectors without blast-specific training are not qualified to interpret blast damage patterns.</p><h3>Phase 2: Document Collection and Pre-Event Baseline</h3><p>The forensic team collects all available pre-event documentation: original structural drawings and specifications, as-built records, prior inspection reports, material certifications, and any evidence of prior modifications. This baseline is critical because forensic analysis requires the <em>actual</em> structural configuration and material properties — not assumed design values. In many older buildings (like the Murrah Building, designed under ACI 318-71), actual concrete compressive strengths may differ significantly from specified values, and rebar splices may not comply with current continuity requirements.</p><h3>Phase 3: Systematic Damage Mapping</h3><p>The field investigation proceeds systematically from the perimeter inward, following the pressure gradient from highest to lowest blast exposure. Damage is documented using:</p><ul><li><strong>High-resolution photogrammetry and LiDAR scanning:</strong> These tools create millimeter-accurate 3D point clouds of the damaged structure. Photogrammetry from drone-mounted cameras can safely document inaccessible zones. LiDAR provides geometric data on residual deformations — column sway, slab deflection, joint rotation — that directly feed the structural model. Comparing the post-blast 3D model with the pre-event BIM or CAD drawings quantifies permanent deformations.</li><li><strong>Crater analysis:</strong> The dimensions of any ground crater (diameter, depth, shape) are analyzed using empirical equations to back-calculate charge weight and burial depth. This is one of the primary tools for charge characterization in forensic investigations.</li><li><strong>Debris field mapping:</strong> The distribution and trajectory of structural fragments (spalled concrete, rebar, facade elements) provides information about blast direction, column failure sequence, and collapse dynamics.</li></ul><h3>Phase 4: Non-Destructive Testing (NDT)</h3><p>NDT methods interrogate the condition of structural members without removing or destroying them. Each method answers different questions and has specific limitations. The table below summarizes the principal NDT techniques used in blast forensic investigations:</p><table><thead><tr><th>Method</th><th>Standard</th><th>What It Answers</th><th>Key Limitations</th></tr></thead><tbody><tr><td><strong>Visual Inspection + Crack Mapping</strong></td><td>ACI 201.1R; ASCE/SEI 59-22</td><td>Crack patterns (flexural vs. shear vs. blast radial), spall extent, rebar exposure, joint condition, overall damage distribution</td><td>Surface only; does not detect internal damage; requires experienced blast interpreter — crack patterns from blast differ from seismic or overload cracks</td></tr><tr><td><em>*Photogrammetry / LiDAR</em> *</td><td>No single ASTM standard ; ASCE/SEI 59-22 guidance</td><td>Permanent deformations, residual geometry, collapse extent, 3D damage mapping; enables comparison with pre-event geometry</td><td>Requires line-of-sight; debris and dust reduce accuracy; does not provide material condition data</td></tr><tr><td><em>*Ultrasonic Pulse Velocity (UPV)</em> *</td><td>ASTM C597</td><td>Internal cracking and delamination (reduced velocity = damaged concrete); relative uniformity of concrete across a member; gross quality assessment</td><td>NOT a direct compressive strength test; velocity is affected by moisture, aggregate type, rebar proximity, and member geometry; requires calibration against cores for strength correlation</td></tr><tr><td><strong>Half - Cell Potential</strong></td><td>ASTM C876</td><td>Probability of active corrosion in blast-exposed rebar (newly exposed bars are at high short-term corrosion risk due to loss of alkaline cover environment)</td><td>Requires electrical contact with rebar; readings affected by moisture, carbonation, and chlorides; not a corrosion rate measurement — only indicates probability</td></tr><tr><td><em>*Ground Penetrating Radar (GPR)</em> *</td><td>ASTM D6432; ACI 228.2R</td><td>Rebar location and cover depth; delamination detection; void identification behind surfaces; confirms as-built vs. drawing rebar layout</td><td>Resolution degrades beyond ~400 mm depth in RC; heavily congested rebar can obscure deeper features; interpretation requires skilled operator</td></tr><tr><td><strong>Rebound Hammer (Schmidt Hammer )</strong></td><td>ASTM C805</td><td>Rapid comparative surface hardness mapping; identifying zones of degraded surface concrete</td><td>Very surface-sensitive (top ~30 mm); highly variable (±25%); affected by surface moisture, carbonation, and finish; must be correlated with cores — not used in isolation for blast investigations</td></tr><tr><td><strong>Impact-Echo</strong></td><td>ASTM C1383</td><td>Thickness of concrete sections; detection of delamination, voids, and honeycombing within members</td><td>Requires access to one surface; interpretation is complex in geometrically irregular blast-damaged zones; limited depth resolution</td></tr><tr><td><strong>Pull - Off (Bond) Test</strong></td><td>ASTM C1583</td><td>Tensile bond strength of concrete substrate or repair interface; critical for assessing whether patch repair materials will bond adequately to blast-damaged substrate</td><td>Small test area (50–75 mm diameter core); highly variable; testing must be representative of the full repair zone</td></tr></tbody></table><h3>Phase 5: Destructive Testing</h3><p><strong>Concrete core extraction (ASTM C42/C42M)</strong> is the definitive method for determining residual compressive strength of blast-damaged RC members. Cores of 75 mm or 100 mm diameter are extracted from undamaged reference zones and from blast-affected zones at varying distances from the epicenter. The ratio of damaged-zone core strength to reference-zone strength provides a direct measure of blast-induced material degradation. Cores should be extracted at a minimum of 3 diameters from any rebar and at least 50 mm from the nearest free surface. Length-to-diameter ratios must be corrected per ASTM C42 Table 1 when the full L/D = 2.0 cannot be achieved in thin members. In a comprehensive forensic program, core results are used to calibrate the UPV correlation — converting relative velocity measurements across the whole structure into estimated strength maps.</p><p><strong>Rebar sampling</strong> may also be conducted where exposed rebar is accessible, submitting samples for tensile testing to verify yield and ultimate strength, and for metallurgical analysis to confirm bar grade and identify any evidence of blast-induced metallurgical change (rare, but relevant in near-contact scenarios).</p><h3>Phase 6: Structural Model Calibration and Residual Capacity Analysis</h3><p>All field data — geometry, material strengths, damage classification, member condition — are integrated into a calibrated finite element or SDOF model. The blast loads reconstructed from crater analysis, P-I diagram back-calculation, and/or CFD are applied to the as-built (pre-event) model to verify that the predicted damage matches the observed damage. Once calibrated, the model is used in its damaged state to perform a <strong>residual capacity analysis</strong>: what load-carrying capacity remains in each member, and does the damaged structure have sufficient reserve capacity to remain standing under service gravity loads while repairs are made?</p><h2>Damage Classification and Repair Decisions</h2><p>Once the field investigation and testing program are complete, every structurally significant element in the affected zone is assigned a <strong>damage class</strong> — a standardized descriptor of its condition and residual load-carrying capacity. The damage classification system provides a common language between forensic engineers, building owners, emergency managers, and insurers, and directly governs repair strategy decisions.</p><h3>The Five-Class Damage Classification System</h3><p>The classification system below is synthesized from UFC 3-340-02, ASCE/SEI 59-22, and established forensic practice. It spans from undamaged to complete structural failure:</p><table><thead><tr><th>Damage Class</th><th>Descr iptor</th><th>Observed Indicators</th><th>Residual Structural Capacity</th><th>Immediate Action</th></tr></thead><tbody><tr><td><strong>Class 0</strong></td><td>No Structural Damage</td><td>Cosmetic cracking only (hairline cracks, w &lt; 0.2 mm); no spall; windows broken but no facade damage; rebar fully encased</td><td>~100% — no measurable capacity reduction</td><td>Document and monitor; cosmetic repair only; no structural intervention required</td></tr><tr><td><strong>Class 1</strong></td><td>Minor Repairable Damage</td><td>Cover spall in localized zones; distributed flexural cracking (w = 0.2–1.0 mm); no rebar buckling or fracture; no shear cracking; member maintains alignment</td><td>~80–95% — minor reduction; structural integrity maintained</td><td>Shore if access required; patch spalled zones; crack injection; member can remain in service during repair with monitoring</td></tr><tr><td><strong>Class 2</strong></td><td>Significant Local Damage</td><td>Extensive spall; exposed and possibly bent (but not buckled) rebar; shear cracking (diagonal cracks at &gt;45°); punching cone initiation at slab-column connections; crushing of concrete in compression zones; member deflection visible but &lt;L/50</td><td>~40–75% — significant reduction; member may remain stable under reduced load</td><td>Immediate temporary shoring required; member must be taken out of service; detailed residual capacity analysis needed before any reload</td></tr><tr><td><strong>Class 3</strong></td><td>Severe Damage / Load Path Compromised</td><td>Rebar buckled, fractured, or fully exposed over significant length; full-depth cracking; column or wall has partially lost cross-section; joint failure; slab partially collapsed or hanging; member deflection &gt;L/50; loss of support continuity</td><td>&lt;25% — member has lost primary load-carrying function; load path is compromised</td><td>Do not enter without shoring entire tributary zone; emergency shoring and progressive collapse assessment of remaining structure required; demolition of member likely</td></tr><tr><td><strong>Class 4</strong></td><td>Collapse / Global Instability</td><td>Member fully failed (column stump, dropped slab); progressive collapse ongoing or residual; debris pile; surviving structure shows signs of redistribution overload (cracking/deflection in adjacent members)</td><td>Zero (failed member) — adjacent structure may be overloaded</td><td>Exclusion zone; search and rescue operations; no re-entry; emergency structural stabilization of adjacent structure if accessible; demolition planning</td></tr></tbody></table><h3>Repair Strategies by Damage Class</h3><p>Damage classification drives repair decisions. The fundamental engineering question for each damaged member is: can its load-carrying capacity be adequately restored, and at what cost relative to replacement? The following strategies are matched to damage class:</p><h4>Class 0 — Cosmetic Repair</h4><p>Hairline cracks are sealed with low-viscosity epoxy injection (per ICRI Guideline 310.3) or surface-applied penetrating sealers where crack widths are below the threshold for injection (&lt;0.1 mm). Spalled finishes are replaced. No structural analysis beyond confirming the Class 0 classification is required. Timeline: days to weeks.</p><h4>Class 1 — Patch Repair and Crack Injection</h4><p>Cover spall is repaired using polymer-modified cementitious patch mortars (e.g., conforming to ASTM C928) applied over prepared substrate confirmed to have adequate tensile bond strength by pull-off testing per ASTM C1583 (&gt;1.4 MPa minimum, typically). Active cracks (&gt;0.3 mm) are injected with structural epoxy (ASTM C881). The exposed rebar, if corroding, is treated with corrosion inhibitor or zinc-rich primer before patching. Member returns to full service after repair completion. Timeline: weeks to 1–2 months.</p><h4>Class 2 — Structural Repair: Jacketing or Section Enlargement</h4><p>Class 2 members have lost a meaningful fraction of their cross-section or structural continuity. Repair requires restoring or exceeding original capacity. Two primary options exist:</p><ul><li><strong>Reinforced concrete jacketing:</strong> A new RC shell (typically 75–150 mm thick) is cast around the existing damaged member. New longitudinal bars and ties are anchored into adjacent structure. Jacketing effectively creates a larger member with increased axial, flexural, and shear capacity. It is bulky, disrupts floor-to-ceiling clearances, and requires formwork. For blast-damaged columns, jacketing can increase capacity by 30–100% depending on jacket dimensions. Per ACI 318, the interface between old and new concrete must be roughened and treated with a bonding agent or reinforced with dowels.</li><li><strong>FRP (Fiber-Reinforced Polymer) wrapping:</strong> Carbon or glass FRP sheets or pre-cured shells are bonded to the prepared surface of the damaged member using structural epoxy. FRP confinement is highly effective for <strong>circular columns</strong> — it increases both compressive strength and ductility by providing continuous lateral confinement pressure. For rectangular columns, the confinement efficiency is reduced at corners (corner radius ≥ 15 mm required for effective FRP confinement). FRP is faster and less disruptive than jacketing but cannot add flexural capacity to beams without bonding FRP longitudinally to the tension face (externally bonded EB-FRP, ACI 440.2R). FRP is also not suitable where temperatures regularly exceed 60°C or where long-term UV or chemical exposure is likely without protective coatings.</li></ul><p>The choice between jacketing and FRP wrapping depends on access, clearance constraints, required capacity increase, and cost. Both require thorough substrate preparation (ICRI CSP 6–9 surface profile for FRP bonding; mechanical roughening for jacketing) confirmed by pull-off testing.</p><h4>Class 3 — Member Replacement or Supplemental Structural System</h4><p>Class 3 members have lost their primary load-carrying function. Repair — in the sense of restoring the original member — is generally not feasible or economical. The options are:</p><ul><li><strong>Member replacement:</strong> The failed member (column, wall panel, beam) is replaced in kind after installing temporary shoring to carry loads during demolition and reconstruction. New member must be detailed to current code requirements (ACI 318 current edition), which typically means improved ductile detailing relative to the original. This is the preferred option where geometry permits.</li><li><strong>Supplemental structural system:</strong> Where replacement is impractical (e.g., the failed column is in an occupied space that cannot be cleared, or the geometry is too congested), a new supplemental load path is introduced — an additional column, a steel post-tensioned transfer beam, or a new shear wall. This is design-intensive and requires full progressive collapse re-analysis of the modified structural system.</li></ul><h4>Class 4 — Demolition</h4><p>Where Class 4 damage (collapse) has affected a significant portion of the structural system — particularly involving transfer structures, multiple column losses, or foundation damage — the economic and technical case for repair collapses alongside the building. Demolition and reconstruction is typically the outcome. The forensic investigation findings directly inform the demolition sequencing: understanding which remaining members are overloaded and in which direction the residual structure is likely to fail is critical for planning safe controlled demolition and protecting adjacent structures. The Murrah Building, with approximately one-third of its floor plates collapsed and the remaining two-thirds severely overloaded by the redistribution of gravity loads, was demolished in the weeks following the attack.</p><h3>Post-Repair Verification and Monitoring</h3><p>Regardless of repair class, all structural repairs to blast-damaged buildings should be subject to a formal <strong>quality assurance program</strong> including: inspection of substrate preparation before patching/jacketing; concrete core testing of new concrete (ASTM C42) at 28 days; pull-off testing of repair interfaces (ASTM C1583); and, for significant repairs, long-term structural health monitoring (strain gauges, tiltmeters, crack gauges) to confirm that the repaired members are performing as modeled. ASCE/SEI 59-22 Section 7 addresses post-repair assessment requirements for blast-hardened buildings.</p><p>Key Takeaway</p><p>The Oklahoma City bombing demonstrated conclusively that even a single column loss can trigger progressive collapse in conventionally designed RC buildings — a building does not need to be directly destroyed by a blast to collapse catastrophically. Forensic assessment using structured damage classification, calibrated NDT programs, and residual capacity analysis allows engineers to make defensible decisions about repair, demolition, and code improvement. The most important lesson is that redundancy, ductile detailing, and adequate continuity — not just blast-hardening of individual members — are what separate a building that survives from one that collapses.</p><h2>References &amp; Standards Cited</h2><table><thead><tr><th>Document</th><th>Publi sher</th><th>Relevance</th></tr></thead><tbody><tr><td>ASCE/SEI 59-22</td><td>ASCE</td><td>Blast protection of buildings — threat parameters, load definitions, assessment requirements</td></tr><tr><td>UFC 3-340-02</td><td>U.S. DoD</td><td>Structures to resist accidental explosions — blast load parameters, SDOF methods, spall/breach criteria</td></tr><tr><td>UFC 4-023-03 (Change 4, 2024)</td><td>U.S. DoD</td><td>Progressive collapse resistance — Alternate Path method, tie forces, column removal acceptance criteria</td></tr><tr><td>GSA Progressive Collapse Guidelines (Rev. 1, 2016)</td><td>U.S. GSA</td><td>AP procedures for civilian federal buildings — linear/nonlinear procedures, acceptance criteria</td></tr><tr><td>FEMA 426 / BIPS-06 (2011)</td><td>FEMA / DHS</td><td>Reference manual to mitigate terrorist attacks — blast theory, performance objectives, stand-off guidance</td></tr><tr><td>FEMA 452 (2005)</td><td>FEMA</td><td>Risk assessment methodology — threat characterization, vulnerability analysis, mitigation selection</td></tr><tr><td>EN 1991-1-7:2006 (Eurocode 1, Part 1-7)</td><td>CEN</td><td>Accidental actions including internal explosions and impact; robustness requirements</td></tr><tr><td>ACI 318-19</td><td>ACI</td><td>Building Code for Structural Concrete — continuity and integrity provisions relevant to progressive collapse</td></tr><tr><td>ASTM C42/C42M</td><td>ASTM</td><td>Standard for obtaining and testing drilled cores — residual compressive strength</td></tr><tr><td>ASTM C597</td><td>ASTM</td><td>Ultrasonic pulse velocity through concrete — internal damage screening</td></tr><tr><td>ASTM C876</td><td>ASTM</td><td>Half-cell potential of reinforcing steel — corrosion activity assessment</td></tr><tr><td>ASTM C1583/C1583M</td><td>ASTM</td><td>Pull-off tensile strength test — repair bond integrity verification</td></tr><tr><td>Lew et al. (ASCE JSEE, 1998) — Murrah Building Forensic Papers</td><td>ASCE Journal</td><td>Peer-reviewed forensic investigation of the 1995 Oklahoma City bombing — blast yield, progressive collapse</td></tr></tbody></table><p>Forensic Structural Engineering Series</p><p>Technically authenticated posts on structural condition assessment — RC &amp; Steel structures</p>[[IMGFILE:post-353.jpg|img-353.jpg]]</article><p><a href="/post/352">Previous article</a> | <a href="/library">All articles</a> | <a href="/post/354">Next article</a></p></div><script>const configuration={"documents":["assets/2D7EQHMN.jpg","assets/2L3TNOC4.woff2","assets/3XFOYUCL.jpg","assets/6HBTCF3E.woff2","assets/6SLPSXEH.jpg","assets/7UAGB34N.woff2","assets/AE2YLK5C.jpg","assets/BJGBVURS.jpg","assets/D2R2RAH2.jpg","assets/DCUCO6EG.woff2","assets/DYXVC6JC.jpg","assets/E34RMFMI.woff2","assets/E6V57EIK.jpg","assets/EDUFJISK.woff2","assets/ESVYJHOG.woff2","assets/F5VMG4UY.jpg","assets/FO2IQCTN.jpg","assets/FVBAF4IY.jpg","assets/GWBPHQBQ.woff2","assets/KZYIEKM3.woff2","assets/M3U42OKC.jpg","assets/MLIVVTW4.jpg","assets/NUCQDOMQ.jpg","assets/PCRBJMNY.jpg","assets/PQNVRRKH.otf","assets/RK4X2PXO.woff2","assets/UMQYETUO.jpg","assets/WBLUZRA3.jpg","assets/WM77GZQE.ttf","assets/X3CST44S.jpg","assets/XLZJ5VFT.jpg","assets/YIV3ICR5.jpg","assets/ZITNQAWX.woff2"],"hasStyles":true,"host":location.origin,"lease":"eyJmIjoiZmlsZS0wMU04ODRNOEhCRjZWTUJFQlBLUzhDV0NFRyIsInIiOiJmaWxlcmV2aXNpb24tMDFNOFdDRVo0UVIyOThKR0gyV004VFhBNjAiLCJvIjoidXNlci0wMU04NDlSTUpLR1BKRVRWQTNKRjQzRDZKUSIsInUiOiJ1c2VyLTAxTTg0OVJNSktHUEpFVFZBM0pGNDNENkpRIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNODQ5Uk1KS0dQSkVUVkEzSkY0M0Q2SlEvaG9zdGVkLWZpbGUvZmlsZS0wMU04ODRNOEhCRjZWTUJFQlBLUzhDV0NFRy8wYmQ1NjE2NTM3ZGEyYTNjMzYxYjg3MjVkYTE5NmQyNWRhZTkyMWRjOGFmMTYzYjRjMzI2OWQ5Y2ZiYzI0NGY3IiwiaSI6MTc5NjI0ODk1NSwiZSI6MTc5NjI0OTAxNX0.xMehpLDWOzuGgrXzG6CI86pUofthyF9K5W0bfX5tFoI","origin":"https://files.instinct.com","styleAssets":["assets/2L3TNOC4.woff2","assets/GWBPHQBQ.woff2","assets/6HBTCF3E.woff2","assets/7UAGB34N.woff2","assets/ZITNQAWX.woff2","assets/RK4X2PXO.woff2","assets/E34RMFMI.woff2","assets/DCUCO6EG.woff2","assets/WM77GZQE.ttf","assets/EDUFJISK.woff2","assets/ESVYJHOG.woff2","assets/PQNVRRKH.otf","assets/KZYIEKM3.woff2"]};
+(() => {
+ let lease = configuration.lease;
+ const started = performance.now();
+ let leaseReceived = started;
+ let renewed = [];
+ const media = new WeakMap();
+ const nativeHost = window.parent === window && typeof window.ReactNativeWebView?.postMessage === 'function';
+ const postNative = nativeHost ? window.ReactNativeWebView.postMessage.bind(window.ReactNativeWebView) : null;
+ const imageStyle = document.createElement('style');
+ imageStyle.textContent = 'img[data-instinct-loading]{background:linear-gradient(90deg,var(--ds-hairline,#eae9ea) 25%,var(--ds-page,#fbfafa) 50%,var(--ds-hairline,#eae9ea) 75%);background-size:200% 100%;animation:instinct-image-loading 1.6s ease-in-out infinite;color:transparent}@keyframes instinct-image-loading{to{background-position:-200% 0}}@media(prefers-reduced-motion:reduce){img[data-instinct-loading]{animation:none}}';
+ document.head.append(imageStyle);
+ // The shared app-shell stylesheet pins html, body and #root to a fixed viewport-height scroller; in the web iframe a File must grow with its content so the shell sizes the frame to it. When hosted top-level in the native WebView, the WebView itself is the scroller and native <dialog:modal> anchors directly to its viewport.
+ if (!nativeHost) {
+   const frameStyle = document.createElement('style');
+   frameStyle.textContent = 'html,body,#root{position:static!important;height:auto!important;overflow:visible!important;overflow-x:clip!important;overscroll-behavior:auto!important}';
+   document.head.append(frameStyle);
+   const modalStyle = document.createElement('style');
+   modalStyle.textContent = 'html[data-instinct-modal-viewport] dialog:modal{position:fixed!important;top:var(--instinct-modal-top)!important;bottom:var(--instinct-modal-bottom)!important;max-height:var(--instinct-modal-height)!important;margin-top:auto!important;margin-bottom:auto!important}html[data-instinct-modal-ack][data-instinct-modal-pending] dialog:modal,html[data-instinct-modal-ack][data-instinct-modal-pending] dialog:modal::backdrop{opacity:0!important;pointer-events:none!important}';
+   document.head.append(modalStyle);
+ }
+ const channel = crypto.randomUUID();
+ const send = (type, value, details) => {
+   const payload = {...details, source:'instinct-file', channel, type, value};
+   if (postNative) postNative(JSON.stringify(payload));
+   else parent.postMessage(payload, configuration.origin);
+ };
+ const requests = new Map();
+ const request = (method, params) => new Promise(resolve => {
+   if (requests.size >= 32) { resolve({status:'unavailable'}); return; }
+   const id = crypto.randomUUID();
+   const timer = setTimeout(() => { requests.delete(id); resolve({status:'unknown'}); }, 20000);
+   requests.set(id, result => { clearTimeout(timer); requests.delete(id); resolve(result); });
+   send('request', {id, method, params});
+ });
+ const assetURL = value => {
+   const url = new URL(value, configuration.host + '/');
+   if (url.origin === configuration.host) url.searchParams.set('lease', lease);
+   return url.href;
+ };
+ // A link to one of the File's own files (an imported PDF, a copied public/ file) rather than a route; the gateway lists them, since a route can have a dot too, such as /day/11.05.
+ const documents = new Set(configuration.documents);
+ const fileLink = anchor => {
+   try {
+     const url = new URL(anchor.getAttribute('href') || '', configuration.host + '/');
+     return url.origin === configuration.host && documents.has(decodeURIComponent(url.pathname.slice(1))) ? url : null;
+   } catch { return null; }
+ };
+ const fetchOriginal = window.fetch.bind(window);
+ // detail is a runtime error's message, base64url-encoded into the path: the content edge and the API drop query strings before the gateway.
+ const metric = (event, detail) => {
+   let path = '/_instinct/' + event + '/' + Math.min(300000, Math.round(performance.now() - started));
+   if (detail) path += '/' + btoa(String.fromCharCode(...new TextEncoder().encode(detail.slice(0, 200)))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+   void fetchOriginal(assetURL(path), {credentials:'omit'}).catch(() => {});
+ };
+ const waitForLease = () => new Promise(resolve => {
+   const timer = setTimeout(() => { renewed = renewed.filter(callback => callback !== done); resolve(); }, 10000);
+   const done = () => { clearTimeout(timer); resolve(); };
+   renewed.push(done); send('renew', null);
+ });
+ window.fetch = async (input, init) => {
+   const value = typeof input === 'string' ? input : input instanceof URL ? input.href : input.url;
+   const url = new URL(value, configuration.host + '/');
+   if (url.origin !== configuration.host) return fetchOriginal(input, init);
+   const request = new Request(assetURL(url.href), input instanceof Request ? input : init);
+   const options = {...init, credentials:'omit'};
+   const response = await fetchOriginal(new Request(request.clone(), options));
+   if (response.status !== 401) return response;
+   await waitForLease();
+   return fetchOriginal(new Request(assetURL(url.href), new Request(request, options)));
+ };
+ const styleAssets = new Map();
+ const styleAsset = href => {
+   if (!styleAssets.has(href)) {
+     styleAssets.set(href, window.fetch(href).then(response => {
+       if (!response.ok) throw new Error('Style asset unavailable');
+       return response.blob();
+     }).then(blob => URL.createObjectURL(blob)));
+   }
+   return styleAssets.get(href);
+ };
+ const inlineStyles = new WeakMap();
+ const materializeStyle = async css => {
+   const replacements = new Map();
+   await Promise.all([...css.matchAll(/url\(["']?([^)'"\s]+)["']?\)/g)].map(async ([, value]) => {
+     const url = new URL(value, configuration.host + '/');
+     if (value.startsWith('#') || url.origin !== configuration.host) return;
+     const fragment = url.hash; url.hash = ''; url.searchParams.delete('lease');
+     replacements.set(value, await styleAsset(url.href) + fragment);
+   }));
+   return css.replace(/url\(["']?([^)'"\s]+)["']?\)/g, (match, value) => replacements.has(value) ? 'url("' + replacements.get(value) + '")' : match);
+ };
+ // Reused images (for example a product photo in a newly opened dialog) have no intrinsic size until they decode again.
+ const imageSizes = new Map(), imageRatioHints = new WeakMap();
+ const reserveImageSpace = element => {
+   const source = element.getAttribute('src');
+   const hint = imageRatioHints.get(element);
+   if (hint && hint.source === source && element.style.aspectRatio === hint.ratio && !element.complete && !element.srcset && element.parentElement?.tagName !== 'PICTURE' && element.closest('dialog')) return;
+   if (hint && element.style.aspectRatio === hint.ratio) element.style.setProperty('aspect-ratio', hint.previous, hint.priority);
+   imageRatioHints.delete(element);
+   if (!source || element.srcset || element.parentElement?.tagName === 'PICTURE') return;
+   const url = new URL(source, configuration.host + '/');
+   if (url.origin !== configuration.host) return;
+   url.searchParams.delete('lease');
+   if (element.complete && element.naturalWidth > 0) {
+     imageSizes.set(url.href, element.naturalWidth + ' / ' + element.naturalHeight);
+     return;
+   }
+   const size = imageSizes.get(url.href);
+   if (!size || !element.closest('dialog') || element.hasAttribute('width') || element.hasAttribute('height') || getComputedStyle(element).aspectRatio !== 'auto') return;
+   const ratio = 'auto ' + size;
+   const previous = element.style.aspectRatio, priority = element.style.getPropertyPriority('aspect-ratio');
+   element.style.setProperty('aspect-ratio', ratio, priority);
+   imageRatioHints.set(element, {source, ratio: element.style.aspectRatio, previous, priority});
+ };
+ const rewrite = element => {
+   if (!element.isConnected || element instanceof HTMLScriptElement) return; if (element instanceof HTMLLinkElement && /^(canonical|alternate)$/.test(element.rel)) return;
+   // The shell sizes this frame to its content, so native lazy loading waits for the parent page to scroll each image into view and it pops in late.
+   if (element instanceof HTMLImageElement) { if (element.loading === 'lazy') element.loading = 'eager'; reserveImageSpace(element); element.toggleAttribute('data-instinct-loading', !element.complete); }
+   if (element instanceof HTMLAnchorElement) {
+     try {
+       const url = new URL(element.getAttribute('href') || '', configuration.host + '/');
+       if ((url.origin !== configuration.host && ['https:', 'http:', 'mailto:', 'tel:'].includes(url.protocol)) || fileLink(element)) {
+         element.target = '_blank';
+         element.rel = 'noopener noreferrer';
+       }
+     } catch {}
+   }
+   for (const attribute of ['src', 'href', 'poster']) {
+     if (element instanceof HTMLAnchorElement && attribute === 'href') continue;
+     const value = element.getAttribute(attribute);
+     const current = media.get(element);
+     if (attribute === 'src' && current && value !== current.url && value !== current.source) {
+       if (current.url) URL.revokeObjectURL(current.url); media.delete(element);
+     }
+     if (!value || value.startsWith('#')) continue;
+     const url = new URL(value, configuration.host + '/');
+     if (url.origin !== configuration.host || element instanceof HTMLAnchorElement) continue;
+     if (attribute === 'src' && (element instanceof HTMLMediaElement || element instanceof HTMLSourceElement && element.parentElement instanceof HTMLMediaElement)) {
+       if (current?.source === value) {
+         if (current.url) element.setAttribute('src', current.url);
+         continue;
+       }
+       const pending = {source:value}; media.set(element, pending);
+       void window.fetch(value).then(response => { if (!response.ok) throw new Error('Media unavailable'); return response.blob(); }).then(blob => {
+         if (media.get(element) !== pending || !element.isConnected) return;
+         pending.url = URL.createObjectURL(blob); element.setAttribute('src', pending.url);
+         if (element instanceof HTMLSourceElement) element.parentElement.load();
+       }).catch(() => send('load-failed', null));
+       continue;
+     }
+     const next = assetURL(value);
+     if (value !== next) element.setAttribute(attribute, next);
+   }
+   const srcset = element.getAttribute('srcset');
+   if (srcset && !srcset.includes('data:')) {
+     const next = srcset.split(',').map(candidate => { const [url, ...descriptor] = candidate.trim().split(/\s+/); return [assetURL(url), ...descriptor].join(' '); }).join(', ');
+     if (srcset !== next) element.setAttribute('srcset', next);
+   }
+   const style = element.getAttribute('style');
+   if (style && inlineStyles.get(element)?.style !== style) {
+     const pending = {style}; inlineStyles.set(element, pending);
+     void materializeStyle(style).then(next => {
+       if (inlineStyles.get(element) !== pending || element.getAttribute('style') !== style || !element.isConnected) return;
+       pending.style = next;
+       if (style !== next) element.setAttribute('style', next);
+     }).catch(() => send('load-failed', null));
+   }
+ };
+ // A file link carries the lease only while it is followed: leases expire within a minute, so one written at render time would fail later, and a copied address would hand it on.
+ for (const type of ['click', 'auxclick']) document.addEventListener(type, event => {
+   if (!(event.target instanceof Element)) return;
+   const anchor = event.target.closest('a[href]');
+   if (!anchor) return;
+   rewrite(anchor);
+   const url = fileLink(anchor);
+   if (!url || event.button > 1) return;
+   // The sandbox blocks downloads, so the shell starts them, under the link's download name since an imported file is served under a hashed one.
+   if (/\.(?:csv|zip)$/i.test(url.pathname)) {
+     event.preventDefault();
+     send('download', url.pathname, {name: anchor.getAttribute('download') || null});
+     return;
+   }
+   // The shell renews every forty seconds, so an older lease means renewal stalled, for example while the tab was hidden.
+   // The shell opens the tab and loads it once it holds a fresh lease: under its same-origin opener policy a tab this frame opened would come back without a handle to load it.
+   if (performance.now() - leaseReceived > 45000) {
+     event.preventDefault();
+     send('open', url.pathname + url.hash);
+     return;
+   }
+   // An SVG link has no rewritten target, so it would load the file into this frame.
+   if (!(anchor instanceof HTMLAnchorElement)) {
+     event.preventDefault();
+     window.open(assetURL(url.href), '_blank', 'noopener,noreferrer');
+     return;
+   }
+   const original = anchor.getAttribute('href'), leased = assetURL(url.href);
+   anchor.setAttribute('href', leased);
+   setTimeout(() => { if (anchor.getAttribute('href') === leased) anchor.setAttribute('href', original); });
+ }, true);
+ const releaseMedia = node => {
+   if (!(node instanceof Element) || node.isConnected) return;
+   for (const element of [node, ...node.querySelectorAll('audio,video,source')]) {
+     const current = media.get(element);
+     if (current?.url) {
+       if (element.getAttribute('src') === current.url) element.setAttribute('src', current.source);
+       URL.revokeObjectURL(current.url);
+     }
+     media.delete(element);
+   }
+ };
+ const observer = new MutationObserver(changes => {
+   for (const change of changes) {
+     if (change.type === 'attributes') rewrite(change.target);
+     for (const node of change.addedNodes) if (node instanceof Element) { rewrite(node); node.querySelectorAll('[src],[href],[poster],[srcset],[style]').forEach(rewrite); }
+     change.removedNodes.forEach(releaseMedia);
+   }
+ });
+ observer.observe(document.documentElement, {subtree:true,childList:true,attributes:true,attributeFilter:['src','href','poster','srcset','style']});
+ const imageRetries = new WeakMap();
+ document.addEventListener('load', event => { if (event.target instanceof HTMLImageElement) { reserveImageSpace(event.target); imageRetries.delete(event.target); event.target.removeAttribute('data-instinct-loading'); } }, true);
+ document.addEventListener('error', event => {
+   if (!(event.target instanceof HTMLImageElement)) return;
+   const element = event.target;
+   element.removeAttribute('data-instinct-loading');
+   const failed = new URL(element.currentSrc || element.src, configuration.host + '/');
+   if (failed.origin !== configuration.host) return;
+   const source = new URL(failed); source.searchParams.delete('lease');
+   if (imageRetries.get(element) === source.href) return;
+   imageRetries.set(element, source.href);
+   void (failed.searchParams.get('lease') === lease ? waitForLease() : Promise.resolve()).then(() => {
+     if (!element.isConnected || (element.currentSrc || element.src) !== failed.href || failed.searchParams.get('lease') === lease) return;
+     if (element.parentElement instanceof HTMLPictureElement) element.parentElement.querySelectorAll('source').forEach(rewrite);
+     rewrite(element);
+   });
+ }, true);
+ window.addEventListener('message', event => {
+   const message = event.data;
+   if (!nativeHost && (event.source !== parent || event.origin !== configuration.origin)) return;
+   if (!message || message.source !== 'instinct-shell' || message.channel !== channel) return;
+   if (message.type === 'modal-viewport' && message.value && ['top','bottom','height'].every(key => typeof message.value[key] === 'number' && Number.isFinite(message.value[key]))) {
+     modalViewport = null;
+     for (const key of ['top','bottom','height']) document.documentElement.style.setProperty('--instinct-modal-' + key, message.value[key] + 'px');
+     document.documentElement.setAttribute('data-instinct-modal-viewport', '');
+     if (typeof message.value.open === 'boolean') document.documentElement.setAttribute('data-instinct-modal-ack', '');
+     if (!modalOpen || message.value.open !== false) document.documentElement.removeAttribute('data-instinct-modal-pending');
+   }
+   if (message.type === 'response' && message.value && typeof message.value.id === 'string') {
+     requests.get(message.value.id)?.(message.value.result);
+   }
+   if (message.type === 'lease' && typeof message.value === 'string' && message.value.length <= 2048) {
+     lease = message.value; leaseReceived = performance.now();
+     const callbacks = renewed; renewed = []; callbacks.forEach(callback => callback());
+   }
+   if (message.type === 'route' && typeof message.value === 'string' && message.value.length <= 2048 && message.value.startsWith('/') && !message.value.startsWith('//')) {
+     window.dispatchEvent(new CustomEvent('instinct-route', {detail:message.value}));
+   }
+   if (message.type === 'live' && message.value && typeof message.value === 'object' && typeof message.value.kind === 'string') {
+     for (const listener of [...liveListeners]) listener(message.value);
+   }
+ });
+ // Live Files: the shell holds the stream and forwards each op and focus, and resync when the File must read its live data again; this frame never sees the stream or its ticket. The kit's live store subscribes. For a focus the kit finds the element and reveal reports where it is, so the shell can scroll its page, which is the one scroller.
+ const liveListeners = new Set();
+ // A File that reads its live data gives its first read here while it renders, and ready waits for it, so the first paint already has the data.
+ const liveHolds = [];
+ const live = Object.freeze({
+   subscribe: listener => { liveListeners.add(listener); return () => { liveListeners.delete(listener); }; },
+   hold: read => { if (read && typeof read.then === 'function' && liveHolds.length < 8) liveHolds.push(Promise.resolve(read).catch(() => {})); },
+   reveal: (request, element) => {
+     if (typeof request !== 'number' || !(element instanceof Element)) return;
+     if (nativeHost) {
+       if (typeof element.scrollIntoView === 'function') element.scrollIntoView({behavior:'smooth', block:'center'});
+       return;
+     }
+     const bounds = element.getBoundingClientRect();
+     send('live-reveal', {request, top: Math.max(0, bounds.top + window.scrollY), bottom: Math.max(0, bounds.bottom + window.scrollY)});
+   },
+ });
+ let errorCount = 0;
+ const rejectionMessage = reason => { try { return 'Unhandled rejection: ' + (reason instanceof Error ? reason.message : String(reason)); } catch { return 'Unhandled rejection'; } };
+ window.addEventListener('error', event => { if (++errorCount <= 20) { const message = String(event.message).slice(0,1024); send('diagnostic', message); metric('error', message); } });
+ window.addEventListener('unhandledrejection', event => { if (++errorCount <= 20) { send('diagnostic','Unhandled application promise rejection'); metric('error', rejectionMessage(event.reason)); } });
+ window.instinctFile = Object.freeze({initialRoute: decodeURIComponent((location.hash.slice(1).startsWith('/') && location.hash.slice(1)) || location.pathname || '/'), route: path => {if (typeof path === 'string' && path.startsWith('/') && !path.startsWith('//') && path.length <= 2048) { if (window.parent === window) { if (location.pathname + location.search !== path) history.pushState(null, '', path); } else send('route',path);}}, asset: assetURL, request, live}); if (window.parent === window) window.addEventListener('popstate', () => { window.dispatchEvent(new CustomEvent('instinct-route', {detail: location.pathname + location.search || '/'})); });
+ const loadStyles = async () => {
+   if (!configuration.hasStyles) return;
+   const requested = window.fetch('main.css');
+   // The gateway names the files main.css loads, so they are on their way before the stylesheet has arrived. They are asked for after the script and the stylesheet, which a browser that sends six requests at a time would otherwise hold behind them. The stylesheet waits on these same fetches, and a failed one fails it as before; the catch only keeps that failure from being reported twice.
+   for (const name of configuration.styleAssets || []) styleAsset(new URL(name, configuration.host + '/').href).catch(() => {});
+   const response = await requested;
+   if (!response.ok) throw new Error('Styles unavailable');
+   const css = await materializeStyle(await response.text());
+   const stylesheet = document.createElement('style');
+   stylesheet.textContent = css + '\nbody:has(> #root > .artifact-card){background:transparent}body:has(> #root > .artifact-card)>#root{padding:0}#root>.artifact-card{border-radius:0;box-shadow:none;background:transparent}'; document.head.append(stylesheet);
+ };
+ const waitForContent = async () => {
+   const root = document.getElementById('root');
+   if (!root.hasChildNodes()) await new Promise((resolve, reject) => {
+     const mounted = new MutationObserver(() => {
+       if (root.hasChildNodes()) { clearTimeout(deadline); mounted.disconnect(); resolve(); }
+     });
+     const deadline = setTimeout(() => {
+       mounted.disconnect(); reject(new Error('File did not render within 30 seconds'));
+     }, 30000);
+     mounted.observe(root, {childList:true});
+   });
+   // The wait is short: a slow or lost read must not keep the rest of the File hidden, and its data still arrives when the read returns. The extra turn lets the File render what the read brought.
+   if (liveHolds.length) {
+     await Promise.race([Promise.all(liveHolds), new Promise(resolve => setTimeout(resolve, 1500))]);
+     await new Promise(resolve => setTimeout(resolve));
+   }
+   // Layout starts font loading even while the parent keeps this frame offscreen.
+   root.getBoundingClientRect();
+   const images = [...root.querySelectorAll('img')].filter(image => {
+     const bounds = image.getBoundingClientRect();
+     return bounds.width > 0 && bounds.height > 0 && bounds.bottom > 0 && bounds.top < innerHeight && bounds.right > 0 && bounds.left < innerWidth;
+   });
+   const assets = Promise.all([...styleAssets.values(), document.fonts.ready, ...images.map(image => {
+     image.loading = 'eager';
+     // A missing image must not hide the rest of the file indefinitely.
+     return image.decode().catch(() => {});
+   })]);
+   // Slow media must not keep already-rendered content hidden.
+   await Promise.race([assets, new Promise(resolve => setTimeout(resolve, 500))]);
+ };
+ // A native dialog needs the visible viewport, not the full document height of the expanded frame.
+ let modalOpen = false, modalViewport = null;
+ const reportModal = () => {
+   const open = document.querySelector('dialog:modal') !== null;
+   if (open === modalOpen) return;
+   modalOpen = open;
+   document.documentElement.toggleAttribute('data-instinct-modal-pending', open);
+   if (open && modalViewport === null) modalViewport = window.innerHeight;
+   send('modal', open);
+   if (!open) reportHeight();
+ };
+ if (!nativeHost) new MutationObserver(reportModal).observe(document.documentElement, {subtree:true,childList:true,attributes:true,attributeFilter:['open']});
+ // The trusted shell sizes this frame to its content so one page scroll carries the hero, the card and the file together.
+ let reportedHeight = 0, lastViewport = window.innerHeight, lastHeight = 0, mutated = false, lastSettled = 0, coincidences = 0;
+ // Images, media and fonts that finished, so growth they cause can be told from growth that only follows the viewport.
+ const settledResources = () => {
+   let count = 0;
+   for (const image of document.images) if (image.complete) count++;
+   for (const media of document.querySelectorAll('video, audio')) if (media.readyState > 0) count++;
+   document.fonts.forEach((font) => { if (font.status === 'loaded') count++; });
+   return count;
+ };
+ const reportHeight = () => {
+   // Closing posts across frames; wait for the shell to restore our viewport before measuring viewport-sized content.
+   if (modalOpen || (modalViewport !== null && window.innerHeight !== modalViewport)) return;
+   const restoring = modalViewport !== null;
+   modalViewport = null;
+   const height = Math.ceil(document.getElementById('root').getBoundingClientRect().bottom + window.scrollY);
+   const viewportDelta = window.innerHeight - lastViewport, heightDelta = height - lastHeight;
+   const settled = settledResources(), contentChanged = !restoring && (mutated || settled !== lastSettled);
+   lastViewport = window.innerHeight; lastHeight = height; mutated = false; lastSettled = settled;
+   // Content sized in viewport units grows with the frame the shell just resized; reporting that would resize it again without end.
+   // Growth that lands with a change of the File's own, such as a DOM change or a finished image, font or video, is reported, up to
+   // three resizes in a row so content that changes on every frame cannot keep growing the frame.
+   const tracksViewport = viewportDelta > 0 && heightDelta > 0 && heightDelta <= viewportDelta;
+   if (viewportDelta !== 0 && !tracksViewport) coincidences = 0;
+   if (tracksViewport && (!contentChanged || ++coincidences > 3)) { reportedHeight = height; return; }
+   if (height === reportedHeight) return;
+   reportedHeight = height;
+   send('height', height);
+ };
+ const watchHeight = () => {
+   new MutationObserver(() => { mutated = true; }).observe(document.getElementById('root'), {subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['class','style','hidden']});
+   new ResizeObserver(reportHeight).observe(document.getElementById('root'));
+   window.addEventListener('resize', reportHeight);
+   reportHeight();
+ };
+ let scriptAttempts = 0;
+ const loadScript = () => {
+   const script = document.createElement('script');
+   script.src = assetURL('main.js'); script.crossOrigin = 'anonymous';
+   script.onload = () => { void waitForContent().then(() => { if (document.documentElement.hasAttribute('data-instinct-full-screen')) send('full-screen', null); send('ready', null); metric('ready'); if (!nativeHost) watchHeight(); }).catch(() => send('load-failed', null)); };
+   script.onerror = () => { script.remove(); if (++scriptAttempts < 3) setTimeout(loadScript, 1000 * scriptAttempts); else send('load-failed', null); };
+   document.body.append(script);
+ };
+ const preload = document.createElement('link');
+ preload.rel = 'preload'; preload.as = 'script'; preload.crossOrigin = 'anonymous'; preload.href = assetURL('main.js');
+ document.head.append(preload);
+ void loadStyles().then(loadScript).catch(() => send('load-failed', null));
+ send('handshake', null);
+ if (!nativeHost) send('modal-viewport', null);
+})();</script></body></html>
